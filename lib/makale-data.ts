@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "demirbas-sinirinda-alim-tarihinin-vergi-etkisi",
+    title:
+      "13.500 TL'lik Bir Ekipman, Aralık'ta mı Ocak'ta mı Alınmalı?",
+    excerpt:
+      "TÜİK'in 3 Kasım'da açıkladığı Ekim ayı üretici fiyat verisiyle 2027 yeniden değerleme oranı yüzde 27,83 olarak hesaplandı. Bu oran, Vergi Usul Kanunu'nun 313. maddesindeki doğrudan gider yazılabilecek demirbaş sınırını da belirliyor: 2026'da 12.000 TL olan sınır, 2027'de 15.339 TL'ye çıkıyor. Aynı tutardaki bir ekipman, alım tarihine göre ya amortismana giriyor ya da tek seferde gider yazılabiliyor.",
+    tag: "Hukuk ve Vergi",
+    date: "30 Kasım 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "kosgeb-sel-destegi-hasar-tespiti-sarti",
     title:
       "1 Milyon TL Faizsiz Kredi Haberini Gören Bir İşletme, Önce Valiliğe Uğramayı Unuttu",
