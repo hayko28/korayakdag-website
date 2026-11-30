@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-11-22",
+  "sonGuncelleme": "2026-11-30",
   "programlar": [
     {
       "id": "istihdami-koruma-destek-programi-2026",
@@ -10,9 +10,9 @@
       "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9471/istihdami-koruma-destek-programinin-kapsami-genisletildi",
       "ilkTespitTarihi": "2026-08-29",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
+      "ucGunKalaBildirildi": true,
       "sonBildirilenTarih": "2026-11-01",
-      "not": "GÜNCELLEME (2026-11-01): Son başvuru tarihi 31 Ekim 2026'dan 30 Kasım 2026'ya uzatıldı. Başvurular 1 Eylül - 30 Kasım 2026 tarihleri arasında alınıyor. GÜNCELLEME (2026-09-17): Genişletilen kapsamdaki finansman desteği için başvurular resmen açıldı, 1 Eylül - 31 Ekim 2026 tarihleri arasında alınıyor (daha önce açılış tarihi ilan edilmemişti). 28 Ağustos 2026'da Resmî Gazete'de yayımlanan Uygulama Yönetmeliği değişikliğiyle program 4447 sayılı Kanun geçici 35. madde kapsamında 2028'e uzatıldı; kredi destek puanı 10'dan 12'ye çıkarıldı, kredi limiti formülle (referans dönem ortalama prime esas kazanç x koruma dönemi ay sayısı/6; yatırım teşvik belgelilerde ilave istihdam x Ocak asgari ücreti x 6) hesaplanıyor. 2026-2 döneminde yalnızca finansman desteği var; çalışan başına 3.500 TL performans desteği sadece eski 2026-1 döneminde uygulanmıştı (KOSGEB resmi program sayfasında güncel dönem için böyle bir destek yazmıyor); kredi üst limiti KOBİ'ler için 50 milyon TL, büyük işletmeler için 150 milyon TL'ye yükseltildi (önceki limit 50 milyon TL idi). Blog yazısı güncellendi: /blog/istihdami-koruma-destek-programi-2026"
+      "not": "2026-11-30: KOSGEB resmi sayfasında son başvuru 30 Kasım 2026 olarak duruyor, uzatma duyurusu bulunmadı; bir sonraki çalışmada durum kapali yapılacak. GÜNCELLEME (2026-11-01): Son başvuru tarihi 31 Ekim 2026'dan 30 Kasım 2026'ya uzatıldı. Başvurular 1 Eylül - 30 Kasım 2026 tarihleri arasında alınıyor. GÜNCELLEME (2026-09-17): Genişletilen kapsamdaki finansman desteği için başvurular resmen açıldı, 1 Eylül - 31 Ekim 2026 tarihleri arasında alınıyor (daha önce açılış tarihi ilan edilmemişti). 28 Ağustos 2026'da Resmî Gazete'de yayımlanan Uygulama Yönetmeliği değişikliğiyle program 4447 sayılı Kanun geçici 35. madde kapsamında 2028'e uzatıldı; kredi destek puanı 10'dan 12'ye çıkarıldı, kredi limiti formülle (referans dönem ortalama prime esas kazanç x koruma dönemi ay sayısı/6; yatırım teşvik belgelilerde ilave istihdam x Ocak asgari ücreti x 6) hesaplanıyor. 2026-2 döneminde yalnızca finansman desteği var; çalışan başına 3.500 TL performans desteği sadece eski 2026-1 döneminde uygulanmıştı (KOSGEB resmi program sayfasında güncel dönem için böyle bir destek yazmıyor); kredi üst limiti KOBİ'ler için 50 milyon TL, büyük işletmeler için 150 milyon TL'ye yükseltildi (önceki limit 50 milyon TL idi). Blog yazısı güncellendi: /blog/istihdami-koruma-destek-programi-2026"
     },
     {
       "id": "kosgeb-tekmer-destek-2025",
@@ -122,14 +122,14 @@
       "id": "tubitak-1507-kobi-arge-baslangic-2-cagri",
       "ad": "1507 - TÜBİTAK KOBİ Ar-Ge Başlangıç Destek Programı (2. Çağrı)",
       "kurum": "TÜBİTAK",
-      "durum": "acik",
+      "durum": "kapali",
       "sonBasvuruTarihi": "2026-11-25",
       "kaynakUrl": "https://eteydeb.tubitak.gov.tr",
       "ilkTespitTarihi": "2026-08-21",
       "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": true,
       "sonBildirilenTarih": null,
-      "not": "2. çağrı 20 Temmuz 2026'da açıldı - son başvuru 11 Kasım 2026 iken 9 Kasım 2026 duyurusuyla 25 Kasım 2026'ya uzatıldı (ön kayıt 23 Kasım) - e-posta gönderildi"
+      "not": "2. çağrı 20 Temmuz 2026'da açıldı - son başvuru 11 Kasım 2026 iken 9 Kasım 2026 duyurusuyla 25 Kasım 2026'ya uzatıldı (ön kayıt 23 Kasım) - e-posta gönderildi | 2026-11-30: 25 Kasım 2026'de kapandı (sistem hatası dilekçe yolu 2 Aralık 2026'ya kadar)."
     },
     {
       "id": "yad-turkiye-kalkinma-ve-yatirim-bankasi-program-durumuna-gore-filtrele",
@@ -2151,13 +2151,13 @@
       "ad": "1707 - Sipariş Ar-Ge Programı (2026 Yılı 3. Çağrısı)",
       "kurum": "TÜBİTAK",
       "durum": "kapali",
-      "sonBasvuruTarihi": "2026-11-13",
+      "sonBasvuruTarihi": "2026-11-27",
       "kaynakUrl": "https://tubitak.gov.tr/tr/duyuru/1707-siparis-ar-ge-2026-yili-3-cagrisi-acildi",
       "ilkTespitTarihi": "2026-09-17",
       "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": null,
-      "not": "Müşteri kuruluşun gereksinimlerini karşılamak üzere KOBİ'lerin geliştirdiği çözüm önerilerinin Ar-Ge faaliyetine dönüştürülüp ticarileştirilmesini destekliyor (TÜBİTAK + müşteri kuruluş ortak finansmanı). Başvurular PRODİS üzerinden 1 Eylül - 13 Kasım 2026 arası alınıyor; bu dönemde sadece \"Sanayide Teknolojik Sıçrama\" ve \"Dijital Liderlik\" konu başlıklı projeler değerlendirmede öncelikli. 13 Kasım 2026 23:59 (TSİ)'de son başvurusu alındı ve program kapandı."
+      "sonBildirilenTarih": "2026-11-09",
+      "not": "Müşteri kuruluşun gereksinimlerini karşılamak üzere KOBİ'lerin geliştirdiği çözüm önerilerinin Ar-Ge faaliyetine dönüştürülüp ticarileştirilmesini destekliyor (TÜBİTAK + müşteri kuruluş ortak finansmanı). Başvurular PRODİS üzerinden 1 Eylül - 13 Kasım 2026 arası alınıyor; bu dönemde sadece \"Sanayide Teknolojik Sıçrama\" ve \"Dijital Liderlik\" konu başlıklı projeler değerlendirmede öncelikli. 13 Kasım 2026 23:59 (TSİ)'de son başvurusu alındı ve program kapandı. | 2026-11-30: Süre 9 Kasım 2026 duyurusuyla 13 Kasım'dan 27 Kasım 2026'ya uzatıldı (ön kayıt 25 Kasım); 27 Kasım'da kapandı (sistem hatası dilekçe yolu 4 Aralık 2026'ya kadar)."
     },
     {
       "id": "tubitak-1812-bigg-yatirim-2026-2",
@@ -2206,10 +2206,49 @@
       "sonBasvuruTarihi": "2026-12-09",
       "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek",
       "ilkTespitTarihi": "2026-11-17",
-      "yeniIlanBildirildi": false,
+      "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": false,
       "sonBildirilenTarih": null,
       "not": "16 Kasım 2026'da yayımlandı. 3 milyar TL bütçe, %70 oran, 7 milyon TL geri ödemeli üst limit, yalnızca imalat KOBİ'leri. Ön başvuru 16 Kasım-9 Aralık 2026 (son tarih bu), proje başvurusu 21 Aralık 2026-31 Ocak 2027. Siteye Teşvik Takvimi kartı ve uygunluk motoru 2026-11-17'de işlendi; blog güncelleme notu düşüldü."
+    },
+    {
+      "id": "tubitak-innowwide-5-cagri",
+      "ad": "Innowwide 5. Çağrı (Yenilikçi KOBİ'ler için Avrupa Ortaklığı)",
+      "kurum": "TÜBİTAK",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2026-12-01",
+      "kaynakUrl": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": true,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": "2026-12-01",
+      "not": "Son başvuru 1 Aralık 2026 14:00 (CET). Avrupa dışı pazar fizibilitesi; 70 en yüksek puanlı projeye %70 destek, proje başına 60.000 avroya kadar. 2026-11-30 tespit edildi, yarın kapanıyor."
+    },
+    {
+      "id": "tubitak-1832-yesil-donusum-2026-3",
+      "ad": "1832 - Sanayide Yeşil Dönüşüm Çağrısı (2026-3)",
+      "kurum": "TÜBİTAK",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2027-01-04",
+      "kaynakUrl": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/icerik-1832-sanayide-yesil-donusum-cagrisi",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": true,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": "2027-01-04",
+      "not": "9 Kasım 2026'da açıldı; kuruluş bazlı ön kayıt onayı son tarihi 30 Aralık 2026, çağrı kapanışı 4 Ocak 2027. Önceki 2026-2 çağrısı kapanmıştı."
+    },
+    {
+      "id": "kosgeb-acil-durumlar-sel-tasin-faiz-destegi-2026",
+      "ad": "Acil Durumlar Desteği: Sel ve Taşkından Etkilenen Mikro/Küçük İşletmelere Faiz/Kâr Payı Desteği",
+      "kurum": "KOSGEB",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2026-12-31",
+      "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": true,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": "2026-12-31",
+      "not": "3 Kasım 2026'da duyuruldu. Valilikçe hasar tespiti yapılmış mikro ve küçük işletmeler; küçüklere 1 milyon TL, mikrolara 500 bin TL krediye kadar, faiz/kâr payı KOSGEB tarafından karşılanır. 31 Aralık 2026 tarihi ve vade/ödemesiz dönem ayrıntıları haber kaynaklarından; KOSGEB uygulama esaslarıyla DOĞRULANAMADI, kontrol edilmeli."
     }
   ]
 }

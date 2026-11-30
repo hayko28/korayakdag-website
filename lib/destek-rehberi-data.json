@@ -1,5 +1,5 @@
 {
-  "sonKontrol": "2026-11-17",
+  "sonKontrol": "2026-11-30",
   "kosgeb": [
     {
       "ad": "Girişimci Destek Programı (İş Kurma Desteği, İş Geliştirme Desteği, İş Geliştirme Faiz/Kâr Payı Desteği)",
@@ -623,6 +623,40 @@
       ],
       "dogrulama": "2026-11-17. KOSGEB resmi duyurusu (16.11.2026), program sayfası ve 2026-01 Proje Teklif Çağrısı PDF'i tam metin okundu: tarihler, %70 oran, 7.000.000 TL geri ödemeli üst limit, başvuru ve ön başvuru koşulları, gider kalemleri, geri ödeme planı doğrulandı. Yönerge PDF'inin tamamı bu karta işlenmedi.",
       "kapak": "9 Aralık 2026"
+    },
+    {
+      "ad": "Acil Durumlar Desteği: Sel ve Taşkından Etkilenen İşletmelere Faiz/Kâr Payı Desteği",
+      "durum": "acik",
+      "kapak": "31 Aralık 2026",
+      "sonTarih": "31 Aralık 2026 (haber kaynaklarına göre; KOSGEB uygulama esaslarıyla teyit edilemedi)",
+      "ozet": "Sel ve taşkından etkilenen mikro ve küçük işletmelere, küçüklere 1 milyon TL, mikrolara 500 bin TL krediye kadar faiz veya kâr payı KOSGEB tarafından karşılanır.",
+      "amac": "Sel ve taşkın felaketinden zarar gören işletmelerin kredi maliyetini sıfırlayarak faaliyetlerine devam etmesini sağlamak.",
+      "kimler": [
+        "2026 yılı içinde yaşanan sel ve taşkından etkilenen mikro ve küçük ölçekli işletmeler",
+        "Valilikçe hasar tespiti yapılmış işletmeler"
+      ],
+      "sartlar": [
+        "teyit edilemedi: ayrıntılar KOSGEB uygulama esaslarından kontrol edilmeli"
+      ],
+      "destekOrani": [
+        "Faiz veya kâr payının tamamı KOSGEB tarafından karşılanır (haber kaynaklarına göre)"
+      ],
+      "odemeSekli": [
+        "Banka kredisi üzerinden; vade ve ödemesiz dönem teyit edilemedi (haberlerde 24 ay vade, 6 ay ödemesiz ifadesi geçiyor, kaynaklar çelişiyor)"
+      ],
+      "kalemler": [
+        "Kredi faiz veya kâr payı gideri"
+      ],
+      "faydalar": [
+        "Sıfır finansman maliyetiyle kredi imkânı"
+      ],
+      "basvuru": [
+        "KOSGEB resmi duyurusu ve uygulama esasları takip edilmeli"
+      ],
+      "kaynaklar": [
+        "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
+      ],
+      "dogrulama": "Resmi duyuru metni ve uygulama esasları okunamadı; son tarih, vade ve şartlar basın haberlerinden alındı. Kart eksik, teyit gerekli."
     }
   ],
   "tubitak": [
@@ -704,7 +738,7 @@
     },
     {
       "ad": "1507 - TÜBİTAK KOBİ Ar-Ge Başlangıç Destek Programı (2026 yılı 2. Çağrı)",
-      "durum": "acik",
+      "durum": "kapali",
       "sonTarih": "25 Kasım 2026 (kuruluş bazlı ön kayıt son tarihi 23 Kasım 2026; süre 9 Kasım 2026 duyurusuyla uzatıldı, önceki tarih 11 Kasım)",
       "ozet": "Ar-Ge'ye yeni başlayan KOBİ'lere %75 hibe ile en fazla 3,5 milyon TL bütçeli, 18 aya kadar proje desteği sağlar.",
       "amac": "KOBİ ölçeğindeki kuruluşların teknoloji ve yenilik kapasitesini, rekabet gücünü, sistematik proje yürütme becerisini ve Ar-Ge kültürünü geliştirmek; ulusal ve uluslararası programlara daha etkin katılımı sağlamak.",
@@ -756,7 +790,7 @@
         "https://eteydeb.tubitak.gov.tr"
       ],
       "dogrulama": "2026-11-13: 1507 program sayfası, 2026/2 çağrı metni PDF'i (06.11.2026) ve 1507 Uygulama Esasları (84. YK, 25.09.2026 işlenmiş hali, madde 6, 7, 28, 45) okundu. Takvim (açılış 20.07.2026, ön kayıt 23.11.2026, kapanış 25.11.2026 23:59), en fazla 2 proje başvuru sınırı, 18 ay süre, en fazla %75 oran ve dönemsel ödeme akışı doğrulandı. 3.500.000 TL bütçe sınırı program sayfası ve TÜBİTAK üst limit tablosunda yer alıyor, çağrı metni ve Uygulama Esaslarında rakam olarak yazmıyor (Yönetim Kurulu belirliyor).",
-      "kapak": "25 Kasım 2026",
+      "kapak": "25 Kasım 2026'da kapandı",
       "ornekler": [
         "İlk kez TÜBİTAK desteği başvurusu yapan, KOBİ ölçeğinde bir sermaye şirketi olan gıda makineleri üreticisi, mevcut dilimleme makinesinin enerji tüketimini düşüren yeni bir tahrik ve kontrol sistemini geliştiriyor. Personel, malzeme ve sarf, ölçüm cihazı ve yazılım alımı, ayrıca AGY101 doküman hazırlatma gideri (kapsamda) destek kapsamındadır. (Karşıladığı şartlar: KOBİ ölçeği, mevcut ürünün iyileştirilmesi ve maliyet düşürücü teknoloji, bütçe 3.500.000 TL altında, süre 18 ayı aşmıyor, %75 destek oranı, firmanın ilk 5 projesi içinde.)",
         "Küçük ölçekli bir mobil yazılım firması, ilk Ar-Ge projesi olarak perakende zincirleri için talep tahmin yapan özgün bir yazılım motoru geliştiriyor. Personel giderleri, yurt içi danışmanlık, bulut ve yazılım lisansı ile üniversiteye yaptırılan veri modelleme hizmeti destek kapsamındadır. (Karşıladığı şartlar: yeni ürün geliştirme, Ar-Ge belirsizliği, hiçbir önceki 1507 veya TEYDEB projesi sayılmaması, süre ve bütçe sınırları içinde olması.)",
@@ -776,7 +810,7 @@
     },
     {
       "ad": "1707 - Siparişe Dayalı Ar-Ge Projeleri için KOBİ Destekleme Çağrısı (2026 yılı 3. Çağrı)",
-      "durum": "acik",
+      "durum": "kapali",
       "sonTarih": "27 Kasım 2026 (kuruluş bazlı ön kayıt son tarihi 25 Kasım 2026; süre 9 Kasım 2026 duyurusuyla uzatıldı, önceki tarih 13 Kasım)",
       "ozet": "Bir müşteri şirketin ihtiyacına yönelik Ar-Ge'yi yapan KOBİ tedarikçiye, harcamanın %40'ı oranında hibe verir (en fazla 10 milyon TL bütçe).",
       "amac": "Hızla ürüne dönüşebilecek, ticarileşme potansiyeli yüksek Ar-Ge projelerini desteklemek; KOBİ'ler ve müşteri kuruluşlar arasındaki Ar-Ge işbirliğini artırmak.",
@@ -830,7 +864,7 @@
         "https://tubitak.gov.tr/sites/default/files/2024-11/Yenilik_Destek_Programi_Uygulama_Esaslari_Yonergesi_67YK_islenmis-son_1.pdf"
       ],
       "dogrulama": "2026-11-13: 1707 program sayfası ve 2026-3 çağrı dokümanı (süre uzatımı sonrası güncel PDF) okundu. Oranlar (%40 tedarikçi, %40 müşteri, müşterinin en az %40 ödeme yükümlülüğü), 10 milyon TL ve 24 ay sınırı, gider kalemleri, ödeme akışı, ön ödeme yapılmaması, 55 puan eşiği ve takvim (açılış 1 Eylül 2026, ön kayıt 25 Kasım 2026, kapanış 27 Kasım 2026) çağrı dokümanından doğrulandı. BİGG ortaklı çağrıdaki %50 oranı bu çağrının dokümanında yer almıyor.",
-      "kapak": "27 Kasım 2026",
+      "kapak": "27 Kasım 2026'da kapandı",
       "ornekler": [
         "Büyük ölçekli bir beyaz eşya üreticisi (Müşteri Kuruluş), kompresör sesini azaltan yeni bir akustik izolasyon bileşenine ihtiyaç duyuyor. Küçük ölçekli bir malzeme geliştirme firması (Tedarikçi Kuruluş) bileşeni geliştiriyor. Müşteri, tedarikçinin dönemsel proje giderlerinin en az %40'ını öder, TÜBİTAK kabul edilen harcamanın %40'ını tedarikçiye hibe verir, müşterinin test ve validasyon personeli en fazla 18 adam-ay kapsama girer. (Karşıladığı şartlar: müşteri ve KOBİ tedarikçi ortak başvurusu, işbirliği sözleşmesi, pazar araştırması ve fizibilite, ilişkili kişi olmama, 10 milyon TL ve 24 ay içinde.)",
         "Orta ölçekli bir otomotiv yan sanayi firması (Müşteri), hafif araç parçaları için özgün bir sensör modülüne ihtiyaç duyuyor. KOBİ ölçeğindeki bir gömülü sistem firması (Tedarikçi) donanım ve yazılımı geliştiriyor, Müşteri saha doğrulama testlerini yürütüyor. (Karşıladığı şartlar: Ar-Ge'yi tedarikçinin yürütmesi, müşterinin Ar-Ge'ye dayalı çözüm ihtiyacı, ürünün pazara sunularak ticarileştirilmesi, şehirlerarası seyahat giderlerinin kapsamda olması.)",
