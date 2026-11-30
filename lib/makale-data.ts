@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "kosgeb-sel-destegi-hasar-tespiti-sarti",
+    title:
+      "1 Milyon TL Faizsiz Kredi Haberini Gören Bir İşletme, Önce Valiliğe Uğramayı Unuttu",
+    excerpt:
+      "Sanayi ve Teknoloji Bakanı Kacır'ın 4 Kasım'da açıkladığı KOSGEB desteğinde, 2026 sel ve taşkınlarından etkilenen küçük işletmelere 1 milyon TL'ye, mikro işletmelere 500 bin TL'ye kadar faizsiz kredi veriliyor. Krediyi KOSGEB kullandırıyor ama başvurunun önkoşulu valiliğin resmi hasar tespiti; bu belge olmadan sistem başvuruyu hiç kabul etmiyor.",
+    tag: "Devlet Destekleri",
+    date: "30 Kasım 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "tubitak-1507-on-kayit-takvimi-kaciran-kobi",
     title:
       "TÜBİTAK'ın Uzattığı Sürede Çoğu KOBİ'nin Gözden Kaçırdığı Tek Tarih",

@@ -2885,6 +2885,33 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Etken yapay zekâ ve hukuk teknolojileri gibi dar alanlarda hızla yeni girişimlerin ortaya çıkması, bu alanlarda henüz oturmuş bir pazar lideri bulunmadığını gösteriyor. Hukuk, muhasebe veya İK süreçlerini yazılımla dönüştürmeyi değerlendiren hizmet şirketlerine bu haritayı rakip/ortak analizi için takip etmelerini öneririm.",
   },
+  {
+    kurum: "KOSGEB",
+    tarih: "4 Kasım 2026",
+    eklendiTarihi: "2026-11-30",
+    baslik:
+      "KOSGEB, 2026 sel ve taşkınlarından etkilenen küçük işletmelere 1 milyon TL'ye kadar faizsiz kredi desteği açtı",
+    ozet:
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın 4 Kasım 2026'da yaptığı açıklamaya göre, 2026 yılında sel ve taşkın felaketlerinden etkilenen illerdeki küçük işletmelere 1 milyon TL'ye, mikro işletmelere ise 500 bin TL'ye kadar KOSGEB kredisi kullandırılacak. Kredinin faiz veya kâr payı giderinin tamamı KOSGEB tarafından karşılanacak; vade 24 ay, ilk 6 ay ödemesiz dönem olarak belirlendi. Başvuru için işletmenin ilgili valilikçe tespit edilmiş sel/taşkın zararının belgelenmesi gerekiyor.",
+    kaynakUrl:
+      "https://www.dunya.com/ekonomi/bakan-kacir-sel-magduru-isletmelere-faizsiz-kredi-verilecek-haberi-846338",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Destekten yararlanmanın ön şartı, zararın valilik tarafından resmi olarak tespit edilmiş olması; bu belge olmadan başvuru ilerlemiyor. Sel veya taşkından etkilenen bölgedeki işletmelere, hasar tespit sürecini KOSGEB başvurusundan önce tamamlamalarını öneririm.",
+  },
+  {
+    kurum: "TÜİK",
+    tarih: "10 Kasım 2026 (Eylül 2026 verileri)",
+    eklendiTarihi: "2026-11-30",
+    baslik:
+      "TÜİK: Sanayi üretimi Eylül'de yıllık %2,6, aylık %2,1 arttı; imalat, madencilik ve enerjinin tamamında artış görüldü",
+    ozet:
+      "TÜİK'in 10 Kasım 2026'da yayımladığı Sanayi Üretim Endeksi, Eylül 2026'ya göre sanayi üretiminin bir önceki yılın aynı ayına göre %2,6, bir önceki aya göre %2,1 arttığını gösterdi. İmalat sanayi yıllık %2,6 ve aylık %2,3 ile en yüksek aylık artışın görüldüğü sektör oldu; madencilik ve taş ocakçılığı yıllık %1,2, elektrik-gaz-buhar üretimi ise yıllık %4,0 büyüdü. Sermaye malı imalatındaki yıllık %7,2'lik artış, yatırım malı üretimindeki canlanmaya işaret ediyor.",
+    kaynakUrl: "https://www.alomaliye.com/2026/11/10/sanayi-uretiminde-cifte-artis/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Hem yıllık hem aylık bazda üç ana sektörün birden artış göstermesi nisandan beri ilk kez görülüyor. Tek bir aylık veriden kalıcı bir trend çıkarmak için henüz erken, ama imalat ve sermaye malı tarafındaki canlanmayı 2027 bütçe/üretim planlamasında bir referans noktası olarak değerlendirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
