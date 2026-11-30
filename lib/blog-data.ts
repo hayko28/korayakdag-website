@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "2027-yeniden-degerleme-orani-sirketlere-etkisi",
+    title: "2027 Yeniden Değerleme Oranı %27,83 Oldu: Şirketinizin Vergi, Harç ve Ceza Tutarlarını Nasıl Etkileyecek?",
+    excerpt: "TÜİK'in 3 Kasım 2026'da açıkladığı Ekim ayı Yİ-ÜFE verileriyle, VUK mükerrer 298. madde uyarınca 2027 yılı yeniden değerleme oranı %27,83 olarak hesaplandı. Fatura düzenleme sınırından özel usulsüzlük cezalarına, harçlardan motorlu taşıtlar vergisine hangi kalemlerin artacağı, Cumhurbaşkanı'nın indirim yetkisi ve şirketlerin yıl sonu öncesi yapması gerekenlerle güncel rehber.",
+    category: "VERGİ DANIŞMANLIĞI • YENİDEN DEĞERLEME ORANI • 2027",
+    date: "Kasım 2026",
+    readTime: "11 Dakika",
+    image: "https://images.unsplash.com/photo-1630861630101-c481c095cdfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "ab-skdm-cbam-turk-ihracatciyi-nasil-etkiliyor-2026",
     title: "SKDM (CBAM) Sertifikasını İthalatçı Alıyor, Peki Türk İhracatçı Neden Şimdiden Hazırlanmalı?",
     excerpt: "AB Sınırda Karbon Düzenleme Mekanizması'nda (SKDM/CBAM) mali yükümlülük dönemi 1 Ocak 2026'da başladı. Sertifika alma ve teslim etme yükümlülüğü hukuken AB'deki ithalatçıda; ama demir-çelik, alüminyum, çimento, gübre, elektrik ve hidrojen sektörlerinde AB'ye satış yapan Türk üretici ve ihracatçılar için asıl risk, gömülü emisyon verisini doğru sunamamanın getireceği rekabet dezavantajı. Kapsam, takvim, 50 ton muafiyeti ve yapılması gerekenlerle güncel rehber.",
