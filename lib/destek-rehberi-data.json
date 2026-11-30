@@ -628,35 +628,40 @@
       "ad": "Acil Durumlar Desteği: Sel ve Taşkından Etkilenen İşletmelere Faiz/Kâr Payı Desteği",
       "durum": "acik",
       "kapak": "31 Aralık 2026",
-      "sonTarih": "31 Aralık 2026 (haber kaynaklarına göre; KOSGEB uygulama esaslarıyla teyit edilemedi)",
-      "ozet": "Sel ve taşkından etkilenen mikro ve küçük işletmelere, küçüklere 1 milyon TL, mikrolara 500 bin TL krediye kadar faiz veya kâr payı KOSGEB tarafından karşılanır.",
-      "amac": "Sel ve taşkın felaketinden zarar gören işletmelerin kredi maliyetini sıfırlayarak faaliyetlerine devam etmesini sağlamak.",
+      "sonTarih": "Başvurular 30 Kasım 2026'da başladı, son başvuru 31 Aralık 2026.",
+      "ozet": "Sel, taşkın ve benzeri afetlerden etkilenen mikro ve küçük işletmelere, faiz veya kâr payı KOSGEB tarafından karşılanan işletme sermayesi kredisi: küçüklere 1 milyon TL, mikrolara 500 bin TL'ye kadar.",
+      "amac": "Afetlerden etkilenen işletmelerin finansman yükünü hafifletmek, faaliyetlerini sürdürmelerini ve afet sonrası toparlanmayı desteklemek.",
       "kimler": [
-        "2026 yılı içinde yaşanan sel ve taşkından etkilenen mikro ve küçük ölçekli işletmeler",
-        "Valilikçe hasar tespiti yapılmış işletmeler"
+        "Sel, taşkın ve benzeri afetlerin etkilediği bölgelerdeki mikro ve küçük ölçekli işletmeler",
+        "Etkileri resmî makamlarca tespit edilmiş ve devam eden işletmeler"
       ],
       "sartlar": [
-        "teyit edilemedi: ayrıntılar KOSGEB uygulama esaslarından kontrol edilmeli"
+        "Başvuru, KOSGEB ile protokollü bankaların şubelerine yapılır",
+        "Değerlendirme resmî makamlarca yapılan hasar tespitine göre yürütülür",
+        "Belgeleri KOSGEB bankalara iletir, işletmeden ayrıca belge istenmez (sayfada başka belge listesi yok)"
       ],
       "destekOrani": [
-        "Faiz veya kâr payının tamamı KOSGEB tarafından karşılanır (haber kaynaklarına göre)"
+        "Faiz veya kâr payının tamamı KOSGEB tarafından karşılanır, işletme için finansman maliyeti sıfırdır"
       ],
       "odemeSekli": [
-        "Banka kredisi üzerinden; vade ve ödemesiz dönem teyit edilemedi (haberlerde 24 ay vade, 6 ay ödemesiz ifadesi geçiyor, kaynaklar çelişiyor)"
+        "Vade 24 ay, 6 ay ödemesiz dönem",
+        "Kredi kullanımı için harcama belgesi aranmaz"
       ],
       "kalemler": [
-        "Kredi faiz veya kâr payı gideri"
+        "İşletme sermayesi ihtiyacı: küçük işletme 1.000.000 TL, mikro işletme 500.000 TL azami kredi"
       ],
       "faydalar": [
-        "Sıfır finansman maliyetiyle kredi imkânı"
+        "Sıfır faiz/kâr payı maliyetiyle işletme sermayesi",
+        "Harcama belgesi yükü yok"
       ],
       "basvuru": [
-        "KOSGEB resmi duyurusu ve uygulama esasları takip edilmeli"
+        "Sözleşmeli bankalar: DenizBank, Yapı ve Kredi Bankası, Ziraat Bankası, Halkbank, Ziraat Katılım",
+        "İletişim: KOSGEB 444 1 567"
       ],
       "kaynaklar": [
         "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
       ],
-      "dogrulama": "Resmi duyuru metni ve uygulama esasları okunamadı; son tarih, vade ve şartlar basın haberlerinden alındı. Kart eksik, teyit gerekli."
+      "dogrulama": "Resmî duyuru sayfası okundu (30.11.2026). Programa özel uygulama esasları dokümanı sayfada yok; hangi bölgelerin kapsandığı ve banka kredi şartları teyit edilemedi."
     }
   ],
   "tubitak": [

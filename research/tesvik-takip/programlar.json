@@ -5,14 +5,14 @@
       "id": "istihdami-koruma-destek-programi-2026",
       "ad": "İstihdamı Koruma Destek Programı (Yeni Esaslar)",
       "kurum": "KOSGEB / Çalışma ve Sosyal Güvenlik Bakanlığı",
-      "durum": "acik",
+      "durum": "kapali",
       "sonBasvuruTarihi": "2026-11-30",
       "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9471/istihdami-koruma-destek-programinin-kapsami-genisletildi",
       "ilkTespitTarihi": "2026-08-29",
       "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": true,
       "sonBildirilenTarih": "2026-11-01",
-      "not": "2026-11-30: KOSGEB resmi sayfasında son başvuru 30 Kasım 2026 olarak duruyor, uzatma duyurusu bulunmadı; bir sonraki çalışmada durum kapali yapılacak. GÜNCELLEME (2026-11-01): Son başvuru tarihi 31 Ekim 2026'dan 30 Kasım 2026'ya uzatıldı. Başvurular 1 Eylül - 30 Kasım 2026 tarihleri arasında alınıyor. GÜNCELLEME (2026-09-17): Genişletilen kapsamdaki finansman desteği için başvurular resmen açıldı, 1 Eylül - 31 Ekim 2026 tarihleri arasında alınıyor (daha önce açılış tarihi ilan edilmemişti). 28 Ağustos 2026'da Resmî Gazete'de yayımlanan Uygulama Yönetmeliği değişikliğiyle program 4447 sayılı Kanun geçici 35. madde kapsamında 2028'e uzatıldı; kredi destek puanı 10'dan 12'ye çıkarıldı, kredi limiti formülle (referans dönem ortalama prime esas kazanç x koruma dönemi ay sayısı/6; yatırım teşvik belgelilerde ilave istihdam x Ocak asgari ücreti x 6) hesaplanıyor. 2026-2 döneminde yalnızca finansman desteği var; çalışan başına 3.500 TL performans desteği sadece eski 2026-1 döneminde uygulanmıştı (KOSGEB resmi program sayfasında güncel dönem için böyle bir destek yazmıyor); kredi üst limiti KOBİ'ler için 50 milyon TL, büyük işletmeler için 150 milyon TL'ye yükseltildi (önceki limit 50 milyon TL idi). Blog yazısı güncellendi: /blog/istihdami-koruma-destek-programi-2026"
+      "not": "2026-11-30: Son başvuru günü (30 Kasım 2026) geçti sayıldı, resmî uzatma duyurusu yok; kapatıldı. Başvurular 1 Eylül - 30 Kasım 2026 tarihleri arasında alınıyor. GÜNCELLEME (2026-09-17): Genişletilen kapsamdaki finansman desteği için başvurular resmen açıldı, 1 Eylül - 31 Ekim 2026 tarihleri arasında alınıyor (daha önce açılış tarihi ilan edilmemişti). 28 Ağustos 2026'da Resmî Gazete'de yayımlanan Uygulama Yönetmeliği değişikliğiyle program 4447 sayılı Kanun geçici 35. madde kapsamında 2028'e uzatıldı; kredi destek puanı 10'dan 12'ye çıkarıldı, kredi limiti formülle (referans dönem ortalama prime esas kazanç x koruma dönemi ay sayısı/6; yatırım teşvik belgelilerde ilave istihdam x Ocak asgari ücreti x 6) hesaplanıyor. 2026-2 döneminde yalnızca finansman desteği var; çalışan başına 3.500 TL performans desteği sadece eski 2026-1 döneminde uygulanmıştı (KOSGEB resmi program sayfasında güncel dönem için böyle bir destek yazmıyor); kredi üst limiti KOBİ'ler için 50 milyon TL, büyük işletmeler için 150 milyon TL'ye yükseltildi (önceki limit 50 milyon TL idi). Blog yazısı güncellendi: /blog/istihdami-koruma-destek-programi-2026"
     },
     {
       "id": "kosgeb-tekmer-destek-2025",
@@ -2248,7 +2248,46 @@
       "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": false,
       "sonBildirilenTarih": "2026-12-31",
-      "not": "3 Kasım 2026'da duyuruldu. Valilikçe hasar tespiti yapılmış mikro ve küçük işletmeler; küçüklere 1 milyon TL, mikrolara 500 bin TL krediye kadar, faiz/kâr payı KOSGEB tarafından karşılanır. 31 Aralık 2026 tarihi ve vade/ödemesiz dönem ayrıntıları haber kaynaklarından; KOSGEB uygulama esaslarıyla DOĞRULANAMADI, kontrol edilmeli."
+      "not": "RESMÎ DOĞRULAMA (2026-11-30, kosgeb.gov.tr/detay/9505): başvurular 30 Kasım 2026'da başladı, son tarih 31 Aralık 2026. Mikro 500 bin TL, küçük 1 milyon TL işletme sermayesi kredisi; vade 24 ay, 6 ay ödemesiz; faiz/kâr payını KOSGEB karşılar; harcama belgesi aranmaz. Sözleşmeli bankalar: DenizBank, Yapı Kredi, Ziraat, Halkbank, Ziraat Katılım. Resmî makamların hasar tespitine göre değerlendirilir; belgeleri KOSGEB bankalara iletir. Ayrı uygulama esasları dokümanı sayfada yok."
+    },
+    {
+      "id": "tobb-nefes-kredisi-yeni-dilim-2026",
+      "ad": "TOBB Nefes Kredisi (Kasım 2026 yeni dilim)",
+      "kurum": "TOBB / KGF",
+      "durum": "acik",
+      "sonBasvuruTarihi": null,
+      "kaynakUrl": "https://www.ntv.com.tr/ntvpara/tobb-nefes-kredisinde-basvurular-3-kasimda-basliyor-1748879",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": false,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": null,
+      "not": "Başvurular 3 Kasım 2026'da başladı. 50 milyar TL ilave kaynak, firma başına 5 milyon TL, azami 48 ay vade (6 ay anapara ödemesiz), yıllık %36 (24 aya kadar) / %34 (24 ay üzeri). TOBB bağlı oda/borsa üyesi işletmeler; Özkaynak Kefalet Programı, KGF kefaleti; sekiz banka. Son başvuru tarihi belirtilmiyor. İkincil kaynak (NTV), TOBB resmî duyurusuyla teyit edilmeli."
+    },
+    {
+      "id": "istka-yaratici-ekonomi-mali-destek-2026",
+      "ad": "İSTKA Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı",
+      "kurum": "İstanbul Kalkınma Ajansı",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2026-12-04",
+      "kaynakUrl": "https://www.cnbce.com/haberler/istanbulda-yaratici-endustriler-icin-300-milyon-tl-destek-detaylar-belli-oldu-h36924",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": false,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": "2026-12-04",
+      "not": "Proje başına 5-20 milyon TL, azami %75; yalnızca KAYS üzerinden çevrim içi; taahhütname 11 Aralık 2026 17:00. İkincil kaynak (basın), İSTKA resmî rehberiyle teyit edilmeli; İstanbul ile sınırlı."
+    },
+    {
+      "id": "eic-accelerator-open-2026",
+      "ad": "Horizon Europe EIC Accelerator Open 2026 (ve Challenges)",
+      "kurum": "Avrupa Komisyonu / Ufuk Avrupa",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2026-12-17",
+      "kaynakUrl": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-EIC-2026-ACCELERATOR-01",
+      "ilkTespitTarihi": "2026-11-30",
+      "yeniIlanBildirildi": false,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": "2026-12-17",
+      "not": "Son tarih 17 Aralık 2026. Türkiye katılımcısı için uygunluk ve ulusal destek koşulları DOĞRULANAMADI; TÜBİTAK Ufuk Avrupa ofisi / Funding & Tenders Portal ile teyit edilmeli."
     }
   ]
 }

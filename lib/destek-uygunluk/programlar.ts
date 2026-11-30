@@ -570,8 +570,8 @@ export function tubitak1507Degerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTa
       "Somut bir ret sebebi görünmüyor ama başvuru şartlarını tam değerlendirmek için eksik bilgi var.",
       gerekceler,
       [...uyarilar, `Eksik bilgiler: ${eksikAlanlar.join(", ")}.`],
-      undefined,
-      "25 Kasım 2026 (2026-2 çağrısı, uzatıldı; ön kayıt 23 Kasım)"
+      true,
+      "25 Kasım 2026 (2026-2 çağrısı, uzatıldı, kapandı)"
     );
   }
 
@@ -580,8 +580,8 @@ export function tubitak1507Degerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTa
     "Kuruluş, başvuru şartlarının tamamını (tür, ölçek, proje sayısı, ekip) sağlıyor ve somut bir ret sinyali yok. Hakem/GYK değerlendirmesi başvuru sonrası ayrı bir aşamadır.",
     gerekceler,
     uyarilar,
-    undefined,
-    "25 Kasım 2026 (2026-2 çağrısı, uzatıldı; ön kayıt 23 Kasım)"
+    true,
+    "25 Kasım 2026 (2026-2 çağrısı, uzatıldı, kapandı)"
   );
 }
 
@@ -1693,8 +1693,8 @@ export function tubitak1707Degerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTa
       "Girilen bilgilerle ön koşulların çoğu sağlanıyor, ancak bazı alanlar eksik.",
       gerekceler,
       [...uyarilar7, `Eksik bilgiler: ${eksikAlanlar.join(", ")}.`],
-      undefined,
-      "27 Kasım 2026 (2026-3 çağrısı, uzatıldı; ön kayıt 25 Kasım)"
+      true,
+      "27 Kasım 2026 (2026-3 çağrısı, uzatıldı, kapandı)"
     );
   }
 
@@ -1703,8 +1703,8 @@ export function tubitak1707Degerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTa
     "Girilen bilgilere göre başvuru şartlarının tamamı sağlanıyor. Hakem/GYK değerlendirmesi başvuru sonrası ayrı bir aşamadır.",
     gerekceler,
     uyarilar7,
-    undefined,
-    "27 Kasım 2026 (2026-3 çağrısı, uzatıldı; ön kayıt 25 Kasım)"
+    true,
+    "27 Kasım 2026 (2026-3 çağrısı, uzatıldı, kapandı)"
   );
 }
 
