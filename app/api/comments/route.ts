@@ -30,22 +30,24 @@ export async function POST(request: Request) {
     await initializeDatabase();
     await sql`INSERT INTO comments (name, email, comment, page, status) VALUES (${cleanName}, ${email.trim()}, ${cleanComment}, ${cleanPage}, 'pending')`;
 
-    // Notification email
-    try {
-      await fetch("https://formsubmit.co/ajax/beysultan34@gmail.com", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          name: cleanName,
-          email,
-          comment: cleanComment,
-          page: cleanPage,
-          _subject: "Koray Akdağ web sitesi yeni blog yorumu",
-          _template: "table",
-        }),
-      });
-    } catch {
-      // Ignore notification failures
+    // Bildirim e-postası (Resend; iletişim formuyla aynı yöntem). Hata yorumu engellemez.
+    const apiKey = process.env.RESEND_API_KEY;
+    if (apiKey) {
+      try {
+        await fetch("https://api.resend.com/emails", {
+          method: "POST",
+          signal: AbortSignal.timeout(15000),
+          headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            from: "korayakdag.com <onboarding@resend.dev>",
+            to: ["koray_akdag@hotmail.com"],
+            subject: "Web sitesi yeni blog yorumu",
+            html: `<p><b>Ad:</b> ${cleanName}</p><p><b>E-posta:</b> ${String(email).trim().replace(/</g, "&lt;")}</p><p><b>Sayfa:</b> ${cleanPage.replace(/</g, "&lt;")}</p><p><b>Yorum:</b></p><p>${cleanComment.replace(/\n/g, "<br>")}</p>`,
+          }),
+        });
+      } catch {
+        // Bildirim hatasını yoksay
+      }
     }
 
     return Response.json({ ok: true });
