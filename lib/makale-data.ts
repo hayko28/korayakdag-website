@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "kar-payi-avansinda-yil-sonu-geri-cagirma-riski",
+    title:
+      "Kasım'da Alınan Kâr Payı Avansı, Mart'ta Neden Bir Borca Dönüşebilir?",
+    excerpt:
+      "OPET 6 Mart'ta aldığı genel kurul yetkisiyle Kasım'da 1 milyar TL, Osmanlı Yatırım 6 Kasım'da 20 milyon TL kâr payı avansı dağıttı; ikisi de yılın ilk dokuz aylık kârına dayandı. Halka açık olmayan şirketler için de yol açık, ama aynı sınır geçerli: avans tutarı dönem kârının yarısını aşamaz ve yıl sonu kârı avanstan düşük çıkarsa fark ortaktan geri istenir.",
+    tag: "Strateji",
+    date: "1 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "demirbas-sinirinda-alim-tarihinin-vergi-etkisi",
     title:
       "13.500 TL'lik Bir Ekipman, Aralık'ta mı Ocak'ta mı Alınmalı?",
