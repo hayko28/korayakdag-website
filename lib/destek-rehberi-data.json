@@ -654,10 +654,7 @@
         "Sıfır faiz/kâr payı maliyetiyle işletme sermayesi",
         "Harcama belgesi yükü yok"
       ],
-      "basvuru": [
-        "Sözleşmeli bankalar: DenizBank, Yapı ve Kredi Bankası, Ziraat Bankası, Halkbank, Ziraat Katılım",
-        "İletişim: KOSGEB 444 1 567"
-      ],
+      "basvuru": "Başvuru, sözleşmeli bankaların (DenizBank, Yapı ve Kredi Bankası, Ziraat Bankası, Halkbank, Ziraat Katılım) şubelerine yapılır. İletişim: KOSGEB 444 1 567.",
       "kaynaklar": [
         "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
       ],

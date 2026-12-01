@@ -34,18 +34,23 @@ export default function BlogPage() {
       date="2026"
       readTime="12 Dakika"
       slug="tubitak-1501-1507-ar-ge-destekleri-2026"
-      programDurumu="acik"
+      programDurumu="kapali"
       sonBasvuruTarihi="1507: 25 Kasım 2026"
     >
-        <div className="rounded-2xl border-l-4 border-orange-500 bg-orange-50 p-8">
+        <div className="rounded-2xl border-l-4 border-amber-500 bg-amber-50 p-8">
           <h2 className="mb-4 text-2xl font-bold text-[#071A2F]">
-            🟠 Güncelleme (26 Ekim 2026): 1501 İkinci Çağrısı Kapandı, 1507 Başvuruları Sürüyor
+            🟠 Güncelleme (1 Aralık 2026): 1501 ve 1507&apos;nin 2026 Çağrıları Kapandı
           </h2>
           <p className="mb-6 leading-8 text-gray-700">
             TÜBİTAK 1501 Sanayi Ar-Ge Destek Programı&apos;nın 2026 yılı 2. çağrısı
             26 Ekim 2026 saat 23:59 itibarıyla kapandı. 1507 KOBİ Ar-Ge Başlangıç
-            Destek Programı&apos;nın 2. çağrısı ise hâlâ açık ve son başvuru tarihi
-            25 Kasım 2026 (9 Kasım 2026 duyurusuyla 11 Kasım&apos;dan uzatıldı). Aşağıdaki tabloda güncel çağrı takvimini bulabilirsiniz.
+            Destek Programı&apos;nın 2. çağrısı ise 9 Kasım 2026 duyurusuyla 11
+            Kasım&apos;dan uzatılan <strong>25 Kasım 2026 saat 23:59</strong>{" "}
+            itibarıyla kapandı. Yalnızca çağrı süresi içinde bir sistem hatası
+            nedeniyle başvuru yapamayan kuruluşlar, en geç{" "}
+            <strong>2 Aralık 2026 mesai bitimine kadar</strong> TÜBİTAK&apos;a
+            dilekçeyle başvurabiliyor. Aşağıdaki tabloda güncel çağrı takvimini
+            bulabilirsiniz.
           </p>
           <div className="overflow-x-auto rounded-xl border bg-white">
             <table className="w-full text-left text-sm md:text-base">
@@ -69,20 +74,21 @@ export default function BlogPage() {
                 <tr>
                   <td className="p-4 font-semibold">1507</td>
                   <td className="p-4">20.07.2026</td>
-                  <td className="p-4">09.11.2026, 23:59</td>
-                  <td className="p-4 font-semibold">11.11.2026, 23:59</td>
-                  <td className="p-4 font-semibold text-emerald-600">Açık</td>
+                  <td className="p-4">23.11.2026, 23:59</td>
+                  <td className="p-4 font-semibold">25.11.2026, 23:59</td>
+                  <td className="p-4 font-semibold text-red-600">Kapandı</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="mt-6 leading-8 text-gray-700">
-            1501 çağrısını bu dönem için kaçıran firmalar için en yakın alternatif
-            1507 Programı&apos;dır; ön kayıt işlemi PRODİS üzerinden yapılır ve ön
-            kayıt evraklarının çağrı kapanış tarihinden en az bir iş günü önce
-            TÜBİTAK&apos;a ulaşması gerektiğinden erken başvuru önerilir. 1501
-            Programı&apos;nın 3. çağrısı için TÜBİTAK&apos;ın resmi duyuru sayfası
-            takip edilmelidir; bu yazı yeni çağrı açıldığında güncellenecektir.
+            2026 yılında 1501 ve 1507 için yeni bir çağrı dönemi planlanmıyor.
+            Her iki program da genellikle yılda iki kez çağrıya çıktığından,
+            3. çağrı dönemi için TÜBİTAK&apos;ın resmî duyuru sayfası takip
+            edilmelidir; ön kayıt işlemi PRODİS üzerinden yapılır ve ön kayıt
+            evraklarının çağrı kapanış tarihinden en az bir iş günü önce
+            TÜBİTAK&apos;a ulaşması gerektiğinden erken başvuru önerilir. Bu
+            yazı yeni çağrı açıldığında güncellenecektir.
           </p>
         </div>
 
@@ -577,14 +583,15 @@ export default function BlogPage() {
               çıkmaktadır. 2026 yılı 2. çağrısı 20 Temmuz 2026&apos;da açıldı.
               1501 Programı&apos;nın son başvuru tarihi olan{" "}
               <strong>26 Ekim 2026</strong> itibarıyla bu çağrı kapanmıştır.
-              1507 Programı&apos;nda ise son başvuru tarihi{" "}
-              <strong>25 Kasım 2026</strong> olup (9 Kasım 2026 duyurusuyla 11 Kasım&apos;dan uzatılmıştır) başvurular devam etmektedir.
-              Kuruluş bazlı ön kayıt zorunlu olduğundan ve 1507 için ön kayıt
-              son tarihinin (23 Kasım) çağrı kapanışından önce geldiğinden,
-              PRODİS üzerindeki ön kayıt işleminin erken tamamlanması gerekir.
-              Proje hazırlık süreci en az 1-2 ay sürdüğünden teknik kurgunun
-              vakit kaybetmeden başlatılması önerilir. 1501&apos;in 3. çağrısı
-              açıldığında bu rehber güncellenecektir.
+              1507 Programı&apos;nda ise son başvuru tarihi, 9 Kasım 2026
+              duyurusuyla 11 Kasım&apos;dan uzatılan{" "}
+              <strong>25 Kasım 2026</strong> itibarıyla kapanmıştır. Her iki
+              çağrı da artık kapalıdır; yalnızca çağrı süresi içinde bir
+              sistem hatası nedeniyle başvuru yapamayan kuruluşlar en geç 2
+              Aralık 2026 mesai bitimine kadar TÜBİTAK&apos;a dilekçeyle
+              başvurabilir. 1501 ve 1507&apos;nin 3. çağrısı açıldığında bu
+              rehber güncellenecektir; proje hazırlık süreci en az 1-2 ay
+              sürdüğünden teknik kurguya şimdiden başlanması önerilir.
             </p>
           </div>
         </section>

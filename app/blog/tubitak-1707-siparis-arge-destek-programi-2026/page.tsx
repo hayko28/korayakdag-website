@@ -3,8 +3,8 @@ import Link from "next/link";
 import BlogLayout from "@/components/blog/BlogLayout";
 
 export const metadata: Metadata = {
-  title: "TÜBİTAK 1707 Sipariş Ar-Ge Destek Programı 2026-3 Çağrısı | Koray Akdağ",
-  description: "TÜBİTAK 1707 Sipariş Ar-Ge'de Müşteri Kuruluş - Tedarikçi KOBİ ortaklığı, 10 milyon TL bütçe üst sınırı, %40 hibe oranı ve 27 Kasım 2026 son başvuru tarihiyle güncel rehber.",
+  title: "TÜBİTAK 1707 Sipariş Ar-Ge Destek Programı 2026-3 Çağrısı (Kapandı) | Koray Akdağ",
+  description: "TÜBİTAK 1707 Sipariş Ar-Ge'de Müşteri Kuruluş - Tedarikçi KOBİ ortaklığı, 10 milyon TL bütçe üst sınırı, %40 hibe oranı. 2026-3 çağrısı 27 Kasım 2026'da kapandı, güncel rehber ve yeni döneme hazırlık bilgileri.",
   keywords: [
     "TÜBİTAK 1707",
     "Sipariş Ar-Ge Destek Programı",
@@ -32,24 +32,34 @@ export default function Tubitak1707Page() {
       readTime="13 Dakika"
       coverImage="https://images.unsplash.com/photo-1521737711867-e3b97375f902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
       slug="tubitak-1707-siparis-arge-destek-programi-2026"
-      programDurumu="acik"
+      programDurumu="kapali"
+      sonBasvuruTarihi="27 Kasım 2026"
     >
       {/* GİRİŞ / UYARI KUTUSU */}
-      <div className="rounded-2xl border-l-4 border-red-500 bg-red-50 p-8">
+      <div className="rounded-2xl border-l-4 border-amber-500 bg-amber-50 p-8">
         <h2 className="mb-4 text-2xl font-bold text-[#071A2F]">
-          🔴 2026-3 Çağrısı 1 Eylül&apos;de Açıldı, Son Başvuru 27 Kasım 2026 (Süre Uzatıldı)
+          🟠 Güncelleme (1 Aralık 2026): 2026-3 Çağrısı 27 Kasım&apos;da Kapandı
         </h2>
-        <p className="leading-8 text-gray-700">
-          TÜBİTAK, 2026 yılı için planladığı üç dönemlik{" "}
+        <p className="mb-4 leading-8 text-gray-700">
+          TÜBİTAK&apos;ın 2026 yılı için planladığı üç dönemlik{" "}
           <strong>1707 Siparişe Dayalı Ar-Ge Projeleri için KOBİ Destekleme
-          Çağrısı</strong>&apos;nın üçüncü ve bu yılki son dönemini{" "}
-          <strong>1 Eylül 2026</strong> tarihinde başvuruya açtı. Proje
-          önerileri, TEYDEB Proje Değerlendirme İzleme Sistemi (PRODİS)
-          üzerinden <strong>27 Kasım 2026&apos;ya</strong> kadar (9 Kasım 2026 duyurusuyla 13 Kasım&apos;dan uzatıldı)
-          gönderilebiliyor. Programın en ayırt edici özelliği, başvurunun tek
-          bir şirket tarafından değil, bir ihtiyaç sahibi Müşteri Kuruluş ile
-          bu ihtiyacı Ar-Ge yoluyla karşılayacak bir Tedarikçi KOBİ&apos;nin
-          birlikte yapması.
+          Çağrısı</strong>&apos;nın üçüncü ve bu yılki son dönemi, 9 Kasım 2026
+          duyurusuyla 13 Kasım&apos;dan uzatılan <strong>27 Kasım 2026 saat
+          23:59</strong> itibarıyla sona erdi. Yalnızca çağrı süresi içinde
+          bir sistem hatası nedeniyle başvuru yapamayan kuruluşlar, en geç{" "}
+          <strong>4 Aralık 2026 mesai bitimine kadar</strong> TÜBİTAK&apos;a
+          dilekçeyle başvurabiliyor; bu süre geçtikten sonra gelen talepler
+          değerlendirmeye alınmıyor. 2026 yılında yeni bir 1707 dönemi
+          planlanmıyor; bir sonraki çağrı TÜBİTAK&apos;ın resmî internet
+          sitesinden duyurulacak.
+        </p>
+        <p className="leading-8 text-gray-700">
+          Programın en ayırt edici özelliği, başvurunun tek bir şirket
+          tarafından değil, bir ihtiyaç sahibi Müşteri Kuruluş ile bu
+          ihtiyacı Ar-Ge yoluyla karşılayacak bir Tedarikçi KOBİ&apos;nin
+          birlikte yapması. Aşağıdaki rehber, yeni çağrı dönemine hazırlık
+          yapmak isteyenler için programın işleyişini ve şartlarını güncel
+          haliyle anlatmaya devam ediyor.
         </p>
       </div>
 
@@ -398,9 +408,13 @@ export default function Tubitak1707Page() {
                 <td className="p-4 font-semibold">Kuruluş Bazlı Ön Kayıt Son Tarihi</td>
                 <td className="p-4">25 Kasım 2026</td>
               </tr>
-              <tr>
+              <tr className="border-b">
                 <td className="p-4 font-semibold text-red-600">Son Başvuru (Çağrı Kapanışı)</td>
-                <td className="p-4 font-semibold text-red-600">27 Kasım 2026</td>
+                <td className="p-4 font-semibold text-red-600">27 Kasım 2026 (kapandı)</td>
+              </tr>
+              <tr>
+                <td className="p-4 font-semibold">Sistem Hatası Dilekçe Son Tarihi</td>
+                <td className="p-4">4 Aralık 2026 mesai bitimi</td>
               </tr>
             </tbody>
           </table>
@@ -413,9 +427,9 @@ export default function Tubitak1707Page() {
           birlikte yalnızca PRODİS üzerinden çevrimiçi gönderilir; İşbirliği
           Sözleşmesi&apos;nin başvuru anında imzalanmış olması zorunlu
           değildir, ancak proje kabul edildiğinde sözleşme imzalanmadan proje
-          sözleşmesi tamamlanamaz. 2026 yılında bu, programın üçüncü ve son
-          çağrı dönemidir; TÜBİTAK yeni bir dönem planlarsa duyuru resmî
-          internet sitesinden yapılır.
+          sözleşmesi tamamlanamaz. 2026-3, programın bu yılki üçüncü ve son
+          çağrı dönemiydi ve 27 Kasım 2026&apos;da kapandı; TÜBİTAK yeni bir
+          dönem planlarsa duyuru resmî internet sitesinden yapılır.
         </p>
       </section>
 
@@ -565,13 +579,26 @@ export default function Tubitak1707Page() {
           </div>
           <div className="rounded-2xl border p-8">
             <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
-              2026-3 çağrısını kaçırırsam ne zaman yeni bir dönem açılır?
+              2026-3 çağrısı kapandı, yeni bir dönem ne zaman açılır?
             </h3>
             <p className="leading-8 text-gray-700">
               2026-3, TÜBİTAK&apos;ın 2026 yılı için planladığı üçüncü ve son
-              1707 çağrı dönemidir. Yeni bir dönemin ne zaman açılacağı
-              TÜBİTAK tarafından ayrıca duyurulur; güncel çağrı takvimini
-              TÜBİTAK&apos;ın resmî internet sitesinden takip etmek gerekir.
+              1707 çağrı dönemiydi ve 27 Kasım 2026&apos;da kapandı. Yeni bir
+              dönemin ne zaman açılacağı TÜBİTAK tarafından ayrıca duyurulur;
+              güncel çağrı takvimini TÜBİTAK&apos;ın resmî internet
+              sitesinden takip etmek gerekir.
+            </p>
+          </div>
+          <div className="rounded-2xl border p-8">
+            <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
+              Çağrı kapandıktan sonra başvuru yapabilir miyim?
+            </h3>
+            <p className="leading-8 text-gray-700">
+              Hayır, kural olarak kapanan bir çağrıya başvuru yapılamaz. Tek
+              istisna, çağrı süresi içinde bir sistem hatası nedeniyle
+              başvuru gönderemeyen kuruluşların en geç 4 Aralık 2026 mesai
+              bitimine kadar TÜBİTAK&apos;a dilekçeyle başvurabilmesidir; bu
+              süre geçtikten sonra gelen talepler değerlendirmeye alınmaz.
             </p>
           </div>
         </div>
@@ -581,17 +608,16 @@ export default function Tubitak1707Page() {
       <section className="mt-24 scroll-mt-24">
         <div className="rounded-2xl border-l-4 border-orange-500 bg-orange-50 p-8">
           <h3 className="mb-4 text-2xl font-bold text-[#071A2F]">
-            🤝 1707 Sipariş Ar-Ge Başvuru Dosyanızı Birlikte Hazırlayalım
+            🤝 Yeni Çağrı Dönemine Şimdiden Hazırlanın
           </h3>
           <p className="leading-8 text-gray-700">
-            Müşteri Kuruluş - Tedarikçi KOBİ işbirliğini doğru kurgulamak,
-            Ekonomik Fizibilite Raporu&apos;nu ve İşbirliği Sözleşmesi&apos;ni
-            eksiksiz hazırlamak, 27 Kasım 2026 son başvuru tarihine kadar
-            PRODİS sürecini yönetmek projenizin desteklenme olasılığını
-            doğrudan etkiler.{" "}
+            2026-3 çağrısı kapandı, ancak Müşteri Kuruluş - Tedarikçi KOBİ
+            işbirliğini kurmak, Ekonomik Fizibilite Raporu&apos;nu ve
+            İşbirliği Sözleşmesi&apos;ni hazırlamak zaman alan adımlardır.
+            Yeni çağrı dönemi açıldığında hazır olmak için başvuru dosyanızı
+            şimdiden birlikte kurgulayabiliriz.{" "}
             <Link href="/#contact" className="text-orange-600 underline">
-              Başvuru dosyanızı birlikte değerlendirmemiz için bizimle
-              iletişime geçin.
+              Projenizi değerlendirmemiz için bizimle iletişime geçin.
             </Link>
           </p>
         </div>
@@ -612,11 +638,11 @@ export default function Tubitak1707Page() {
           ilişkisine dayanan Ar-Ge projeleri için önemli bir fırsat sunuyor.
         </p>
         <p className="text-lg leading-9 text-gray-700">
-          27 Kasım 2026 son başvuru tarihine kadar kalan süre içinde uygun
-          bir Müşteri Kuruluş veya Tedarikçi KOBİ ortağı belirleme, kuruluş
-          bazlı ön kayıt işlemlerini tamamlama ve Ekonomik Fizibilite
-          Raporu&apos;nu hazırlama adımlarına vakit kaybetmeden başlanması
-          önerilir.
+          2026-3 çağrısı 27 Kasım 2026&apos;da kapandı ve 2026 yılında yeni
+          bir dönem planlanmıyor. Yeni çağrı dönemi açılana kadar uygun bir
+          Müşteri Kuruluş veya Tedarikçi KOBİ ortağı belirleme, kuruluş bazlı
+          ön kayıt işlemlerini tamamlama ve Ekonomik Fizibilite
+          Raporu&apos;nu hazırlama adımlarına şimdiden başlanması önerilir.
         </p>
       </section>
 
@@ -651,7 +677,7 @@ export default function Tubitak1707Page() {
       </section>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bir KOBİ olarak Müşteri Kuruluş bulmadan tek başıma başvurabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Hayır. 1707 Sipariş Ar-Ge'de başvuru mutlaka bir Müşteri Kuruluş ve en az bir Tedarikçi KOBİ'nin ortak imzasıyla yapılır. Tek başınıza başvurmak istiyorsanız TÜBİTAK 1501 veya 1507 gibi ortaklık şartı olmayan programlar değerlendirilebilir."}},{"@type":"Question","name":"Büyük ölçekli bir şirket Tedarikçi Kuruluş olabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Tedarikçi Kuruluş her zaman KOBİ ölçeğinde olmak zorundadır. Müşteri Kuruluş ise KOBİ veya büyük ölçekli işletme olabilir."}},{"@type":"Question","name":"Destek geri ödemeli mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır, TÜBİTAK'ın verdiği %40'lık pay geri ödemesiz hibedir. Ancak Müşteri Kuruluş ve Tedarikçi Kuruluş kendi katkı paylarını kendi kaynaklarından karşılar; bu kısım bir hibe değil, tarafların doğrudan finansmanıdır."}},{"@type":"Question","name":"Birden fazla Tedarikçi Kuruluş aynı projede yer alabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet, her biri KOBİ olmak şartıyla birden fazla Tedarikçi Kuruluş proje ortağı olabilir. Ancak bir projede yalnızca bir Müşteri Kuruluş bulunabilir."}},{"@type":"Question","name":"2026-3 çağrısını kaçırırsam ne zaman yeni bir dönem açılır?","acceptedAnswer":{"@type":"Answer","text":"2026-3, TÜBİTAK'ın 2026 yılı için planladığı üçüncü ve son 1707 çağrı dönemidir. Yeni bir dönemin ne zaman açılacağı TÜBİTAK tarafından ayrıca duyurulur; güncel çağrı takvimini TÜBİTAK'ın resmî internet sitesinden takip etmek gerekir."}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bir KOBİ olarak Müşteri Kuruluş bulmadan tek başıma başvurabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Hayır. 1707 Sipariş Ar-Ge'de başvuru mutlaka bir Müşteri Kuruluş ve en az bir Tedarikçi KOBİ'nin ortak imzasıyla yapılır. Tek başınıza başvurmak istiyorsanız TÜBİTAK 1501 veya 1507 gibi ortaklık şartı olmayan programlar değerlendirilebilir."}},{"@type":"Question","name":"Büyük ölçekli bir şirket Tedarikçi Kuruluş olabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Tedarikçi Kuruluş her zaman KOBİ ölçeğinde olmak zorundadır. Müşteri Kuruluş ise KOBİ veya büyük ölçekli işletme olabilir."}},{"@type":"Question","name":"Destek geri ödemeli mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır, TÜBİTAK'ın verdiği %40'lık pay geri ödemesiz hibedir. Ancak Müşteri Kuruluş ve Tedarikçi Kuruluş kendi katkı paylarını kendi kaynaklarından karşılar; bu kısım bir hibe değil, tarafların doğrudan finansmanıdır."}},{"@type":"Question","name":"Birden fazla Tedarikçi Kuruluş aynı projede yer alabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet, her biri KOBİ olmak şartıyla birden fazla Tedarikçi Kuruluş proje ortağı olabilir. Ancak bir projede yalnızca bir Müşteri Kuruluş bulunabilir."}},{"@type":"Question","name":"2026-3 çağrısı kapandı, yeni bir dönem ne zaman açılır?","acceptedAnswer":{"@type":"Answer","text":"2026-3, TÜBİTAK'ın 2026 yılı için planladığı üçüncü ve son 1707 çağrı dönemiydi ve 27 Kasım 2026'da kapandı. Yeni bir dönemin ne zaman açılacağı TÜBİTAK tarafından ayrıca duyurulur; güncel çağrı takvimini TÜBİTAK'ın resmî internet sitesinden takip etmek gerekir."}},{"@type":"Question","name":"Çağrı kapandıktan sonra başvuru yapabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Hayır, kural olarak kapanan bir çağrıya başvuru yapılamaz. Tek istisna, çağrı süresi içinde bir sistem hatası nedeniyle başvuru gönderemeyen kuruluşların en geç 4 Aralık 2026 mesai bitimine kadar TÜBİTAK'a dilekçeyle başvurabilmesidir; bu süre geçtikten sonra gelen talepler değerlendirmeye alınmaz."}}]}) }}
       />
     </BlogLayout>
   );
