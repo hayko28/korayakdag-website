@@ -2912,6 +2912,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Hem yıllık hem aylık bazda üç ana sektörün birden artış göstermesi nisandan beri ilk kez görülüyor. Tek bir aylık veriden kalıcı bir trend çıkarmak için henüz erken, ama imalat ve sermaye malı tarafındaki canlanmayı 2027 bütçe/üretim planlamasında bir referans noktası olarak değerlendirmelerini öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "31 Ekim 2026",
+    eklendiTarihi: "2026-12-01",
+    baslik:
+      "Ticaret Bakanlığı, Marka ve Turquality Desteğine İlişkin Genelge'de kapsamlı değişiklik yaptı",
+    ozet:
+      "Ticaret Bakanlığı'nın 31 Ekim 2026'da duyurduğu güncellemeyle Marka ve Turquality Desteğine İlişkin Genelge'ye yeni destek unsurları eklendi: danışmanlık kapsamında satın alınacak veya kiralanacak yazılım ürün/hizmetleri için Teknolojik Ürün Belgesi (TÜR Belgesi) şartı getirildi, hedef pazar başına verilen 5 yıllık destek süresinin sonuna kullanılmayan yıllar bir defaya mahsus eklenebilecek, Türk ihraç ürünleri fuarlarına katılım yüzde 75 oranında ve destek üst limitinden muaf şekilde desteklenecek. Ayrıca yurt dışındaki alıcı ve kamu temsilcilerinin Türkiye'de ağırlanmasına yönelik tanıtım faaliyetleri ile bayi/distribütör satış noktalarında marka odaklı teşhir alanları oluşturulması da destek kapsamına alındı.",
+    kaynakUrl:
+      "https://www.bloomberght.com/turk-markalarinin-rekabet-gucunu-artiracak-destekler-uygulamaya-alindi-3792982",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Danışmanlık kapsamında yazılım alımı planlayan Turquality/Marka Destek Programı firmalarına, tedarikçinin TÜR Belgesi'ne sahip olup olmadığını satın alma öncesi kontrol etmelerini öneririm; aksi halde o kalem destek kapsamı dışında kalabilir. Yurt dışı bayi/distribütör ağı olan firmalara da teşhir alanı desteğini mevcut genelge metniyle birlikte değerlendirmelerini öneririm.",
+  },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "2 Kasım 2026",
+    eklendiTarihi: "2026-12-01",
+    baslik:
+      "Bakan Kacır: İmalat sanayinde kurumlar vergisi yüzde 12,5'e indirildi, son bir yılda 10.285 teşvikli yatırım tamamlandı",
+    ozet:
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TBMM Plan ve Bütçe Komisyonu'ndaki 2027 yılı bütçe sunumunda imalat sanayinde kurumlar vergisi oranının yüzde 12,5'e indirildiğini açıkladı. Kacır, son bir yılda tamamlanan teşvikli yatırım proje sayısının 10.285'e, bu projelerin toplam tutarının 1 trilyon 263 milyar TL'ye ulaştığını, teşvik edilen yatırımlarla son bir yılda 231.685 kişilik istihdam oluştuğunu belirtti. İmalat sanayi katma değerinin son bir yılda yüzde 9,7 artışla 259 milyar dolara çıktığını, Ar-Ge harcamasının GSYH'ye oranının yüzde 1,55'e yükseldiğini de sözlerine ekledi.",
+    kaynakUrl:
+      "https://www.foreks.com/haber/detay/6ae89133422c786f3f7aee1f/FRKS/tr/yenileme-bakan-kacir-imalat-sanayi-katma-degerimiz-son-bir-yilda-yuzde-9-7-artarak-259-milyar-dolara-yukseldi-02-11-26/",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: İmalat sanayinde kurumlar vergisi oranının yüzde 12,5'e inmesi ciddi bir maliyet avantajı olabilir, ama bu indirimin hangi faaliyet ve kazanç türlerini kapsadığı şirketten şirkete değişebilir. İmalat faaliyeti olan işletmelere, kendi durumlarının bu indirimin şartlarını karşılayıp karşılamadığını mali müşavirleriyle teyit etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
