@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-11-30",
+  "sonGuncelleme": "2026-12-01",
   "programlar": [
     {
       "id": "istihdami-koruma-destek-programi-2026",
@@ -2215,14 +2215,14 @@
       "id": "tubitak-innowwide-5-cagri",
       "ad": "Innowwide 5. Çağrı (Yenilikçi KOBİ'ler için Avrupa Ortaklığı)",
       "kurum": "TÜBİTAK",
-      "durum": "acik",
+      "durum": "kapali",
       "sonBasvuruTarihi": "2026-12-01",
       "kaynakUrl": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi",
       "ilkTespitTarihi": "2026-11-30",
       "yeniIlanBildirildi": true,
       "ucGunKalaBildirildi": false,
       "sonBildirilenTarih": "2026-12-01",
-      "not": "Son başvuru 1 Aralık 2026 14:00 (CET). Avrupa dışı pazar fizibilitesi; 70 en yüksek puanlı projeye %70 destek, proje başına 60.000 avroya kadar. 2026-11-30 tespit edildi, yarın kapanıyor."
+      "not": "Son başvuru 1 Aralık 2026 14:00 (CET). Avrupa dışı pazar fizibilitesi; 70 en yüksek puanlı projeye %70 destek, proje başına 60.000 avroya kadar. 2026-11-30 tespit edilerek e-posta gönderildi; 2026-12-01 14:00 CET kapandı."
     },
     {
       "id": "tubitak-1832-yesil-donusum-2026-3",
@@ -2274,7 +2274,7 @@
       "yeniIlanBildirildi": false,
       "ucGunKalaBildirildi": false,
       "sonBildirilenTarih": "2026-12-04",
-      "not": "Proje başına 5-20 milyon TL, azami %75; yalnızca KAYS üzerinden çevrim içi; taahhütname 11 Aralık 2026 17:00. İkincil kaynak (basın), İSTKA resmî rehberiyle teyit edilmeli; İstanbul ile sınırlı."
+      "not": "Proje başına 5-20 milyon TL, azami %75; yalnızca KAYS üzerinden çevrim içi; taahhütname 11 Aralık 2026 17:00. İkincil kaynak (basın), İSTKA resmî rehberiyle teyit edilmeli; İstanbul ile sınırlı. DOĞRULAMA GEREKLI: İSTKA resmî sitesi (istka.istanbul) şu anda erişilemiyor, e-posta bildirimi hala yapılmadı."
     },
     {
       "id": "eic-accelerator-open-2026",
@@ -2287,7 +2287,7 @@
       "yeniIlanBildirildi": false,
       "ucGunKalaBildirildi": false,
       "sonBildirilenTarih": "2026-12-17",
-      "not": "Son tarih 17 Aralık 2026. Türkiye katılımcısı için uygunluk ve ulusal destek koşulları DOĞRULANAMADI; TÜBİTAK Ufuk Avrupa ofisi / Funding & Tenders Portal ile teyit edilmeli."
+      "not": "Son tarih 17 Aralık 2026. Türkiye katılımcısı için uygunluk ve ulusal destek koşulları DOĞRULANAMADI; TÜBİTAK Ufuk Avrupa ofisi / Funding & Tenders Portal ile teyit edilmeli. DOĞRULAMA GEREKLI — e-posta bildirimi yapılmadı."
     }
   ]
 }
