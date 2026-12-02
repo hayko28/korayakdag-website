@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "sirket-birlesmesinde-ttk-155-kolayligi",
+    title:
+      "Bir Holdingin İçindeki İki Şirketi Birleştirmek Neden Sanıldığından Hızlı?",
+    excerpt:
+      "Türk Ticaret Kanunu'nun 155. maddesine göre devralan şirket, devrolunan şirketin oy hakkı veren tüm paylarına sahipse birleşme raporu, bağımsız denetim ve genel kurul onayı aranmıyor; karar yönetim kurulunun kendi kararıyla alınabiliyor. Ama bu kısayol yalnızca sermaye şirketleri arasında geçerli, Rekabet Kurulu bildirimini de ortadan kaldırmıyor.",
+    tag: "Kurumsal Gelişim ve Değerleme",
+    date: "2 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "kar-payi-avansinda-yil-sonu-geri-cagirma-riski",
     title:
       "Kasım'da Alınan Kâr Payı Avansı, Mart'ta Neden Bir Borca Dönüşebilir?",
