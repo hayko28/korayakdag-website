@@ -2940,6 +2940,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: İmalat sanayinde kurumlar vergisi oranının yüzde 12,5'e inmesi ciddi bir maliyet avantajı olabilir, ama bu indirimin hangi faaliyet ve kazanç türlerini kapsadığı şirketten şirkete değişebilir. İmalat faaliyeti olan işletmelere, kendi durumlarının bu indirimin şartlarını karşılayıp karşılamadığını mali müşavirleriyle teyit etmelerini öneririm.",
   },
+  {
+    kurum: "SPK",
+    tarih: "12-13 Kasım 2026",
+    eklendiTarihi: "2026-12-02",
+    baslik:
+      "Borsada üç farklı yapısal hamle: Investco Holding'den halka arz, Ata Turizm'den birleşme, Loras Holding'den sermaye tavanı başvurusu",
+    ozet:
+      "Kamuyu Aydınlatma Platformu'na yapılan bildirimlere göre Investco Holding, yüzde 100 bağlı ortaklığı REM Girişim Sermayesi Yatırım Ortaklığı için 12 Kasım 2026'da SPK'ya halka arz başvurusunda bulundu. Ata Turizm, yüzde 100 bağlı ortaklıkları Gökyüzü Balonculuk ve Kapadokya Balonculuk'u tasfiyesiz ve kolaylaştırılmış usulle kendi bünyesinde birleştirmek için SPK'ya başvurdu; Loras Holding ise kayıtlı sermaye tavanını 1,2 milyar TL'den 15 milyar TL'ye çıkarmak üzere SPK ve Ticaret Bakanlığı'na başvuru kararı aldı.",
+    kaynakUrl:
+      "https://www.cnbce.com/borsa/3-sirketten-spkya-basvuru-halka-arz-birlesme-ve-sermaye-tavani-hamleleri-h41787",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Üç başvuru da henüz SPK onay sürecinde, kesinleşmiş bir işlem değil. Grup şirketleri arasında birleşme veya kayıtlı sermaye tavanı artırımı planlayan holding yapılarına, bu başvuruların hangi usul üzerinden ilerlediğini kendi yapılarıyla karşılaştırmalarını öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "19 Kasım 2026 (2025 ETBİS verileri ve 2027 sektör değerlendirmesi)",
+    eklendiTarihi: "2026-12-02",
+    baslik:
+      "Türkiye'de e-ticaret hacmi 2025'te 4,57 trilyon TL'ye çıktı, 2027'de 8,5 trilyon TL'yi aşması bekleniyor",
+    ozet:
+      "Ticaret Bakanlığı'nın ETBİS verilerine göre Türkiye'de e-ticaret hacmi 2025'te bir önceki yıla göre yüzde 52,2 artışla 4,57 trilyon TL'ye, işlem sayısı ise 5,94 milyar adede ulaştı. 19 Kasım 2026'da paylaşılan bir sektör değerlendirmesinde, Orta Vadeli Program'ın 2027 için öngördüğü yüzde 4,2'lik büyüme ve e-ticaretin toplam ticaret içindeki payının yüzde 19,3'e çıkması hedefi baz alınarak, pazar hacminin 2026'da 6,3-6,5 trilyon TL'ye, 2027'de ise 8,5 trilyon TL'nin üzerine çıkabileceği öngörülüyor.",
+    kaynakUrl:
+      "https://www.foreks.com/haber/detay/6afeadb44b18523914465594/PICNEWS/tr/e-ticaret-pazarinda-2027-icin-85-trilyon-tl-beklentisi-19-11-26/",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Bu büyüme oranları resmi bir veri değil, sektör değerlendirmesine dayanan bir öngörü. Yıllık satış planlamasını tek bir tahmine bağlamadan, eğitim/danışmanlık ve elektronik gibi internet harcamalarında yüksek büyüme gösteren kategorilerdeki eğilimi kendi e-ticaret kanalınızın verileriyle karşılaştırmanızı öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
