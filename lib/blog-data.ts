@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "tobb-nefes-kredisi-5-milyon-tl-basvuru-sartlari-2026",
+    title: "TOBB Nefes Kredisi 5 Milyon TL'ye Çıktı: Başvuru Şartları, Faiz Oranı ve Süreç",
+    excerpt: "TOBB, Kredi Garanti Fonu ve sekiz banka iş birliğiyle yürütülen Nefes Kredisi'nde 3 Kasım 2026'dan itibaren firma başına azami kredi tutarı 5 milyon TL'ye çıkarıldı. Kimler başvurabilir, faiz oranı, vade, oda faaliyet belgesi süreci, hangi bankalar katılıyor ve dikkat edilmesi gerekenlerle güncel rehber.",
+    category: "KOBİ FİNANSMANI • TOBB NEFES KREDİSİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1741275273025-56dbe819d03a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "2027-yeniden-degerleme-orani-sirketlere-etkisi",
     title: "2027 Yeniden Değerleme Oranı %27,83 Oldu: Şirketinizin Vergi, Harç ve Ceza Tutarlarını Nasıl Etkileyecek?",
     excerpt: "TÜİK'in 3 Kasım 2026'da açıkladığı Ekim ayı Yİ-ÜFE verileriyle, VUK mükerrer 298. madde uyarınca 2027 yılı yeniden değerleme oranı %27,83 olarak hesaplandı. Fatura düzenleme sınırından özel usulsüzlük cezalarına, harçlardan motorlu taşıtlar vergisine hangi kalemlerin artacağı, Cumhurbaşkanı'nın indirim yetkisi ve şirketlerin yıl sonu öncesi yapması gerekenlerle güncel rehber.",
