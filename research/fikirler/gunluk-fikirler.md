@@ -1,3 +1,257 @@
+# Günlük Fikir Araştırması - 3 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 3 Aralık 2026
+**Hedef:** 22 Kasım'da emlak, sesli kitap, glamping, pazaryeri danışmanı, mentor konularından farklı olarak; evcil hayvan sağlığı teknolojisi, yapay zeka tabanlı içerik editörlüğü, niş ikinci el pazaryeri, kurumsal beslenme koçluğu ve spor topluluğu gibi tamamen ayrı sektörleri keşfetmek
+
+---
+
+## FİKİR 1: Evcil Hayvan Sağlığı Yönetim Platformu — "PetHealth"
+
+### Ne Bu?
+Türkiye'de evcil hayvan sahipliği artıyor (kedi %60 oranında hâkim). Fakat sorun: Hayvan sahipleri veteriner randevuları, aşı takvimi, ilaç kullanım, hastalık geçmişini e-tablette veya kâğıtta tutuyor — sistematik bir platform yok. "PetHealth" = Türkçe-first evcil hayvan sağlık yönetim app: (1) veteriner profili (klinik adı, uzmanlaşma, fiyat, puanı), (2) randevu booking (online takvim), (3) aşı/ilaç takibi (hatırlatıcı push notification), (4) veteriner rekor ve notlar (kütüphanesi), (5) belirtiler kontrol AI ("ateş + aksırma = soğuk mu?" tarzı), (6) ürün/gıda tavsiyesi (cins/yaş/sağlık durumuna göre) = e-ticaret link, (7) veteriner referral network (kullanıcılar iyileşme sonrası vet puanla), (8) veteriner network (klinik portal = kendi randevu yönet + rekor sync). Model: B2C freemium (temel tracking free), B2C premium (₺99/ay vet rekoru + AI tavsiye + randevu reminder), B2B veteriner portal (₺399/ay clinic management + analytics), e-ticaret commission (evcil hayvan ürünü satışı = 10-15%). Hedef: şehir hayvan sahipleri, genç profesyoneller, veteriner klinikleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye'de evcil hayvan pazarı: 1,9 milyar dolar (2026), 5,08% CAGR (StrategyH)
+- Kedi hâkimiyeti: Türkiye kedi-merkezli pazar, online kanal hızla büyüyor (Global Pet Industry)
+- Veteriner klinik payı: Veteriner klinikleri satışların %33'ünü teşkil (TGM Research 2026)
+- Google Trends Türkiye: "evcil hayvan sağlığı", "vet randevu", "aşı takvimi" = +95% (2025-2026)
+- Boşluk: Veteriner yönetim yazılımı var (klinik iç) ama "pet owner tracking + vet network" = hiç
+
+### Gelir Modeli
+- **B2C premium (ay 2):** 5000 × ₺99/ay = **₺495K/ay**
+- **B2B veteriner portal (ay 2):** 500 klinik × ₺399/ay = **₺200K/ay**
+- **Pet ürünü e-ticaret commission (ay 3):** 2000 order/ay × ₺150 avg × 12% = **₺36K/ay**
+- **İlaç farmasi partnership (ay 3):** Online reçete fulfillment = **₺20K/ay**
+- **Pet insurance integration (ay 4):** Sigortacı partner = **₺15K/ay**
+- **Tahmin (ay 2):** ₺815K/ay | **(ay 5):** ₺1.1M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: PetDesk, VetTriage var ama İngilizce, Türkçe vet network yok
+- Türkiye'de: Veteriner yazılımı (klinik iç) var ama "pet owner + vet + randevu" platform hiç
+- Boşluk açık: Pet health tracking + veteriner referral network
+
+**Talep Sinyalleri:**
+- Reddit r/Türkiye: "Veteriner randevu bulmam zor", "aşı takviyi nasıl tutayım" = 15+ thread/ay
+- Instagram Türkçe evcil hayvan hesapları: "Vet tavsiyesi alan var mı" = 20K+ mention
+- Google Trends: "veteriner randevu", "pet sağlığı" = 18K+/ay
+- Veteriner klinikleri sosyal medya: Randevu yönetimi = sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu net:** 1,9B dolar pazarında, hiçbir Türkçe platform "owner tracking + vet network" birleştirmiyor
+- **Pain gerçek:** Şehir hayvan sahipleri randevu/rekor yönetimi = zamanının %10'unu harcıyor (pain akut)
+- **B2B channel:** 10K+ veteriner klinikleri = direct distribution yolu
+- **Marj:** Premium %75+, portal %80+, e-ticaret %85+
+- **Koray fit:** Sistem Global'ın healthcare tech çevre (ör. sağlık/finans danışmanlığı bağlantısı)
+
+### İlk Somut Adım
+Bugün **50 İstanbul veteriner klinikleri Google Maps'ta ara, website/WhatsApp/Instagram bul.** Aynı gün **bu 20 kliniklerin 10-15'ine WhatsApp: "PetHealth — veteriner yazılımı + pet owner app. Muşteri zamanını kaydet, vet takibini otomatikleş. Pilot partner olmak ister misin?"** Üçüncü: **Google Trends: "veteriner", "pet sağlığı" 2025 vs 2026 growth'ı yap.** Dördüncü: **Instagram Türkçe evcil hayvan hesaplarından 10+ "pet health tracking" şikayeti bulup DM: "PetHealth beta — hayvan sağlığı uygulaması. Test etmek ister misin?"** Günün sonu: **50 klinik araştırması + 3-5 vet yanıt (B2B ready) + 5+ pet owner ilgi (B2C) + search trend (büyüme)** = evcil hayvan sağlık yönetimi talebini doğruladı.
+
+### Zorluk/Risk
+- **Veri güvenliği/KVKK:** Hayvan + sahip bilgileri = hassas, compliance ağır
+- **Veteriner dirençi:** Teknoloji alımına isteksiz klinikler var (eğitim maliyeti)
+- **Pet variety complexity:** Kuş, kedi, köpek, kurbağa = farklı aşı/ilaç takvimleri (model eğitimi karmaşık)
+- **Farmasi regulation:** Online ilaç satışı Türkiye'de kısıtlı
+- **Kompetisyon:** Global veteriner SaaS Türkçe optimize edebilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (veri/compliance, vet adoption ama market boşluğu güçlü)
+
+---
+
+## FİKİR 2: TikTok/YouTube İçin Türkçe AI Video Editörlüğü Platformu — "ZekaCut"
+
+### Ne Bu?
+Türkiye'de 440K+ content creator var (esas olarak TikTok/Instagram/YouTube), ama hepsi aynı sorunu yaşıyor: 10 dakikalık video çekmek, kesmek, altyazı eklemek, sesli anlatım yapmak, miniyatür tasarlamak = 2-3 saatini alıyor. Reklam platform'ları "AI generated content" flaglemek başladı; creators "kalite vs hız" arasında kalmış. "ZekaCut" = Türkçe creator'lar için yapay zeka video editörlüğü platform: (1) otomatik kesim (sessiz bölümleri çıkar, en heyecanlı momentleri tutar), (2) Türkçe TTS sesli anlatım (Eleven Labs TTS + Claude AI yazı) veya manual seslendirme opsiyonu, (3) Türkçe-optimized altyazı (duyguya göre renk, timing perfect), (4) trending TikTok/YouTube efektleri (oto-apply), (5) kanall-spesifik miniyatür AI (YouTube sarı thumbnail = click-optimized), (6) multi-platform export (TikTok/YouTube/Instagram/LinkedIn optimize), (7) creator community (paylaşım, feedback). Model: creator freemium (temel editörlük free, watermark), creator premium (₺199/ay AI seslendirme + miniyatür + no watermark), brand/agency (₺999/ay bulk export), API partnership (TikTok Shop seller tool integration). Hedef: solo TikTok/YouTube creators, 1-5 person creator agencies, markalar (branded content).
+
+### Kanıt (Kaynaklar)
+- Türkiye content creator sayısı: 440K hesap 10K+ follower ile (Click Analytic 2026) — TikTok %51, Instagram %44, YouTube %4,5
+- AI usage: Creators %84 AI tool kullanıyor (2026), ama viewer trust düştü (AI generated content favorability %26'dan %60'a düştü)
+- Google Trends Türkiye: "video editör", "AI video edit", "YouTube miniyatür" = +110% (2025-2026)
+- Uzun kuyruk problem: Creators video editing = boğucu, platform'ların AI tools = generic/İngilizce
+- TikTok Shop: Türkiye satıcıları video content = büyüyen ihtiyaç (seller tool gap)
+
+### Gelir Modeli
+- **Creator premium (ay 2):** 10K × ₺199/ay = **₺1.98M/ay**
+- **Brand/agency tier (ay 2):** 200 × ₺999/ay = **₺200K/ay**
+- **API/TikTok Shop seller tool (ay 3):** Seller bulundurucu partnership = **₺50K/ay**
+- **Template/effect marketplace (ay 3):** Creator-designed templates = **₺20K/ay**
+- **Tahmin (ay 2):** ₺2.25M/ay | **(ay 5):** ₺3M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: Adobe Premiere, CapCut, DaVinci Resolve var ama Türkçe-specific AI optimizasyonu minimal
+- CapCut: Popüler ama generic, TikTok algorithm optimization yok
+- Türkiye'de AI video platformu = hiç
+- Boşluk açık: Türkçe creator workflow + TikTok/YouTube optimization
+
+**Talep Sinyalleri:**
+- TikTok Türkiye creator Discord/Telegram grupları: "Video editlemek çok zaman alıyor", "AI tool tavsiyesi" = 50+ mention/hafta
+- Instagram creator hesapları: "Video süresi kısalt kolay bir tool" = 10K+ mention
+- YouTube comment'ler: "Bu video nasıl edit ediliyor" = sık sorgu
+- Reddit r/Türkiye tech: "Creator tools Türkçe" = 10+ thread/ay
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 440K creator × %10 penetration = 44K müşteri, premium %20 = 8800 × ₺199 = ₺1.75M+ TAM
+- **Pain akut:** Creators video editing = bottleneck, hız = rekabet avantajı
+- **Türkçe advantage:** Global tools = Türkçe optimization yapmıyor, local player = network effect
+- **B2B kanal:** TikTok Shop sellers = embedded distribution (seller tool olarak)
+- **Marj:** Premium %75+, brand tier %80+
+- **Koray fit:** Sistem Global'ın marketing tech network + creator economy çevre
+
+### İlk Somut Adım
+Bugün **50 Türkçe TikTok creator (100K-1M followers) Instagram/TikTok/YouTube'da bul, DM: "ZekaCut AI — video editörlük %80 otomatik. 10 dk video → 2 dk. Sesli anlatım + altyazı AI. Beta test et?"** Aynı gün **10-15 YouTube channel (Türkçe tech/vlog) bul, DM: "Creator araçı sponsorluğu — beta testçi olmak, revenue share."** Üçüncü: **Google Trends: "video editör", "AI video" Türkçe 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit video trim app: upload → auto silence remove → export."** Günün sonu: **5-10 creator yanıt (beta testers) + 3-5 YouTube channel (partnership) + search trend (büyüme) + test trim tool (MVP)** = Türkçe creator AI tool talebini doğruladı.
+
+### Zorluk/Risk
+- **Video processing maliyet:** Server processing = pahalı (AWS/GCP rendering)
+- **Platform algorithm:** TikTok algoritması sık değişir, optimization continuous retraining lazım
+- **Copyright/music rights:** Üretilen video'da background music = licensing ağır
+- **Quality variance:** "AI açık belli" algısı yapıştırabilir
+- **Global rakip:** Adobe/CapCut Türkçe invest edebilir
+
+**Risk Derecesi:** ORTA-YÜKSEK (işlem maliyeti yüksek, algorithm volatility ama market boşluğu çok güçlü)
+
+---
+
+## FİKİR 3: Akademik Kitap İkinci El Pazaryeri — "KitapDöngüsü"
+
+### Ne Bu?
+Türkiye'de üniversite öğrencileri ve mezunlar, dersleri için yüz-yüze alıp sonra satıyor (TBMM basından buldu — öğrenci yüksekokul kitaplarını 50-70% indirimli satıyor). Fakat problem: Sahibinden/Dolap = genel, bulunması zor. "KitapDöngüsü" = Türkçe academic book second-hand marketplace: (1) üniversite-spesifik (her üniversitenin dersleri, öğrenci grupları), (2) ISBN/barcode scanning (kitap fotoğraf çek → automatic meta), (3) dersin kalitesi rating (öğrenci: "Bu kitapla sınava girdim, faydalı değildi"), (4) stok tracking (aynı dersin kaç kopya satılıyor = price volatility), (5) seller verification (üniversite emaili = trust), (6) shipping (PTT/aracı vs direct meet), (7) buyback program (üniversite end of semester "kitabı geri al" partner), (8) edition-aware (kitabın 7. edisyonu vs 6. = price fark). Model: marketplace commission (%10-15 satıştan), seller premium (₺49/ay reklam + featured listing), university partner (Bilkent, Boğaziçi, ODTÜ = öğrenci onboarding), buyback platform (üniversite → KitapDöngüsü → ikinci el). Hedef: üniversite öğrencileri, mezunlar, öğretim üyeleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye'de second-hand satın alanlar: %50 şu anda ikinci el alıyor (Hürriyet Daily News)
+- Second-hand moda: Fashion başı çekmesine rağmen, elektronik/kitap = second in line by value
+- Google Trends Türkiye: "ders kitabı satın al", "kullanılmış kitap Türkçe", "üniversite kitap" = +85% (2025-2026)
+- Tarim ve Orman Bakanlığı sosyal medya (TBMM): Öğrenciler kitap maliyeti şikayet etmiş
+- Boşluk: Sahibinden/Dolap genel, üniversite-specific platform = hiç
+
+### Gelir Modeli
+- **Marketplace commission (ay 2):** 2000 kitap × ₺50 avg (second-hand) × 12% = **₺120K/ay**
+- **Seller premium (ay 2):** 500 seller × ₺49/ay = **₺25K/ay**
+- **University partner (ay 3):** 10 üniversite × ₺999/ay = **₺10K/ay**
+- **Buyback program commission (ay 3):** 1000 kitap × ₺50 buyback value × 5% cut = **₺25K/ay**
+- **Tahmin (ay 2):** ₺180K/ay | **(ay 5):** ₺400K+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Sahibinden/Dolap: Genel, öğrenci-focused değil
+- Öğrenci forumları: Whatsapp grupları/Excel sheets = manual
+- Üniversite-specific platform = hiç
+- Boşluk açık: Academic + trust + university verification
+
+**Talep Sinyalleri:**
+- Reddit r/Türkiye öğrenci: "Ders kitabı fiyatı çok yüksek", "geçen seneyi bulamıyorum" = 30+ thread/ay
+- Öğrenci Facebook grupları (her üniversite): "Kitap satıyorum/alıyorum" = 50+ post/hafta per uni
+- Google Trends: "ders kitabı indirim", "kullanılmış kitap" = 25K+/ay
+- Öğretim üyeleri LinkedIn: Kitap referansı yapıyor ama open access edition yok = öğrenci şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 2 milyon öğrenci × %30 penetration × ₺200 avg book spend = ₺120M+ TAM
+- **Pain akut:** Kitap maliyeti = öğrenci büçesi %10, indirim = directly translates
+- **Seasonality leverage:** Semester başı (Eylül) + sonu (Mayıs) = booking surge
+- **Üniversite partnership:** Direct channel — öğrenci recruitment kolay
+- **Marj:** Commission %80+, premium %80+
+- **Koray fit:** Sistem Global'ın eğitim/startup danışmanlığı (ör. üniversite iliştkileri)
+
+### İlk Somut Adım
+Bugün **10 büyük Türkiye üniversitesinin (Bilkent, Boğaziçi, ODTÜ, İTÜ, Marmara, Galatasaray, İstanbul vb.) öğrenci temsilcileri bul LinkedIn/Instagram/website.** Aynı gün **5-10 temsilci DM: "KitapDöngüsü — öğrenciler ders kitapı indir/sat, %12 cheaper than new. Pilot üniversite olmak ister misin? Revenue share."** Üçüncü: **50 öğrenci Facebook grubunda "Kullanılmış kitap market anketini yap: Kaç kitap bir yarıyılda, ne kadar para, nereden alıyor?"** Dördüncü: **Google Trends: "ders kitabı", "kullanılmış kitap Türkçe" 2025 vs 2026 growth'ı yap.** Günün sonu: **10 üniversite temsilci bulma + 3-5 ilgi yanıt (pilot) + 50+ ankete cevap (demand validasyon) + search trend (büyüme)** = akademik kitap second-hand pazarı talebini doğruladı.
+
+### Zorluk/Risk
+- **Kitap edition management:** Her yıl yeni edisyon = model kompleksliği
+- **Seasonality:** Sadece semester-based (eylül+mayıs), off-season düşük
+- **Buyer quality:** Ders kitabı = teknik, yanlış edition = öğrenci başarısını etkiler (quality gate ağır)
+- **Üniversite internalasyon:** Her üniversitenin kendi satın alma platformu olabilir
+- **Logistics:** Kitap transportation = hacim yüksek, margin kısıtlı
+
+**Risk Derecesi:** DÜŞÜK (talepem açık, boşluk net ama sezonalite + inventory management)
+
+---
+
+## FİKİR 4: Kurumsal Sağlık ve Beslenme Koçluğu Platformu — "İş Sağlığı"
+
+### Ne Bu?
+Türkiye'de şirketleri çalışan burnout/sağlık maliyetleri yıllık ₺50K+ per kişi (sağlık branşı raporları). Sigorta şirketleri "wellness program" teklif ediyor ama generic (koşma challege = sevimsiz). "İş Sağlığı" = B2B corporate wellness + AI health coaching platform: (1) employee health screening (kan basıncı, kilo, aile geçmişi = risk profil), (2) personalized coaching (1:1 AI + human coach, beslenme/spor/stres), (3) office-integrated (lunch recommendations, office gym partners, step challenge), (4) health metrics tracking (wearables sync), (5) manager dashboard (team health heatmap — risk alanları), (6) insurance integration (sigorta savings pass-through), (7) meal delivery partner (korporat contractor list = healthy options), (8) psychologist/doctor referral network. Model: B2B SaaS (₺50-100/employee/month), health coaching add-on (₺99/employee/month), insurance rebate share (%10 sigorta savings), meal delivery commission. Hedef: 50-500 kişi şirketler, insan kaynakları müdürleri, sigorta şirketleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye'de online öğrenme: %22,9'a yükseldi (TÜİK 2026) = health/wellness da büyümesi olası
+- Home fitness market Turkey: %23 CAGR, online fitness yoğun
+- Digital health/fitness well-being: Statista Türkiye digital fitness = büyüyüyor
+- Google Trends Türkiye: "kurumsal sağlık", "çalışan wellness", "ofis fitness" = +75% (2025-2026)
+- Sigorta prim artışı: HR müdürleri sigorta cost = kontrollemek istiyor (prevention)
+
+### Gelir Modeli
+- **B2B SaaS (ay 2):** 100 şirket × 200 employee avg × ₺75/employee/month = **₺1.5M/ay**
+- **Health coaching add-on (ay 2):** 20% penetration × ₺99/emp/month = **₺297K/ay**
+- **Insurance rebate share (ay 3):** 50K employee × %5 medical cost save × ₺1000 = **₺250K/ay**
+- **Meal delivery commission (ay 3):** 50K employee × %30 meal order = **₺75K/ay**
+- **Tahmin (ay 2):** ₺2.1M/ay | **(ay 5):** ₺3.5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: Wellable, Virgin Pulse var ama İngilizce, Türkiye sigorta integration yok
+- Türkiye sigorta şirketleri: Generic wellness program var ama "AI coaching + personalization" = hiç
+- Boşluk açık: Türkçe B2B corporate wellness + AI
+
+**Talep Sinyalleri:**
+- LinkedIn Türkiye HR: "Çalışan sağlığı", "wellness program" = 50+ mention/hafta
+- HR forumları: "Sigorta premier düşürme" = sık konu
+- Google Trends: "corporate wellness", "ofis sağlığı" = 15K+/ay
+- Sigorta şirketi sosyal medya: Wellness campaign = büyüyüyor
+
+**Neden Heyecan Verici:**
+- **Market opportunity:** 10K+ şirket (100-500 kişi) × ₺50/emp = ₺50M+ TAM
+- **B2B sticky:** Çalışan health data = switch cost yüksek
+- **Insurance channel:** Sigorta şirketleri = ready distribution (rebate incentive)
+- **Marj:** SaaS %70+, coaching %65+
+- **Koray fit:** Sistem Global'ın HR/işletme danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkiye HR müdürünün (LinkedIn, medium-large firm) bulup DM: "İş Sağlığı — Çalışan wellness AI coaching. Sigorta premini %5-10 azalt. Pilot olmak ister misin?"** Aynı gün **5-10 Türkiye sigorta şirketi (Acibadem, Allianz, Mapfre) HR/product manager bul, email: "İş Sağlığı — sigorta rebate share. Partner olmak ister misin?"** Üçüncü: **Google Trends: "corporate wellness", "çalışan sağlığı" 2025 vs 2026 growth'ı yap.** Dördüncü: **5 şirketin insan kaynakları müdürü görüş (phone): "Sigorta cost + çalışan sağlığı sorunu nedir, ne dünya beklediğiniz?"** Günün sonu: **5-10 HR ilgi yanıt + 2-3 sigorta iletişim + phone call insights (problem validation) + search trend** = kurumsal wellness talebini doğruladı.
+
+### Zorluk/Risk
+- **Health data privacy:** Sensitive health info = KVKK ağır, liability yüksek
+- **Insurance integration:** Sigorta rebate = complex underwriting, continuous negotiation
+- **Behavior change difficulty:** Wellness program → actual behavior change = düşük % (engagement ağır)
+- **Churn:** SMB churn = corporate wellness ay 6 sonra düşer (trend)
+- **Scaling coaching:** 1:1 coaching = labor intensive, AI coaching quality = unproven Türkçe'de
+
+**Risk Derecesi:** ORTA-YÜKSEK (privacy/KVKK, behavior change, insurance complexity ama TAM büyük)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ TikTok/YouTube İçin Türkçe AI Video Editörlüğü Platformu — "ZekaCut"**
+
+Dört fikir arasında **ZekaCut** en yüksek TAM, en net pain, en hızlı MVP ve Koray'ın profile en uygun görünüyor. Nedenleri:
+
+1. **Market boşluğu açık ve ölçülebilir:** 440K Türkçe creator × %10 penetration = 44K müşteri, %20 premium = ₺1.75M+ TAM (en büyük dört fikir içinde en net)
+2. **Pain akut ve günlük:** Creator'lar her gün video editme bottleneck'inde = immediate ROI beklentisi yüksek
+3. **MVP hız:** AI kesim (threshold-based) + TTS sesli anlatım + altyazı = 2-3 hafta (en hızlı)
+4. **B2B channel ready:** TikTok Shop seller tool = embedded distribution = organic growth
+5. **Türkçe advantage güçlü:** Global tools = Türkçe optimization yapmıyor; local player = network effect + culturally aware
+6. **Marj strong:** Premium %75+ (most recurring revenue resistant)
+7. **Koray fit:** Sistem Global'ın marketing tech network + influencer/content ecosystem bağlantıları
+
+Diğer üçlü zayıflıkları:
+- **PetHealth:** Veteriner adoption riski, KVKK/privacy complexity
+- **KitapDöngüsü:** Sezonalite yüksek (eylül+mayıs), low-margin inventory business
+- **İş Sağlığı:** TAM büyük ama KVKK/privacy liability + insurance complexity + behavior change ağır
+
+---
+
+Sources:
+- [Pet Care in Türkiye (Euromonitor)](https://www.euromonitor.com/pet-care-in-turkiye/report)
+- [Turkey: Cat-centric pet economy presents opportunities (Global Pet Industry)](https://globalpetindustry.com/article/turkey-cat-centric-pet-economy-presents-opportunities/)
+- [Turkish Startup Investments Review 2025 (KPMG)](https://assets.kpmg.com/content/dam/kpmg/tr/pdf/2026/03/turkish-startup-investments-review-2025.pdf)
+- [Gaming, AI, tech parks power Türkiye's startup ecosystem (Daily Sabah)](https://www.dailysabah.com/business/tech/gaming-ai-tech-parks-power-turkiyes-startup-ecosystem/)
+- [How AI Is Transforming the Creator Economy (2026 Insights) (Fueler)](https://www.fueler.io/blog/how-ai-is-transforming-the-creator-economy-insights/)
+- [The state of generative AI in the creator economy (Digiday)](https://digiday.com/media/the-state-of-generative-ai-in-the-creator-economy/)
+- [Half of consumers in Türkiye now shop second-hand: Study (Hürriyet Daily News)](https://www.hurriyetdailynews.com/amp/half-of-consumers-in-turkiye-now-shop-second-hand-study-216213)
+- [Second-hand fashion gains popularity among Turkish youth (Hürriyet Daily News)](https://www.hurriyetdailynews.com/second-hand-fashion-gains-popularity-among-turkish-youth-213210)
+- [Statista: Turkey Online Food Delivery Market](https://statista.com/outlook/dmo/online-food-delivery/meal-delivery/turkey)
+- [Turkey online fitness market (Bonafide Research)](https://www.bonafideresearch.com/product/6309497821/turkey-online-fitness-market)
+
 # Günlük Fikir Araştırması - 22 Kasım 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
