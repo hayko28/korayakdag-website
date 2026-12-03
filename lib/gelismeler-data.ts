@@ -2968,6 +2968,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu büyüme oranları resmi bir veri değil, sektör değerlendirmesine dayanan bir öngörü. Yıllık satış planlamasını tek bir tahmine bağlamadan, eğitim/danışmanlık ve elektronik gibi internet harcamalarında yüksek büyüme gösteren kategorilerdeki eğilimi kendi e-ticaret kanalınızın verileriyle karşılaştırmanızı öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "12 Kasım 2026",
+    eklendiTarihi: "2026-12-03",
+    baslik:
+      "Reklam Kurulu 375. toplantısında 141 dosyayı karara bağladı: 119 durdurma, 35,9 milyon TL ceza",
+    ozet:
+      "Ticaret Bakanlığı Reklam Kurulu'nun 12 Kasım 2026 tarihli 375. toplantısında incelenen 141 dosyanın 119'unda durdurma kararı verildi, toplam 35 milyon 866 bin 446 TL idari para cezası kesildi; 22 dosyada ise tanıtımların mevzuata aykırı olmadığına karar verildi. Toplantıda en çok öne çıkan konu, kanıtlanamayan ve sürekli hale gelen indirim vaatleriydi; bu kapsamda bir firmaya 5 milyon TL ceza verilip reklamları durduruldu. Mobil tarife taahhüt süreleri, taksit bilgilendirmeleri ve çevrim içi tüketici değerlendirmeleri de denetim başlıkları arasında yer aldı.",
+    kaynakUrl:
+      "https://www.sabah.com.tr/ekonomi/aldatici-reklama-gecit-yok-ticaret-bakanligindan-359-milyon-tl-idari-para-cezasi-7703448",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Kurulun özellikle 'sürekli indirim' vaatlerine odaklanması dikkat çekici; bir ürünü fiilen hiç normal fiyattan satmadan sürekli 'indirimli' göstermek artık somut bir ceza riski taşıyor. İndirim kampanyası yürüten işletmelere, iddia ettikleri indirim oranını ispatlayabilecek fiyat geçmişi kayıtlarını tutmalarını öneririm.",
+  },
+  {
+    kurum: "Hazine ve Maliye Bakanlığı",
+    tarih: "24 Kasım 2026",
+    eklendiTarihi: "2026-12-03",
+    baslik:
+      "VUK Genel Tebliği (Sıra No: 599) yayımlandı: 2026 yılı yeniden değerleme oranı %27,83 olarak belirlendi",
+    ozet:
+      "Hazine ve Maliye Bakanlığı'nın (Gelir İdaresi Başkanlığı) 24 Kasım 2026 tarihli, 33440 sayılı Resmî Gazete'de yayımlanan 599 sıra no'lu Vergi Usul Kanunu Genel Tebliği'yle 2026 yılı yeniden değerleme oranı %27,83 olarak tespit edildi. Oran, TÜİK'in Yurt İçi Üretici Fiyat Endeksi'ndeki Ekim ayı değişimine göre hesaplandı ve 2026 yılının son geçici vergi dönemi için de geçerli olacak.",
+    kaynakUrl:
+      "https://www.muhasebetr.com/muhasebeyazilari/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7263",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Bu oran sadece amortismana esas değerleri değil, doğrudan gider yazılabilecek demirbaş/sabit kıymet sınırı gibi pek çok eşiği de belirliyor. Yıl sonuna yaklaşırken büyük tutarlı bir demirbaş veya ekipman alımı planlayan işletmelere, alım tarihini mali müşavirleriyle birlikte 2026/2027 sınırlarına göre değerlendirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
