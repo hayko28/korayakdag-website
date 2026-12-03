@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "isyeri-kirasinda-15-gunluk-bildirim-suresi",
+    title:
+      "İşyeri Kira Sözleşmesi Neden Sanılandan Bir Yıl Daha Uzun Sürüyor?",
+    excerpt:
+      "Türk Borçlar Kanunu'nun 347. maddesine göre belirli süreli bir işyeri kirasında kiracı, sözleşme süresinin bitiminden en az 15 gün önce yazılı bildirimde bulunmazsa kira aynı koşullarla bir yıl daha uzamış sayılıyor. Taşınma veya yeniden pazarlık planı yapan bir işletme için bu 15 gün, takvimde göründüğünden çok daha belirleyici bir tarih.",
+    tag: "Hukuk ve Vergi",
+    date: "3 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "sirket-birlesmesinde-ttk-155-kolayligi",
     title:
       "Bir Holdingin İçindeki İki Şirketi Birleştirmek Neden Sanıldığından Hızlı?",
