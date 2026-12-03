@@ -19,6 +19,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     image: "https://images.unsplash.com/photo-1741275273025-56dbe819d03a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
   },
   {
+    slug: "tubitak-1719-eureka-afetlerde-direnclilik-cagrisi-2026",
+    title: "TÜBİTAK 1719 EUREKA Afetlerde Dirençlilik Çağrısı Nedir? Deprem ve Afet Teknolojisi Şirketleri İçin Uluslararası Ar-Ge Rehberi",
+    excerpt: "TÜBİTAK'ın EUREKA Network kapsamında yürüttüğü 1719-Afetlerde Dayanıklılık, Müdahale ve İyileştirme çağrısında ulusal proje başvurusu için son tarih 16 Aralık 2026. Deprem erken uyarı sistemlerinden arama-kurtarma robotlarına kadar afet teknolojisi geliştiren şirketler için kapsam, bütçe/destek oranları, uluslararası ortaklık zorunluluğu ve başvuru sırasıyla resmî çağrı metnine dayanan güncel rehber.",
+    category: "TÜBİTAK • EUREKA AFETLERDE DİRENÇLİLİK • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1762944082372-760c4fe5076e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "2027-yeniden-degerleme-orani-sirketlere-etkisi",
     title: "2027 Yeniden Değerleme Oranı %27,83 Oldu: Şirketinizin Vergi, Harç ve Ceza Tutarlarını Nasıl Etkileyecek?",
     excerpt: "TÜİK'in 3 Kasım 2026'da açıkladığı Ekim ayı Yİ-ÜFE verileriyle, VUK mükerrer 298. madde uyarınca 2027 yılı yeniden değerleme oranı %27,83 olarak hesaplandı. Fatura düzenleme sınırından özel usulsüzlük cezalarına, harçlardan motorlu taşıtlar vergisine hangi kalemlerin artacağı, Cumhurbaşkanı'nın indirim yetkisi ve şirketlerin yıl sonu öncesi yapması gerekenlerle güncel rehber.",
