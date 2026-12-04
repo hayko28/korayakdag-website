@@ -4,7 +4,7 @@ import BlogLayout from "@/components/blog/BlogLayout";
 
 export const metadata: Metadata = {
   title: "Ticaret Bakanlığı İhracat Destekleri 2026 | Koray Akdağ",
-  description: "Pazara Giriş, Fuar, E-İhracat destek programlarının 2026 oranları, üst limitleri, başvuru sırası ve ödeme süreciyle rehber.",
+  description: "Pazara Giriş, Fuar, E-İhracat destek programlarının 2026 oranları, üst limitleri, başvuru sırası ve ödeme süreciyle rehber. Güncelleme: E-ihracat desteklerinde yeni yıllık tavan (e-ihracat değerinin %50'si) ve düşürülen çevrim içi mağaza eşiği (1 Ocak 2027'den itibaren).",
   keywords: [
     "Ticaret Bakanlığı ihracat destekleri",
     "5973 sayılı karar",
@@ -18,6 +18,9 @@ export const metadata: Metadata = {
     "Destek Yönetim Sistemi DYS",
     "ihracat destekleri 2026",
     "İhracatçı Birlikleri destek başvurusu",
+    "e-ihracat destek tavanı yüzde 50",
+    "e-ihracat destekleri genelgesi 2026",
+    "çevrim içi mağaza desteği şartları",
   ],
   alternates: {
     canonical: "/blog/ticaret-bakanligi-ihracat-destekleri-2026",
@@ -30,7 +33,7 @@ export default function BlogPage() {
       title="Ticaret Bakanlığı İhracat Destekleri: Pazara Giriş, Fuar, E-İhracat ve Diğer Programlar (2026 Rehberi)"
       description="Turquality dışında kalan başlıca Ticaret Bakanlığı ihracat destek kalemlerinin (Pazara Giriş Belgesi, Yurt Dışı Marka Tescili, Fuar, Birim Kira, Tanıtım, Küresel Tedarik Zinciri, E-İhracat) 2026 güncel oranları, üst limitleri, harcama-başvuru sırası, ödeme süreci ve geçersiz sayılan harcamalarla kapsamlı, uygulamaya dönük rehber."
       category="İHRACAT DESTEKLERİ • TİCARET BAKANLIĞI • 2026"
-      date="2026"
+      date="Aralık 2026"
       readTime="20 Dakika"
       coverImage="https://images.unsplash.com/photo-1494412651409-8963ce7935a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
       slug="ticaret-bakanligi-ihracat-destekleri-2026"
@@ -773,6 +776,64 @@ export default function BlogPage() {
           &mdash; dayanır. Program, yurt dışı pazaryerleri ve dijital
           kanallar üzerinden satış yapan şirketleri hedefler.
         </p>
+
+        <div className="mb-10 rounded-2xl border-l-4 border-red-500 bg-red-50 p-8">
+          <h4 className="mb-3 text-xl font-bold text-red-700">
+            Güncelleme (1 Aralık 2026): Yıllık Destek Tavanı ve Çevrim İçi Mağaza Eşiği Değişti
+          </h4>
+          <p className="mb-4 leading-8 text-gray-700">
+            Ticaret Bakanlığı, 16 Kasım 2026 tarihli E-İhracat Destekleri
+            Genelgesi değişikliğini 1 Aralık 2026&apos;da duyurdu. Programda
+            aşağıdaki başlıca değişiklikler yapıldı:
+          </p>
+          <ul className="ml-6 list-disc space-y-3 text-gray-700 marker:text-red-600">
+            <li>
+              <strong>Yeni yıllık destek tavanı:</strong> Bir şirkete, bu
+              bölümde sayılan destek kalemlerinin toplamından bir takvim
+              yılında ödenebilecek tutar artık{" "}
+              <strong>şirketin o yıl gerçekleştirdiği e-ihracat değerinin
+              %50&apos;sini</strong> aşamıyor. Yukarıdaki yararlanıcı ve
+              destek bazındaki mevcut üst limitler aynen geçerliğini
+              koruyor; yeni kural bunların üzerine binen ek bir tavan.
+              Hesaplamada, gümrük beyannamesinde e-ticaret kodu ile beyan
+              edilen ihracat esas alınıyor ve kural{" "}
+              <strong>1 Ocak 2027</strong> ve sonrasında gerçekleştirilen
+              faaliyetlere ilişkin destek başvurularında uygulanacak.
+            </li>
+            <li>
+              <strong>Çevrim içi mağaza eşiği düştü:</strong> Çevrim içi
+              mağaza ve hedef ülke e-ticaret paydaşlarından alınan hizmetler
+              desteğine başvurabilmek için aranan önceki yıl e-ihracat
+              tutarı şartı, <strong>1.000.000 dolardan 500.000 dolara</strong>{" "}
+              indirildi; daha küçük ölçekli e-ihracatçılar da bu kaleme
+              artık erişebiliyor.
+            </li>
+            <li>
+              Destek süresi boyunca hiç ödeme alınmayan yıllar, bir defaya
+              mahsus olmak üzere süre sonuna ekleniyor; ödeme alınmamış ön
+              onaylar firmanın talebiyle iptal edilip yeniden başvuru
+              yapılabiliyor.
+            </li>
+          </ul>
+          <p className="mt-4 leading-8 text-gray-700">
+            Pratik sonucu şu: toplam e-ihracat cirosu göreceli düşükken
+            birden fazla destek kalemini yoğun kullanan şirketler için,
+            2027&apos;den itibaren destek tutarı ciro tabanlı bu yeni tavana
+            çarpabilir. Başvuru ve yatırım planlamasında yıllık e-ihracat
+            projeksiyonunuzu bu tavanla birlikte değerlendirmeniz gerekir.
+            (Kaynak:{" "}
+            <a
+              href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-red-700 underline"
+            >
+              Ticaret Bakanlığı duyurusu
+            </a>
+            )
+          </p>
+        </div>
+
         <h3 className="mb-6 mt-10 text-2xl font-bold text-[#071A2F]">
           👥 Kimler Yararlanabilir
         </h3>
@@ -1322,6 +1383,19 @@ export default function BlogPage() {
           </div>
           <div className="rounded-2xl border p-8">
             <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
+              E-ihracat desteklerinde yeni yıllık tavan ne zaman devreye giriyor?
+            </h3>
+            <p className="leading-8 text-gray-700">
+              16 Kasım 2026&apos;da değişen E-İhracat Destekleri
+              Genelgesi&apos;yle, bir şirkete ödenebilecek yıllık toplam
+              e-ihracat desteği, o yılki e-ihracat değerinin %50&apos;si ile
+              sınırlandırıldı. Bu tavan, 1 Ocak 2027 ve sonrasında
+              gerçekleştirilen faaliyetlere ilişkin başvurularda uygulanıyor;
+              2026 yılı içindeki faaliyetler bu yeni sınırdan etkilenmiyor.
+            </p>
+          </div>
+          <div className="rounded-2xl border p-8">
+            <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
               Başvuru ücretli mi?
             </h3>
             <p className="leading-8 text-gray-700">
@@ -1529,7 +1603,7 @@ export default function BlogPage() {
       </section>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kaç yıl faaliyette olan şirketler başvurabilir?","acceptedAnswer":{"@type":"Answer","text":"Çoğu 5973 sayılı Karar kalemi için genel kural, ihracatçı birliğine üye olmak ve aktif ihracatçı olmaktır; belirli bir minimum faaliyet süresi aranmaz. Ancak e-ihracat destek programında perakende e-ticaret sitesi veya pazaryeri statüsü almak isteyenler için en az 2 yıl faaliyette bulunma şartı vardır."}},{"@type":"Question","name":"Başvuru ücretli mi?","acceptedAnswer":{"@type":"Answer","text":"Resmî başvurunun kendisi bir harca tabi değildir. Ancak danışmanlık, rapor, test/sertifikasyon gibi destek konusu harcamaların bizzat şirket tarafından önce karşılanması, sonra desteğin geri ödemesiz olarak devreye girmesi gerekir &mdash; yani destek, harcamayı yapmadan önce şirkete nakit olarak verilmez."}},{"@type":"Question","name":"Birden fazla destek programından aynı anda yararlanılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet, farklı harcama kalemleri farklı destek programlarından paralel şekilde desteklenebilir. Kısıt, aynı harcamanın birden fazla programdan mükerrer ödenmesine yöneliktir; örneğin e-ihracat konsorsiyumu statüsü alan bir şirket, destek aldığı ülkeye yönelik olarak Yurt Dışı Lojistik Dağıtım Ağlarının Desteklenmesi Hakkında Karar kapsamındaki mükerrer kalemlerden yararlanamaz."}},{"@type":"Question","name":"Destek alan firma denetime tabi mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Yurt dışında düzenlenen belgeler Bakanlık yurt dışı temsilcisi (ticaret müşaviri/ataşesi) tarafından onaylanabilir, harcamanın rayice uygunluğu sorgulanabilir ve destek konusu tüm belgelerin asıllarının en az 10 yıl saklanması zorunludur."}},{"@type":"Question","name":"Yanlış veya eksik belge ibraz edilirse ne olur?","acceptedAnswer":{"@type":"Answer","text":"Eksik bilgi/belgeler için bildirim tarihinden itibaren 3 ay tamamlama süresi tanınır; gerekirse bir kereye mahsus 3 ay daha ek süre verilebilir. Süresinde tamamlanmayan eksiklikler varsa başvuru, o ana kadar tekemmül etmiş harcama kalemleriyle sınırlı olarak sonuçlandırılır."}},{"@type":"Question","name":"Başvurum reddedilirse itiraz hakkım var mı?","acceptedAnswer":{"@type":"Answer","text":"Evet, ret kararına karşı ilgili İhracatçı Birlikleri Genel Sekreterliği ve İhracat Genel Müdürlüğü'ne yazılı itiraz/talep başvurusu yapılabilir. İtirazın güçlü olması için ret gerekçesinin (eksik belge, rayiç sorunu, ön onay eksikliği vb.) net biçimde tespit edilip giderilmesi gerekir."}},{"@type":"Question","name":"Şahıs şirketleri bu desteklerden yararlanabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Çoğu program tüzel kişilik/şirket yapısını esas alır. E-ihracat destek programında, esnaf vergi muafiyeti belgesine sahip veya esnaf/ticaret siciline kayıtlı şahıslar için ise yalnızca belirli koşullarda (genellikle bir e-ihracat konsorsiyumu aracılığıyla) sınırlı bir yararlanma imkânı tanınmıştır."}},{"@type":"Question","name":"Harcamalar KDV dahil mi değerlendiriliyor?","acceptedAnswer":{"@type":"Answer","text":"Genel kural olarak destek, dolaylı vergiler (KDV, ÖTV vb.) dahil hesaplanan tutar üzerinden ödenir. KDV'nin konusuna girmeyen, yurt dışında ifa edilen hizmetlerde ve yurt dışına çıkışı yapılan tanıtım malzemeleri de KDV hariç desteklenir. Tevkifata tabi faturalarda ise tevkifat tutarı destek hesabına dahil edilir."}},{"@type":"Question","name":"Yazılım/SaaS ihracatı yapan bir şirket 5973 sayılı Karar'daki fuar/pazara giriş desteklerinden yararlanabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Genel kural olarak hayır. 5973 sayılı Karar fiziksel mal/ürün ihracatına göre tasarlanmıştır; saf yazılım/SaaS ihracatı yapan bir şirket bunun yerine 10962 sayılı Hizmet İhracatı Karar'ına tabidir ve kendi destek programlarından (özellikle Hizmet Sektörleri Atılım Programı) yararlanır. Şirket hem yazılım lisansı hem fiziksel donanım satıyorsa, donanım kısmı için 5973'ün ilgili kalemleri ayrıca değerlendirilebilir."}},{"@type":"Question","name":"Sağlık turizmi şirketiyim; hem 10962 sayılı Karar'dan hem Sağlık Bakanlığı'ndan mı izin almam gerekiyor?","acceptedAnswer":{"@type":"Answer","text":"Evet, bu ikisi birbirinden bağımsız süreçlerdir. 10962 sayılı Karar, yurt dışı tanıtım/pazarlama gibi giderlerinizi destekleyen bir teşvik mekanizmasıdır; yurt dışından hasta kabul edebilmeniz ise Sağlık Bakanlığı'nın Uluslararası Sağlık Turizmi Yetki Belgesi (aracı kuruluşlar için USHAŞ yetkilendirmesi) şartına bağlıdır. Yetki belgesi olmadan faaliyetin kendisi mevzuata aykırı olacağından, destek başvurusundan önce bu belgenin alınmış olması gerekir."}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kaç yıl faaliyette olan şirketler başvurabilir?","acceptedAnswer":{"@type":"Answer","text":"Çoğu 5973 sayılı Karar kalemi için genel kural, ihracatçı birliğine üye olmak ve aktif ihracatçı olmaktır; belirli bir minimum faaliyet süresi aranmaz. Ancak e-ihracat destek programında perakende e-ticaret sitesi veya pazaryeri statüsü almak isteyenler için en az 2 yıl faaliyette bulunma şartı vardır."}},{"@type":"Question","name":"E-ihracat desteklerinde yeni yıllık tavan ne zaman devreye giriyor?","acceptedAnswer":{"@type":"Answer","text":"16 Kasım 2026'da değişen E-İhracat Destekleri Genelgesi'yle, bir şirkete ödenebilecek yıllık toplam e-ihracat desteği, o yılki e-ihracat değerinin yüzde 50'si ile sınırlandırıldı. Bu tavan, 1 Ocak 2027 ve sonrasında gerçekleştirilen faaliyetlere ilişkin başvurularda uygulanıyor; 2026 yılı içindeki faaliyetler bu yeni sınırdan etkilenmiyor."}},{"@type":"Question","name":"Başvuru ücretli mi?","acceptedAnswer":{"@type":"Answer","text":"Resmî başvurunun kendisi bir harca tabi değildir. Ancak danışmanlık, rapor, test/sertifikasyon gibi destek konusu harcamaların bizzat şirket tarafından önce karşılanması, sonra desteğin geri ödemesiz olarak devreye girmesi gerekir &mdash; yani destek, harcamayı yapmadan önce şirkete nakit olarak verilmez."}},{"@type":"Question","name":"Birden fazla destek programından aynı anda yararlanılabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet, farklı harcama kalemleri farklı destek programlarından paralel şekilde desteklenebilir. Kısıt, aynı harcamanın birden fazla programdan mükerrer ödenmesine yöneliktir; örneğin e-ihracat konsorsiyumu statüsü alan bir şirket, destek aldığı ülkeye yönelik olarak Yurt Dışı Lojistik Dağıtım Ağlarının Desteklenmesi Hakkında Karar kapsamındaki mükerrer kalemlerden yararlanamaz."}},{"@type":"Question","name":"Destek alan firma denetime tabi mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Yurt dışında düzenlenen belgeler Bakanlık yurt dışı temsilcisi (ticaret müşaviri/ataşesi) tarafından onaylanabilir, harcamanın rayice uygunluğu sorgulanabilir ve destek konusu tüm belgelerin asıllarının en az 10 yıl saklanması zorunludur."}},{"@type":"Question","name":"Yanlış veya eksik belge ibraz edilirse ne olur?","acceptedAnswer":{"@type":"Answer","text":"Eksik bilgi/belgeler için bildirim tarihinden itibaren 3 ay tamamlama süresi tanınır; gerekirse bir kereye mahsus 3 ay daha ek süre verilebilir. Süresinde tamamlanmayan eksiklikler varsa başvuru, o ana kadar tekemmül etmiş harcama kalemleriyle sınırlı olarak sonuçlandırılır."}},{"@type":"Question","name":"Başvurum reddedilirse itiraz hakkım var mı?","acceptedAnswer":{"@type":"Answer","text":"Evet, ret kararına karşı ilgili İhracatçı Birlikleri Genel Sekreterliği ve İhracat Genel Müdürlüğü'ne yazılı itiraz/talep başvurusu yapılabilir. İtirazın güçlü olması için ret gerekçesinin (eksik belge, rayiç sorunu, ön onay eksikliği vb.) net biçimde tespit edilip giderilmesi gerekir."}},{"@type":"Question","name":"Şahıs şirketleri bu desteklerden yararlanabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Çoğu program tüzel kişilik/şirket yapısını esas alır. E-ihracat destek programında, esnaf vergi muafiyeti belgesine sahip veya esnaf/ticaret siciline kayıtlı şahıslar için ise yalnızca belirli koşullarda (genellikle bir e-ihracat konsorsiyumu aracılığıyla) sınırlı bir yararlanma imkânı tanınmıştır."}},{"@type":"Question","name":"Harcamalar KDV dahil mi değerlendiriliyor?","acceptedAnswer":{"@type":"Answer","text":"Genel kural olarak destek, dolaylı vergiler (KDV, ÖTV vb.) dahil hesaplanan tutar üzerinden ödenir. KDV'nin konusuna girmeyen, yurt dışında ifa edilen hizmetlerde ve yurt dışına çıkışı yapılan tanıtım malzemeleri de KDV hariç desteklenir. Tevkifata tabi faturalarda ise tevkifat tutarı destek hesabına dahil edilir."}},{"@type":"Question","name":"Yazılım/SaaS ihracatı yapan bir şirket 5973 sayılı Karar'daki fuar/pazara giriş desteklerinden yararlanabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Genel kural olarak hayır. 5973 sayılı Karar fiziksel mal/ürün ihracatına göre tasarlanmıştır; saf yazılım/SaaS ihracatı yapan bir şirket bunun yerine 10962 sayılı Hizmet İhracatı Karar'ına tabidir ve kendi destek programlarından (özellikle Hizmet Sektörleri Atılım Programı) yararlanır. Şirket hem yazılım lisansı hem fiziksel donanım satıyorsa, donanım kısmı için 5973'ün ilgili kalemleri ayrıca değerlendirilebilir."}},{"@type":"Question","name":"Sağlık turizmi şirketiyim; hem 10962 sayılı Karar'dan hem Sağlık Bakanlığı'ndan mı izin almam gerekiyor?","acceptedAnswer":{"@type":"Answer","text":"Evet, bu ikisi birbirinden bağımsız süreçlerdir. 10962 sayılı Karar, yurt dışı tanıtım/pazarlama gibi giderlerinizi destekleyen bir teşvik mekanizmasıdır; yurt dışından hasta kabul edebilmeniz ise Sağlık Bakanlığı'nın Uluslararası Sağlık Turizmi Yetki Belgesi (aracı kuruluşlar için USHAŞ yetkilendirmesi) şartına bağlıdır. Yetki belgesi olmadan faaliyetin kendisi mevzuata aykırı olacağından, destek başvurusundan önce bu belgenin alınmış olması gerekir."}}]}) }}
       />
     </BlogLayout>
   );
