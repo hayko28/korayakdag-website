@@ -2996,6 +2996,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu oran sadece amortismana esas değerleri değil, doğrudan gider yazılabilecek demirbaş/sabit kıymet sınırı gibi pek çok eşiği de belirliyor. Yıl sonuna yaklaşırken büyük tutarlı bir demirbaş veya ekipman alımı planlayan işletmelere, alım tarihini mali müşavirleriyle birlikte 2026/2027 sınırlarına göre değerlendirmelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "3 Aralık 2026",
+    eklendiTarihi: "2026-12-04",
+    baslik:
+      "TÜİK Kasım 2026 enflasyon verilerini açıkladı: Yıllık TÜFE yüzde 30,08'e yükseldi",
+    ozet:
+      "Türkiye İstatistik Kurumu'nun 3 Aralık 2026'da açıkladığı verilere göre tüketici fiyatları kasımda aylık yüzde 1,11 arttı, yıllık enflasyon ekimdeki yüzde 29,77'den yüzde 30,08'e yükseldi. Gıda ve alkolsüz içecekler grubunda yıllık artış yüzde 31,50 olurken, konut-su-elektrik-gaz grubunda yüzde 39,82, ulaştırmada yüzde 35,03 artış kaydedildi; yılın ilk on bir ayındaki toplam fiyat artışı yüzde 28,94'e ulaştı.",
+    kaynakUrl:
+      "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Ekimden sonra ikinci ayda da yıllık enflasyonun yükselmesi, yıl sonu bütçe varsayımlarını düşük bir enflasyon senaryosuyla kuran işletmeler için bir uyarı niteliğinde. İşletmelere aralık ayı fiyat ve ücret revizyonlarını güncel oranla yeniden kontrol etmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "1 Aralık 2026",
+    eklendiTarihi: "2026-12-04",
+    baslik:
+      "Ticaret Bakanlığı, e-İhracat Desteklerine İlişkin Genelge'de kapsamlı değişiklik yaptı",
+    ozet:
+      "Ticaret Bakanlığı'nın 1 Aralık 2026'da duyurduğu güncellemeyle firma başına ödenebilecek yıllık toplam e-ihracat destek tutarı, firmanın yıllık e-ihracat değerinin yüzde 50'si ile sınırlandı; bu düzenleme 1 Ocak 2027 ve sonrasındaki faaliyetlere ilişkin başvuruları kapsayacak. Çevrim İçi Mağaza ve Hedef Ülke e-Ticaret Paydaşlarından Alınan Hizmetler Desteği için gereken e-ihracat tutarı 1 milyon dolardan 500 bin dolara düşürüldü; destek ödemesi talep edilmeyen yıllar bir defaya mahsus olmak üzere destek süresinin sonuna eklenebilecek.",
+    kaynakUrl:
+      "https://bloomberght.com/e-ihracat-desteklerine-iliskin-esaslar-yeniden-duzenlendi-3796157",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Çevrim içi mağaza desteğindeki eşiğin 500 bin dolara düşmesi, daha önce bu desteğe erişemeyen küçük ölçekli e-ihracatçılar için bir fırsat olabilir. 2027'den itibaren devreye girecek yüzde 50'lik üst sınırı da dikkate alarak gelecek yılın destek bütçesini şimdiden planlamalarını öneririm.",
+  },
+  {
+    kurum: "Rekabet Kurumu",
+    tarih: "2 Kasım 2026 (soruşturma kararı 8 Ekim 2026 tarihli)",
+    eklendiTarihi: "2026-12-04",
+    baslik:
+      "Rekabet Kurulu, Google'ın yapay zekâ destekli arama özelliklerine geçici tedbir uyguladı",
+    ozet:
+      "Rekabet Kurulu'nun 8 Ekim 2026 tarihli kararıyla, Google'ın Arama'daki Yapay Zekâ Önizlemeleri (AI Overviews) ve Yapay Zekâ Modu (AI Mode) özelliklerinin haber yayıncıları ve içerik üreticilerine giden trafiği olumsuz etkileyip etkilemediği ve 4054 sayılı Kanun'un 6. maddesini ihlal edip etmediği soruşturuluyor. Kurul, yayıncılara karşı ayrımcı ve sömürücü davranış şüphesinin kuvvetli olduğunu belirterek Google'dan içerik kullanım koşullarını ayrımcı olmayacak ve içeriğin ekonomik değerini yansıtacak şekilde düzenlemesini isteyen bir geçici tedbir uyguladı.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/11/02/googlein-yapay-zeka-hizmetlerine-sorusturma-ve-tedbir/",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Bu soruşturma doğrudan Google'ı ilgilendiriyor, ama arama trafiğine bağımlı çalışan içerik üreticisi ve yayıncı işletmeler için de önemli bir gelişme. Organik trafiğe dayalı bir iş modeli olan işletmelere, yapay zekâ destekli arama özelliklerinin sitelerine olan trafiği nasıl etkilediğini yakından takip etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
