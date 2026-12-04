@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "e-ihracat-destegi-500-bin-dolar-esigi-yuzde-50-tavani",
+    title:
+      "E-İhracat Desteğinde Eşik Düştü, Ama Yeni Bir Tavan Geldi",
+    excerpt:
+      "Ticaret Bakanlığı'nın 1 Aralık 2026'da duyurduğu genelge değişikliğiyle Çevrim İçi Mağaza ve Hedef Ülke e-Ticaret Paydaşlarından Alınan Hizmetler Desteği'ne başvuru eşiği 1 milyon dolardan 500 bin dolara düştü. Aynı düzenlemeyle 2027'den itibaren bir firmanın alabileceği toplam e-ihracat desteği, o yılki e-ihracat hacminin yüzde 50'siyle sınırlandı.",
+    tag: "Devlet Destekleri",
+    date: "4 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "isyeri-kirasinda-15-gunluk-bildirim-suresi",
     title:
       "İşyeri Kira Sözleşmesi Neden Sanılandan Bir Yıl Daha Uzun Sürüyor?",
