@@ -11,6 +11,15 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "asgari-ucret-karari-oncesi-butce-senaryosu",
+    title: "Asgari Ücret Kararı Çıkmadan 2027 Bütçesi Nasıl Kurulur?",
+    excerpt:
+      "Asgari Ücret Tespit Komisyonu'nun 2027 kararı Aralık ayı içinde, genellikle ayın son haftasında açıklanıyor ve 1 Ocak'tan itibaren yürürlüğe giriyor. Kararı bekleyip bütçeyi o gün sıfırdan kurmaya başlayan işletmeler yerine, düşük orta yüksek zam senaryolarını önceden hazırlayan bir şirket için karar günü sadece bir rakamı ilgili satıra yazma işine dönüşüyor.",
+    tag: "Strateji",
+    date: "5 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "e-ihracat-destegi-500-bin-dolar-esigi-yuzde-50-tavani",
     title:
       "E-İhracat Desteğinde Eşik Düştü, Ama Yeni Bir Tavan Geldi",
