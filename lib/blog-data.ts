@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "sektorel-ticaret-heyeti-alim-heyeti-destegi-2026-guncelleme",
+    title: "Sektörel Ticaret Heyeti ve Alım Heyeti Desteğinde 16 Kasım 2026'da Ne Değişti?",
+    excerpt: "Ticaret Bakanlığı'nın Sektörel Ticaret Heyeti ve Alım Heyeti Desteklerine İlişkin Genelgesi 16 Kasım 2026'da üç noktada değişti: fuarla eş zamanlı alım heyetlerinde ikili görüşmelerin stantta yapılabilmesi, yeni Alıcı Şirket Bilgi Formu (EK A-9) zorunluluğu ve heyet programına geç katılan/erken ayrılan katılımcılar için netleşen destek kuralı. 5973 sayılı Karar'a dayanan destek oranları, üst limitler, kimlerin organize edebileceği ve bir KOBİ'nin bu heyetlere nasıl katılacağıyla güncel rehber.",
+    category: "TİCARET BAKANLIĞI • İHRACAT DESTEKLERİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1522199873717-bc67b1a5e32b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "tobb-nefes-kredisi-5-milyon-tl-basvuru-sartlari-2026",
     title: "TOBB Nefes Kredisi 5 Milyon TL'ye Çıktı: Başvuru Şartları, Faiz Oranı ve Süreç",
     excerpt: "TOBB, Kredi Garanti Fonu ve sekiz banka iş birliğiyle yürütülen Nefes Kredisi'nde 3 Kasım 2026'dan itibaren firma başına azami kredi tutarı 5 milyon TL'ye çıkarıldı. Kimler başvurabilir, faiz oranı, vade, oda faaliyet belgesi süreci, hangi bankalar katılıyor ve dikkat edilmesi gerekenlerle güncel rehber.",
