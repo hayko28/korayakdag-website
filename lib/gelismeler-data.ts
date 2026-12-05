@@ -3038,6 +3038,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu soruşturma doğrudan Google'ı ilgilendiriyor, ama arama trafiğine bağımlı çalışan içerik üreticisi ve yayıncı işletmeler için de önemli bir gelişme. Organik trafiğe dayalı bir iş modeli olan işletmelere, yapay zekâ destekli arama özelliklerinin sitelerine olan trafiği nasıl etkilediğini yakından takip etmelerini öneririm.",
   },
+  {
+    kurum: "İSO",
+    tarih: "1 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-05",
+    baslik:
+      "İSO Türkiye İmalat PMI Kasım'da 46,8'e geriledi, daralma 32. aya ulaştı",
+    ozet:
+      "İstanbul Sanayi Odası ve S&P Global'in birlikte yayımladığı İSO Türkiye İmalat PMI, Kasım 2026'da ekimdeki 47,3 puandan 46,8'e gerileyerek yedi ayın en düşük seviyesine indi; endeks 32 aydır art arda 50 eşiğinin altında kalıyor. Takip edilen 10 imalat sektörünün tamamında üretim azaldı. S&P Global ekonomisti Andrew Harker, zayıf talebin, keskin fiyat artışlarının ve tedarik zincirindeki aksamaların imalatçıların önündeki temel sorunlar olmaya devam ettiğini belirtti.",
+    kaynakUrl:
+      "https://www.bloomberght.com/imalat-gostergesi-yedi-ayin-en-dusuk-seviyesinde-3796150",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Endeksin 32 aydır 50 eşiğinin altında kalması, imalat tarafındaki talep zayıflığının artık geçici değil süreklilik kazanmış bir eğilim olduğunu gösteriyor. İmalat KOBİ'lerine 2027 üretim ve bütçe planlarını tek bir aylık veriye değil, bu uzun daralma eğilimine göre temkinli kurmalarını öneririm.",
+  },
+  {
+    kurum: "TCMB",
+    tarih: "24 Kasım 2026 (1 Aralık 2026'da yürürlüğe girdi)",
+    eklendiTarihi: "2026-12-05",
+    baslik:
+      "TCMB, kredi kartı azami faiz oranlarını 37 ay sonra ilk kez indirdi",
+    ozet:
+      "Türkiye Cumhuriyet Merkez Bankası'nın 24 Kasım 2026'da açıkladığı düzenlemeyle kredi kartı azami faiz oranlarının hesabında kullanılan referans oran yüzde 3,11'den yüzde 2,94'e indirildi; yeni oranlar 1 Aralık 2026'dan itibaren uygulanıyor. Türk lirası kredi kartlarında aylık azami akdi faiz dönem borcu tutarına göre yüzde 3,08 ile yüzde 4,08 arasına, nakit avans ve kredili mevduat hesabında ise yüzde 4,08'e geriledi; yabancı para kartlarında da faiz tavanlarında indirim yapıldı. Düzenleme daha önce tahakkuk etmiş faizleri veya kart borcunun anaparasını etkilemiyor.",
+    kaynakUrl:
+      "https://www.foreks.com/haber/detay/6b054be3b384684682378a81/PICNEWS/tr/tcmb-kredi-karti-azami-faiz-oranlarini-dusurdu-yeni-oranlar-1-aralik-ta-yururluge-girecek-24-11-26/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: 37 ay sonra gelen bu ilk indirim küçük görünse de, kredi kartı veya KMH üzerinden kısa vadeli nakit yönetimi yapan işletmelere bir maliyet avantajı sağlayabilir. Yine de bu oranlar hâlâ yüksek seviyede; işletmelere kart ve KMH kullanımını banka kredisi gibi diğer finansman seçenekleriyle maliyet açısından karşılaştırarak planlamalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
