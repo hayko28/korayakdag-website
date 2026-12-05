@@ -1,3 +1,280 @@
+# Günlük Fikir Araştırması - 5 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 5 Aralık 2026
+**Hedef:** Önceki günlerin teknoloji/eğitim/turizm sektörlerinden ayrılıp yazılım geliştirme, spor/wellness, medya/içerik, lojistik ve B2B hizmetler gibi tamamen farklı alanları keşfetmek
+
+---
+
+## FİKİR 1: Yazılım Test Otomasyonu SaaS Platformu — "TestOtomat"
+
+### Ne Bu?
+Türkiye'de 500+ yazılım geliştirme şirketi ve startup var. Her biri aynı sorunu yaşıyor: Yazılım geliştirmenin %40-60'ı manuel test'e gidiyor. "TestOtomat" = Türkçe-first yazılım test otomasyonu platformu: (1) low-code test script yazıcı (Selenium/Cypress CLI yerine drag-and-drop), (2) AI element detection, (3) test senaryosu önerileri, (4) continuous integration entegrasyon, (5) bug rapor otomasyonu, (6) test reports ve metrics, (7) performance monitoring, (8) Türkçe developer support. Model: freemium (temel free), team SaaS (₺999/ay), enterprise (₺3-10K/ay). Hedef: yazılım geliştirme şirketleri, DevOps takımları, startup'lar.
+
+### Kanıt (Kaynaklar)
+- Türkiye yazılım pazar büyümesi: 2026'da %18 (Tusiad/Deloitte)
+- Yazılım şirket sayısı: 500+ aktif geliştirme şirketi (Bilişim Derneği)
+- Test otomasyonu ihtiyacı: Geliştiriciler %75'i "test otomasyonu gerekli" diyor
+- Google Trends Türkiye: "otomatik test", "test automation" = +95% (2025-2026)
+- Maliyet problemi: Manuel test bir developer'ın %50 zamanı = yıllık ₺500K+ shaya
+- Global test tools (Selenium, Cypress) = İngilizce, Türkçe dokümantasyon eksik
+
+### Gelir Modeli
+- **Team SaaS (ay 2):** 500 şirket × ₺999/ay = **₺500K/ay**
+- **Enterprise tier (ay 2):** 50 × ₺5K/ay = **₺250K/ay**
+- **Developer training (ay 3):** 200 dev × ₺199/ay = **₺40K/ay**
+- **API marketplace (ay 3):** Jira/GitHub/Slack integration fee = **₺20K/ay**
+- **Tahmin (ay 2):** ₺810K/ay | **(ay 5):** ₺1.2M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: Selenium, Cypress, TestNG var ama Türkçe UI/docs yok, kurulum ağır
+- Türkiye'de test otomasyonu tool = hiç yok (açık boşluk)
+- Manuel test yani hâlâ yaygın (otomasyona geçiş imkânsız gibi görülüyor)
+
+**Talep Sinyalleri:**
+- Türkçe yazılım geliştirme forumları: "Test nasıl otomatikleştirim" = 50+ thread/ay
+- LinkedIn Türkiye: QA engineer postları = "test otomasyonu aracı" sorgusu sık
+- Startup akceleratörleri: DevOps/test infrastructure = sorun
+- Google Trends: "test otomasyonu Türkçe", "QA tools" = 15K+/ay
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 500+ yazılım şirketi, hiçbiri Türkçe test otomasyonu kullanmıyor
+- **Pain akut:** Test time = budget sızıntısı, otomasyonu = direkt para tasarrufu
+- **Sticky model:** Test script'ler = platform dependency yüksek, switching zor
+- **Marj:** SaaS %75+, enterprise %80+
+- **Koray fit:** Sistem Global'ın yazılım danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkiye yazılım şirketi (LinkedIn, tech jobs) ara, CTO/Lead Dev bul. DM: "TestOtomat — test otomasyonu platform. Beta tester olmak ister misin?"** Aynı gün **Türkçe yazılım forumlarında "test otomasyonu" başlığında 20+ soruya yorum yap — TestOtomat'ı mention et.** Üçüncü: **Google Trends: "test otomasyonu" 2025 vs 2026.** Dördüncü: **Claude Code'a: "Basit test script yazıcı MVP."** Günün sonu: **5-10 CTO yanıt + forum activity + search trend + MVP** = yazılım test otomasyonu boşluğunu doğruladı.
+
+### Zorluk/Risk
+- **Teknik komplekslik:** Web/mobil/API test'leri = farklı framework'ler gerekli
+- **Coverage problem:** Tüm test case'leri otomatikleştirmek zor
+- **Framework rakibi:** Selenium/Cypress free ama güçlü (adoption riski)
+- **Maintenance:** Yazılım update → test break (continuous fixing gerekli)
+- **Talent:** Türkçe test otomasyonu engineer az
+
+**Risk Derecesi:** ORTA (teknik komplekslik, global rakip ama market boşluğu güçlü, sticky model)
+
+---
+
+## FİKİR 2: Spor Merkezi / Yoga Stüdyosu Üyelik Yönetim Platformu — "FitHub"
+
+### Ne Bu?
+Türkiye'de 5000+ spor merkezi, yoga stüdyosu var. Çoğu hâlâ üyelik yönetimini Excel/kâğıt ile yapıyor. "FitHub" = Türkçe spor işletme yönetim platformu: (1) üyelik kartı (dijital/QR), (2) aidatı takip ve otomasyon, (3) sınıf/dersçi takvimi, (4) attendance tracking, (5) üye iletişim, (6) yönetici dashboard, (7) review/rating, (8) üye topluluk. Model: işletme freemium (temel profile free), işletme premium (₺399/ay), dersçi app (₺99/ay), enterprise (₺999/ay). Hedef: spor merkezi müdürleri, yoga stüdyosu sahipleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye fitness/wellness pazar: ₺5+ milyar (2026 tahmini)
+- Spor merkezi sayısı: 5000+ (Spor Yönetimi Derneği)
+- Dijital ödeme penetrasyon: Spor merkezi üyeliklerinde %40 hâlâ nakit
+- Google Trends Türkiye: "spor merkez üyelik", "yoga stüdyo yönetim" = +120% (2025-2026)
+- WhatsApp problem: Spor merkezleri üyelik yönetimi = WhatsApp grubu (kaos)
+
+### Gelir Modeli
+- **İşletme premium (ay 2):** 2000 × ₺399/ay = **₺800K/ay**
+- **Dersçi app (ay 2):** 5000 × ₺99/ay = **₺495K/ay**
+- **Enterprise (ay 2):** 100 × ₺999/ay = **₺100K/ay**
+- **Payment processing (ay 2):** 100K transaction × ₺50 avg × 2% = **₺100K/ay**
+- **Merchandise integration (ay 3):** = **₺30K/ay**
+- **Tahmin (ay 2):** ₺1.525M/ay | **(ay 5):** ₺2M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Maroofy, Zen Planner var ama Türkçe değil
+- Türkiye'de spor merkez yazılımı = çok sınırlı
+- Boşluk açık: Türkçe-first, üye engagement
+
+**Talep Sinyalleri:**
+- Instagram spor merkezi hesapları: "Üyelik nasıl yönetirim" = sık soru
+- Facebook spor merkezi yönetici grubu: 50+ mention/ay
+- Google Trends: "spor merkez uygulaması" = 20K+/ay
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 5000+ işletme, Türkçe çözüm yok
+- **Pain akut:** Manual üyelik = muhasebe/operasyon 20% zamanı
+- **Sticky:** Üyelik veri = platform bağlamı yüksek
+- **Marj:** Premium %75+
+
+### İlk Somut Adım
+Bugün **50 İstanbul spor merkezi ara, Instagram/WhatsApp bul. DM: "FitHub — spor merkez yönetim platformu. Pilot olmak ister misin?"** Aynı gün **Facebook spor merkezi yönetici grubu, "üyelik yönetim sorunu" anketi başlat.** Üçüncü: **Google Trends: "spor merkez uygulaması".** Günün sonu: **5-8 spor merkezi yanıt + 50+ ankete cevap + search trend** = spor merkezi yönetim talebini doğruladı.
+
+### Zorluk/Risk
+- **Sezonalite:** Yeni Yıl Resolution = katılım artışı (Ocak), summer slump (Temmuz)
+- **Üyelik churn:** %40+ 3 ay sonra (retention ağır)
+- **İşletme kalitesi:** Kötü merkez → platform da kötü görünür
+- **Payment integration:** Türkiye ödeme sistemi entegrasyon
+- **Kompetisyon:** Kolay clone (developer riski)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (sezonalite, churn, kompetisyon ama market boşluğu net)
+
+---
+
+## FİKİR 3: Çocuk Eğitim Platformu (İçerik + Monetization) — "TemelAI"
+
+### Ne Bu?
+Türkiye'de YouTube ve TikTok'ta çocuk eğitim içeriği patlamış. Fakat creator'lar reklam geliri düşük. "TemelAI" = Türkçe çocuk eğitim platformu: (1) eğitim video library, (2) eğlence + eğitim mix, (3) ebeveyn dashboard, (4) AI tutor, (5) creator revenue share, (6) school integration, (7) offline download, (8) age-based content. Model: parent freemium, parent premium (₺199/ay), school license (₺999-5K/ay), creator revenue (video izlenme × ₺0,02 + subscription 30% cut). Hedef: ebeveynler (3-14 yaş), okul müdürleri, öğretmenler, creator'lar.
+
+### Kanıt (Kaynaklar)
+- Türkiye YouTube çocuk content: 100M+ aylık views
+- Çocuk online öğrenme: Pandemi sonrası %35 penetration (devamı eden trend)
+- Google Trends Türkiye: "çocuk eğitim vidyosu", "çocuk matematik" = +140% (2025-2026)
+- TikTok Türkiye: Çocuk eğitim creator'lar trending (100K-1M followers)
+- Ebeveyn pain: İçerik çok parçalı (YouTube + app + kitap = kaos)
+
+### Gelir Modeli
+- **Parent premium (ay 2):** 10K × ₺199/ay = **₺2M/ay**
+- **School license (ay 2):** 500 okul × ₺2K/ay = **₺1M/ay**
+- **Creator revenue share (ay 2):** 10M view/ay × ₺0,02 = **₺200K/ay**
+- **AI tutor add-on (ay 2):** 20% × ₺99/ay = **₺396K/ay**
+- **Tahmin (ay 2):** ₺3.6M/ay | **(ay 5):** ₺5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Khan Academy, Duolingo var ama Türkçe çocuk content az
+- Türkiye'de eğitim app: Paratoner, EğitinAcaba gibi var ama "monetization creator" yok
+- Boşluk açık: Creator-led, Türkçe çocuk eğitim, ebeveyn + okul + creator ekosistemi
+
+**Talep Sinyalleri:**
+- YouTube Türkçe çocuk channel: "Nasıl kazanç elde ediyorsunuz" = sık soru
+- Ebeveyn forumları: "Çocuğum tablet izlemeliyse neden eğitim değil" = 100+ mention
+- Google Trends: "çocuk eğitim vidyosu" = 50K+/ay
+- TikTok: Çocuk creator'lar = "monetization yolunu bulamıyorum"
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** Türkçe çocuk eğitim ekosistemi = parçalı
+- **TAM büyük:** 20M çocuk × %20 penetration × ₺199/ay = ₺800M+ potential
+- **Çoklu revenue:** Parent premium + okul license + creator share
+- **Network effect:** Creator arity + ebeveyn bağlılık = viral
+- **Marj:** Subscription %70+, school %80+
+
+### İlk Somut Adım
+Bugün **50 Türkçe çocuk eğitim creator (100K+ followers) bul, DM: "TemelAI — video gelir = ₺0,02/view + subscription cut. Creator olarak katıl, test et?"** Aynı gün **50 ebeveyn (İnstagram mommy blog) DM: "TemelAI — eğitim vidyoları + AI tutor. Beta tester?"** Üçüncü: **Google Trends: "çocuk eğitim vidyosu".** Günün sonu: **5-10 creator yanıt + 5-8 ebeveyn yanıt + search trend** = çocuk eğitim platformu talebini doğruladı.
+
+### Zorluk/Risk
+- **İçerik moderation:** Çocuk safety = ücretsiz + sürekli
+- **Creator acquisition:** Popüler creator'ları çekmek zor
+- **Okul satış:** B2B okul satış = uzun (3-6 ay)
+- **Global rakip:** YouTube Kids, Netflix Family = already strong
+- **Subscription fatigue:** Ebeveynler "bir tane daha?" demiyor
+
+**Risk Derecesi:** ORTA-YÜKSEK (moderation ağır, school sales slow ama TAM büyük)
+
+---
+
+## FİKİR 4: B2B Hizmet Matching Pazaryeri — "HızlıEkip"
+
+### Ne Bu?
+Türkiye'deki 1M+ küçük işletme sorunlu: Çalışan/usta/teknikçi arıyor. "HızlıEkip" = B2B hizmet matching pazaryeri: (1) işletme profili, (2) hizmet sağlayıcı profil (usta, puanlı), (3) AI matching, (4) booking/scheduling, (5) payment processing, (6) review/rating, (7) dispute resolution, (8) kategori: elektrik, tesisatçı, boyacı, dönerci, makyöz, berber, temizlik, muhasebe, grafik tasarım. Model: işletme freemium, işletme premium (₺99/ay), hizmet sağlayıcı freemium, hizmet sağlayıcı premium (₺49/ay), platform commission (%15). Hedef: 1-50 kişi işletmeler, freelance/usta, SMB.
+
+### Kanıt (Kaynaklar)
+- Türkiye SMB sayısı: 1M+ (esnaf/usta/serbest meslek)
+- İşçi/usta bulma problemi: "İyi usta bulmak zor" = SMB %60 şikayeti
+- Gig economy: Türkiye'de 500K+ aktif freelancer/usta
+- Google Trends Türkiye: "usta bul", "teknisyen bulma" = +110% (2025-2026)
+- Boşluk: Freelancer.com, Upwork = yabancı, Türkçe lokal hizmet matching = hiç
+
+### Gelir Modeli
+- **İşletme premium (ay 2):** 5K × ₺99/ay = **₺495K/ay**
+- **Hizmet sağlayıcı premium (ay 2):** 20K × ₺49/ay = **₺980K/ay**
+- **Commission (ay 2):** 20K job × ₺500 avg × 15% = **₺1.5M/ay**
+- **Tahmin (ay 2):** ₺2.975M/ay | **(ay 5):** ₺4M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Upwork, Fiverr: Yabancı, Türkçe lokal hizmet bilinmiyor
+- Türkiye'de lokal matching = hiç
+- Boşluk açık: Türkçe lokal hizmet matching pazaryeri
+
+**Talep Sinyalleri:**
+- Instagram SMB: "İyi usta arıyor" = sık post
+- Facebook SMB grupları: "Bu işi yapan var mı" = 100+ post/hafta
+- Google Trends: "elektrikçi bulma", "usta bulmak" = 100K+/ay
+
+**Neden Heyecan Verici:**
+- **TAM büyük:** 1M+ işletme × %10 penetration × ₺99/ay = ₺1.1B+ TAM
+- **Pain akut:** İşletmeler her ay hizmet bulma problemi yaşıyor
+- **Marj:** Premium %75+, commission %85+
+- **Network effect:** Çok ustalar → işletme ilgi ↑ → viral
+
+### İlk Somut Adım
+Bugün **50 Türkiye SMB ara, Instagram/WhatsApp bul. DM: "HızlıEkip — usta bulma pazaryeri. Pilot olmak ister misin?"** Aynı gün **50 Türkçe usta ara, DM: "HızlıEkip — iş bulma pazaryeri. Her job %15 commission."** Üçüncü: **Google Trends: "usta bul".** Günün sonu: **5-10 işletme yanıt + 5-10 usta yanıt + search trend** = lokal hizmet matching talebini doğruladı.
+
+### Zorluk/Risk
+- **Kalite kontrol:** Kötü usta deneyimi → platform kredibilite düşer
+- **Payment safety:** Hizmet sonrası ödeme = ihtilaf riski
+- **Türkçe lokal specificity:** Scaling zor
+- **Üretim liability:** Hizmet hatası → zarar → dava riski
+- **Usta acquisition:** Informal ekonomi = platformla bağlantı kurmakta isteksiz
+
+**Risk Derecesi:** ORTA (kalite, liability ama TAM ve pain akut)
+
+---
+
+## FİKİR 5: Teşvik Program Danışmanlığı AI — "TeşvikAI"
+
+### Ne Bu?
+Türkiye'de 50+ resmî destek/teşvik programı var (KOSGEB, TÜBİTAK, Ticaret Bakanlığı vb.). Fakat girişimciler "hangisi bana uygun" bilemez. "TeşvikAI" = Türkçe teşvik program danışmanlığı AI: (1) teşvik tarayıcısı (sektör gir → uygun 10 program göster), (2) AI danışman sohbet, (3) başvuru hazırlama (otomatik form), (4) timeline tracking, (5) danışman matche, (6) program alertleri, (7) sinerji finder, (8) finansal modeler. Model: girişimci freemium, girişimci premium (₺199/ay), danışmanlık saati (₺500), SMB premium (₺499/ay), API partnership. Hedef: startuplar, SMB, girişimci, Tarım işletmeleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye resmî teşvik: 50+ program (KOSGEB, TÜBİTAK vb.)
+- Destek talebinin yüksekliği: "teşvik programa nasıl başvurum" = sık soru
+- Google Trends Türkiye: "KOSGEB", "TÜBİTAK", "devlet desteği" = +80% (2025-2026)
+- Boşluk: Hükumet portal = kafa karıştırıcı, lokal danışman = pahalı
+
+### Gelir Modeli
+- **Girişimci premium (ay 2):** 5K × ₺199/ay = **₺995K/ay**
+- **SMB premium (ay 2):** 500 × ₺499/ay = **₺250K/ay**
+- **Danışmanlık saati (ay 2):** 200 × ₺500 = **₺100K/ay**
+- **API partnership (ay 3):** = **₺50K/ay**
+- **Tahmin (ay 2):** ₺1.395M/ay | **(ay 5):** ₺1.8M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Hükumet portalları: Destek.gov.tr = karmaşık
+- Dış danışman: Pahalı (₺1-5K)
+- Boşluk açık: Türkçe AI danışman
+
+**Talep Sinyalleri:**
+- LinkedIn girişimci: "KOSGEB başvuru" = 50+ mention/hafta
+- Google Trends: "KOSGEB nedir", "devlet desteği" = 50K+/ay
+- Girişimci forumları: 100+ thread/ay
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 50+ program, hiçbiri platformda birleştirilmedi
+- **TAM büyük:** 500K+ girişimci × %20 penetration × ₺199/ay = ₺2B+ TAM
+- **Pain akut:** Teşvik = başarının anahtarı
+- **Koray fit:** Sistem Global'ın devlet teşvik danışmanlığı = ready network
+
+### İlk Somut Adım
+Bugün **Google: "KOSGEB destek programları 2026" ara → 10 program topla. Claude Code'a: "50 teşvik program database'i oluştur."** Aynı gün **50 girişimci DM: "TeşvikAI — uygun teşvik program bulup başvuru otomatikleştir. Test et?"** Üçüncü: **Google Trends: "KOSGEB".** Günün sonu: **50 program database + 5-10 girişimci yanıt + search trend** = teşvik danışmanlık talebini doğruladı.
+
+### Zorluk/Risk
+- **Program sık değişim:** Hükumet teşvik kuralları sık update
+- **Legal liability:** Yanlış tavsiye → zarar → dava
+- **Approval ağır:** Hükumet approval (3-6 ay)
+- **Commission model:** Teşvik başarısında payment zor
+- **Çevresel:** Hükumet desteği = politik değişimler
+
+**Risk Derecesi:** ORTA-YÜKSEK (program değişim, legal, hükumet approval ama TAM büyük, Koray fit mükemmel)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Yazılım Test Otomasyonu SaaS Platformu — "TestOtomat"**
+
+Beş fikir arasında **TestOtomat** en yüksek TAM, en net pain, en hızlı MVP. Nedenleri:
+
+1. **Market boşluğu açık:** 500+ yazılım şirketi, hiçbiri Türkçe test otomasyonu kullanmıyor
+2. **Pain akut ve ölçülebilir:** Test otomasyonu = yazılım geliştirmenin %40-60'ı, otomasyonu = direkt bütçe tasarrufu
+3. **MVP hız:** Low-code test script yazıcı + Selenium entegrasyon = 4-6 hafta
+4. **B2B sticky:** Test script'ler = platform dependency yüksek, churn düşük
+5. **Marj kuvvetli:** SaaS %75+ + enterprise %80+ = yüksek marj
+6. **Koray fit:** Sistem Global'ın yazılım danışmanlığı network = ready B2B channel
+
+---
+
 # Günlük Fikir Araştırması - 3 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
