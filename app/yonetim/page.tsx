@@ -1300,7 +1300,7 @@ function LinkedInDraftCard({
             <img
               src={draft.gorselUrl}
               alt={draft.kaynakBaslik}
-              className="max-h-72 w-full rounded-xl object-cover"
+              className="max-h-96 w-auto max-w-full rounded-xl object-contain"
             />
             <a
               href={draft.gorselUrl}
