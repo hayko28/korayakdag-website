@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "e-ihracat-destegi-yillik-ust-sinir-2027",
+    title: "E-İhracat Desteğinde Yıllık Üst Sınır Başlıyor: 2027'de Destek Tutarınız Neden Yarıya İnebilir?",
+    excerpt: "Ticaret Bakanlığı'nın E-İhracat Desteklerine İlişkin Genelgesi 16 Kasım 2026'da değişti: 1 Ocak 2027'den itibaren bir şirkete ödenecek yıllık toplam destek, o şirketin aynı yıldaki toplam e-ihracat değerinin yarısını aşamayacak. Çevrim içi mağaza desteği eşiğinin 500 bin dolara inmesi, Madrid Sistemi'nde marka tescil kolaylığı, kullanılmayan destek yıllarının telafi hakkı ve ön onay iptal/yeniden başvuru imkânıyla 5986 sayılı Karar'a dayanan güncel rehber.",
+    category: "TİCARET BAKANLIĞI • E-İHRACAT DESTEKLERİ • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1722413890417-67b8ce3f4005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "sektorel-ticaret-heyeti-alim-heyeti-destegi-2026-guncelleme",
     title: "Sektörel Ticaret Heyeti ve Alım Heyeti Desteğinde 16 Kasım 2026'da Ne Değişti?",
     excerpt: "Ticaret Bakanlığı'nın Sektörel Ticaret Heyeti ve Alım Heyeti Desteklerine İlişkin Genelgesi 16 Kasım 2026'da üç noktada değişti: fuarla eş zamanlı alım heyetlerinde ikili görüşmelerin stantta yapılabilmesi, yeni Alıcı Şirket Bilgi Formu (EK A-9) zorunluluğu ve heyet programına geç katılan/erken ayrılan katılımcılar için netleşen destek kuralı. 5973 sayılı Karar'a dayanan destek oranları, üst limitler, kimlerin organize edebileceği ve bir KOBİ'nin bu heyetlere nasıl katılacağıyla güncel rehber.",
