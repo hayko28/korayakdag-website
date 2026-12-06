@@ -44,6 +44,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "Aralık 2026",
     readTime: "12 Dakika",
     image: "https://images.unsplash.com/photo-1762944082372-760c4fe5076e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "dubaide-sirket-kurma-maliyeti-2026",
     title: "Dubai'de Şirket Kurma Maliyeti 2026: Lisans, Vize, Ofis, Banka ve Yıllık Giderler Kalem Kalem",
     excerpt: "Lisans ücretinin ötesinde Dubai'de şirket kurmanın gerçek bütçesi: ofis/flexi-desk, vize, Emirates ID, banka hesabı, muhasebe, vergi uyumu ve yıllık yenileme. Serbest bölgelerin yayımladığı güncel AED tutarları, tarihleriyle.",
