@@ -44,6 +44,76 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "Aralık 2026",
     readTime: "12 Dakika",
     image: "https://images.unsplash.com/photo-1762944082372-760c4fe5076e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+    slug: "dubaide-sirket-kurma-maliyeti-2026",
+    title: "Dubai'de Şirket Kurma Maliyeti 2026: Lisans, Vize, Ofis, Banka ve Yıllık Giderler Kalem Kalem",
+    excerpt: "Lisans ücretinin ötesinde Dubai'de şirket kurmanın gerçek bütçesi: ofis/flexi-desk, vize, Emirates ID, banka hesabı, muhasebe, vergi uyumu ve yıllık yenileme. Serbest bölgelerin yayımladığı güncel AED tutarları, tarihleriyle.",
+    category: "YURT DIŞI ŞİRKET • BAE (DUBAİ) • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1518684079-3c830dcef090?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "dubaide-sirket-kurmanin-avantajlari-ve-dezavantajlari",
+    title: "Dubai'de Şirket Kurmanın Avantajları ve Dezavantajları: Türkiye'de Vergi Mükellefi Olanlar İçin Gerçek Riskler",
+    excerpt: "Dubai şirketi Türkiye'de yerleşik biri için vergisiz değildir. İş merkezi kriteri, KVK 7. madde, TR-BAE çifte vergilendirme anlaşması, Golden Visa gerçeği ve Dubai'nin gerçek avantajları ve dezavantajları.",
+    category: "YURT DIŞI ŞİRKET • BAE (DUBAİ) • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1546412414-8035e1776c9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "dubaide-sirket-kurmak-icin-gerekli-belgeler-ve-surec",
+    title: "Dubai'de Şirket Kurmak İçin Gerekli Belgeler ve Adım Adım Süreç (2026)",
+    excerpt: "Pasaport, UBO, ana sözleşme ve ofis sözleşmesi dahil Dubai şirket kuruluş belgeleri, kaç günde kurulur sorusunun gerçekçi cevabı, banka hesabı açarken yaşanan zorluklar ve Türk vatandaşları için vize/Emirates ID süreci.",
+    category: "YURT DIŞI ŞİRKET • BAE (DUBAİ) • 2026",
+    date: "Aralık 2026",
+    readTime: "11 Dakika",
+    image: "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "dubai-vergi-sistemi-kurumlar-vergisi-kdv-qfzp",
+    title: "Dubai Vergi Sistemi 2026: %9 Kurumlar Vergisi, KDV, QFZP ve Türk Şirket Sahibi İçin Anlamı",
+    excerpt: "Dubai'de vergi var mı? 375.000 AED eşiği, %9 kurumlar vergisi, %5 KDV, QFZP %0 şartları, kaynakta kesinti, transfer fiyatlandırma, vergi mukimlik sertifikası ve DMTT durumunu resmî kaynaklarla anlatan derin vergi rehberi.",
+    category: "YURT DIŞI ŞİRKET • BAE (DUBAİ) • VERGİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1526495124232-a04e1849168c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "almanya-gmbh-sermaye-sarti",
+    title: "Almanya GmbH Sermaye Şartı: 25.000 Euro'nun Ne Kadarı Yatırılır, Ayni Sermaye ve UG Alternatifi",
+    excerpt: "Almanya'da GmbH için 25.000 euroluk sermayenin ne kadarı kuruluşta yatırılır? GmbHG §5, §7, §8 ve §9 çerçevesinde 12.500 euro kuralı, ayni sermaye (Sacheinlage), kuruluş masrafları, sermaye kaybında sorumluluk ve UG farkı.",
+    category: "YURT DIŞI ŞİRKET • ALMANYA • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1589395706442-2fb4c9e65489?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "almanyada-sirket-kurmak-icin-gerekenler-ve-sartlar",
+    title: "Almanya'da Şirket Kurmak İçin Gerekenler ve Şartlar: Türk Vatandaşı İçin Vize, Oturum, Adres ve Belgeler (2026)",
+    excerpt: "Türk vatandaşı Almanya'da GmbH kurabilir mi, yönetebilir mi? İkamet ve vize şartı, oturum izni türleri (§21 AufenthG), geçerli iş adresi, belge listesi, apostil ve faaliyet izni gerekliliği tek rehberde.",
+    category: "YURT DIŞI ŞİRKET • ALMANYA • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "almanyada-sirket-tescili-ticaret-sicili-handelsregister",
+    title: "Almanya'da Şirket Tescili ve Ticaret Sicili (Handelsregister): Noter, Gewerbeanmeldung ve Vergi Numarası Adım Adım",
+    excerpt: "Almanya'da şirket tescil zinciri: noter akdi, banka hesabı, elektronik Handelsregister başvurusu, Gewerbeanmeldung, ELSTER ile Steuernummer, Transparenzregister ve IHK üyeliği. Her adımın sırası ve süresi.",
+    category: "YURT DIŞI ŞİRKET • ALMANYA • TESCİL",
+    date: "Aralık 2026",
+    readTime: "11 Dakika",
+    image: "https://images.unsplash.com/photo-1599946347371-68eb71b16afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
+    slug: "almanyada-sahis-sirketi-mi-gmbh-mi-vergi-oranlari",
+    title: "Almanya'da Şahıs Şirketi mi GmbH mı? Vergi Oranları, Sorumluluk ve Hangisi Size Uygun (2026)",
+    excerpt: "Einzelunternehmen, GbR, UG ve GmbH'yı vergi, sorumluluk ve muhasebe yükü açısından karşılaştıran 2026 karar rehberi. Gelir vergisi, kurumlar vergisi, Gewerbesteuer ve küçük işletme muafiyeti resmî kaynaklarla.",
+    category: "YURT DIŞI ŞİRKET • ALMANYA • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1560969184-10fe8719e047?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
   },
   {
     slug: "2027-yeniden-degerleme-orani-sirketlere-etkisi",

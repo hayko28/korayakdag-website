@@ -394,7 +394,7 @@ export default function BlogPage() {
               <tr className="border-b hover:bg-gray-50">
                 <td className="p-5 font-semibold">Küçük İşletme Muafiyeti (Small Business Relief)</td>
                 <td className="p-5">%0 (opsiyonel)</td>
-                <td className="p-5">Yıllık geliri 3 milyon AED&apos;yi aşmayan işletmeler için 31 Aralık 2026&apos;ya kadar geçerli, EmaraTax üzerinden beyanla seçilen geçici muafiyet</td>
+                <td className="p-5">Yıllık geliri 3 milyon AED&apos;yi aşmayan işletmeler için 31 Aralık 2029&apos;da sona eren vergi dönemlerine kadar geçerli (BAE Maliye Bakanlığı, Ağustos 2026 duyurusu), EmaraTax üzerinden beyanla seçilen geçici muafiyet</td>
               </tr>
               <tr className="hover:bg-gray-50">
                 <td className="p-5 font-semibold">KDV (VAT)</td>
@@ -477,8 +477,8 @@ export default function BlogPage() {
           <p className="leading-8 text-gray-700">
             BAE&apos;de şirket kurmak, otomatik olarak uzun süreli oturum
             izni sağlamaz; şirket kurucularına genellikle standart
-            yatırımcı vizesi (2-3 yıl, yenilenebilir) tanınır. 10 yıllık
-            yenilenebilir Golden Visa için gayrimenkul yatırımı rotasında
+            yatırımcı vizesi (2-3 yıl, yenilenebilir) tanınır. 5 veya 10 yıllık
+            yenilenebilir Golden Visa (kategoriye göre) için gayrimenkul yatırımı rotasında
             asgari 2 milyon AED değerinde mülk sahipliği, iş/yatırım
             rotasında ise asgari 2 milyon AED tutarında sermaye yatırımı
             ve kanıtlanmış girişimcilik geçmişi aranır. Golden Visa
@@ -611,7 +611,7 @@ export default function BlogPage() {
             ✅ Muhasebe ve raporlama sürecinizi ayrıca yerel bir firma aramadan bize devredebilirsiniz
           </div>
           <div className="rounded-xl border p-6 font-semibold shadow-sm text-gray-800">
-            ✅ Küçük İşletme Muafiyeti&apos;nin 2026 sonunda sona erdiğini göz önünde bulundurun
+            ✅ Küçük İşletme Muafiyeti&apos;nin 31 Aralık 2029&apos;da sona eren vergi dönemlerine kadar geçerli olduğunu ve belirli bir süre sınırı bulunduğunu göz önünde bulundurun
           </div>
         </div>
       </section>
