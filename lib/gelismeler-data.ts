@@ -3053,6 +3053,20 @@ export const GELISMELER: GelismeItem[] = [
       "Koray'ın notu: Endeksin 32 aydır 50 eşiğinin altında kalması, imalat tarafındaki talep zayıflığının artık geçici değil süreklilik kazanmış bir eğilim olduğunu gösteriyor. İmalat KOBİ'lerine 2027 üretim ve bütçe planlarını tek bir aylık veriye değil, bu uzun daralma eğilimine göre temkinli kurmalarını öneririm.",
   },
   {
+    kurum: "Hazine ve Maliye Bakanlığı",
+    tarih: "3 Aralık 2026",
+    eklendiTarihi: "2026-12-06",
+    baslik:
+      "Tahsilat Genel Tebliği (Seri: B Sıra No: 21) yayımlandı: Vadesi geçmiş vergi borçları yüzde 18 faizle 72 aya kadar taksitlendirilebilecek",
+    ozet:
+      "Hazine ve Maliye Bakanlığı'nın (Gelir İdaresi Başkanlığı) 3 Aralık 2026 tarihli, 33449 sayılı Resmî Gazete'de yayımlanan Tahsilat Genel Tebliği'yle 30 Kasım 2026 itibarıyla vadesi geldiği halde ödenmemiş vergi borçları için yıllık yüzde 18 tecil faiziyle taksitlendirme imkanı getirildi. Taksit süresi borçlunun durumuna göre değişiyor: bilanço veya işletme hesabı esasına göre defter tutan mükellefler likidite oranlarına bağlı olarak 48, 60 veya 72 ay arasında taksit seçebiliyor, KDV borçlarında taksit süresi 36 ay ile sınırlı. Özel tüketim vergisi ve banka sigorta muameleleri vergisi bu düzenleme kapsamı dışında tutuldu; başvuru için son tarih 5 Şubat 2027, ilk taksitler Şubat 2027'de başlayacak.",
+    kaynakUrl:
+      "https://www.turmob.org.tr/arsiv/mbs/resmigazete/33449-33449-1.pdf",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yüzde 18'lik tecil faizi, Haziran 2026'daki önceki tebliğdeki orana göre belirgin şekilde düşük; nakit akışı sıkışık olan işletmeler için bu başvuru penceresini değerlendirmelerini öneririm. Taksit süresinin bilanço esasına göre defter tutanlarda likidite oranına bağlı olması nedeniyle, başvuru öncesi mali müşavirle hangi taksit süresine hak kazanıldığının netleştirilmesi gerekiyor.",
+  },
+  {
     kurum: "TCMB",
     tarih: "24 Kasım 2026 (1 Aralık 2026'da yürürlüğe girdi)",
     eklendiTarihi: "2026-12-05",
