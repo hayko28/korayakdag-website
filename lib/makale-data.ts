@@ -11,6 +11,15 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "savunma-havacilik-ihracati-yuzde-66-artis",
+    title: "Genel İhracat Yüzde 9 Büyürken Savunma Sektörü Neden Yüzde 66 Büyüdü?",
+    excerpt:
+      "Ticaret Bakanlığı'nın Kasım 2026 verilerine göre toplam ihracat yüzde 9,1 artarken savunma ve havacılık ihracatı aynı ayda yüzde 66, son 12 ayda yüzde 41 büyüdü. Aradaki fark tesadüf değil, yıllar önce alınan bir yatırım kararının bugünkü karşılığı.",
+    tag: "Strateji",
+    date: "6 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "asgari-ucret-karari-oncesi-butce-senaryosu",
     title: "Asgari Ücret Kararı Çıkmadan 2027 Bütçesi Nasıl Kurulur?",
     excerpt:
