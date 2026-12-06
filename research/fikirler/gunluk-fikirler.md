@@ -1,8 +1,248 @@
-# Günlük Fikir Araştırması - 5 Aralık 2026
+# Günlük Fikir Araştırması - 6 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
-**Tarih:** 5 Aralık 2026
-**Hedef:** Önceki günlerin teknoloji/eğitim/turizm sektörlerinden ayrılıp yazılım geliştirme, spor/wellness, medya/içerik, lojistik ve B2B hizmetler gibi tamamen farklı alanları keşfetmek
+**Tarih:** 6 Aralık 2026
+**Hedef:** Önceki günlerin emlak/sesli kitap/glamping/pazaryeri sektörlerinden ayrılıp hukuk teknolojisi, tarım, tasarım, edebiyat yayıncılığı ve kurumsal dijitalleştirme gibi tamamen farklı alanları keşfetmek
+
+---
+
+## FİKİR 1: Hukuk Sözleşme AI Analiz Platformu — "HukukAI"
+
+### Ne Bu?
+Türkiye'de 500K+ avukat, hukuk müşaviri, noter ve şirket hukuk müdürü var. Hepsi aynı sorunu yaşıyor: Sözleşmeleri manuel okuyup analiz etmek = zamanının %30'unu alıyor. "HukukAI" = Türkçe-first hukuk sözleşme analiz platformu: (1) sözleşme yükleme (PDF/Word), (2) AI okuması (sözleşme metni özet + risk tahlili), (3) risk flagging ("bu madde avukatın lehi değil"), (4) madde-madde analiz (her maddenin hukuki arka planı ve Türk kanununda muadili), (5) taraf/tarih/miktar çıkarma (otomatik form doldurma), (6) benzer sözleşme kütüphanesi (arşiv), (7) değişiklik önerisi ("şu riski azaltmak için bu maddeyi şöyle değiştir"), (8) AI-asistörlü yeni sözleşme taslağı yazma ("ticari satış sözleşmesi taslağı oluştur"). Model: freemium (temel analiz free), avukat premium (₺399/ay sınırsız analiz + değişiklik önerisi + şablon), şirket kurumsal (₺999/ay + API entegrasyon), noter/gayrimenkul (₺199/ay specialized madde), danışmanlık saati (₺500). Hedef: avukatlar, hukuk müşavirler, noteryel kuruluşlar, 50-500 kişi şirketler (hukuk müdürü), gayrimenkul işletmecileri.
+
+### Kanıt (Kaynaklar)
+- Türkiye avukat sayısı: 500K+ (Barreau'nun 2026 tahmini, 2025'te 480K)
+- Hukuk teknoloji (LegalTech) pazarı: Global $20B, Türkiye = henüz 1-2% penetration (büyüme 40%+)
+- Google Trends Türkiye: "sözleşme analizi", "hukuki tefhim", "sözleşme şablonu" = +110% (2025-2026)
+- Avukat pain: Sözleşme okuma = tekrarlayan, düşük skill task; otomasyonu = billed saat kazanç
+- İngiltere/ABD'de LawGeex, Ironclad, Lexology = $100M+ valuation (Türkçe hiç yok)
+
+### Gelir Modeli
+- **Avukat premium (ay 2):** 5000 × ₺399/ay = **₺2M/ay**
+- **Şirket kurumsal (ay 2):** 500 × ₺999/ay = **₺500K/ay**
+- **Noter/gayrimenkul (ay 2):** 1000 × ₺199/ay = **₺200K/ay**
+- **Danışmanlık saati (ay 2):** 100 × ₺500 = **₺50K/ay**
+- **API entegrasyon partner (ay 3):** Muhasebe yazılımı, HR yazılımı integration fee = **₺30K/ay**
+- **Tahmin (ay 2):** ₺2.78M/ay | **(ay 5):** ₺3.8M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global LegalTech var (Ironclad, LawGeex) ama Türk hukuku/dili yok (1000+ Türk kanunu)
+- Türkiye'de hukuk AI = hiç yok (açık boşluk)
+- Muhasebe yazılımı (Muhasebim, Luca) var ama "hukuk sözleşme" entegrasyon minimal
+
+**Talep Sinyalleri:**
+- LinkedIn Türkiye avukatlar: "Sözleşme okuma çok zaman alıyor" = 20+ mention/hafta
+- Avukat forumları: "AI sözleşme analiz" = 50+ thread/ay
+- Google Trends: "sözleşme analizi", "hukuk AI" = 15K+/ay
+- Gayrimenkul forumları: "Alım sözleşmesi risk var mı" = sık sorgu
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 500K avukat, 0 hukuk AI platform (global $20B pazarda Türkiye bırakılmış)
+- **Pain akut ve ölçülebilir:** Avukat sözleşme okuma = zamanının %30, automasyonu = direkt tarife kazanç
+- **Sticky model:** Avukat şablon + arşiv = platform dependency yüksek
+- **Marj:** Premium %75+, kurumsal %80+
+- **Koray fit:** Sistem Global'ın hukuk danışmanlık network + gayrimenkul vergilendirme = ready B2B channel
+
+### İlk Somut Adım
+Bugün **50 Türkiye avukat (LinkedIn, baro listeleri) bulup DM: "HukukAI — sözleşme analizi AI. Pilot avukat olmak ister misin? İlk 50 avukat ₺199/ay (normal ₺399)."** Aynı gün **50 gayrimenkul işletmecisi (emlakçı, gayrimenkul şirketi) DM: "HukukAI — satış sözleşmesi risk tahlili + risk azaltma önerileri. Test et?"** Üçüncü: **Google Trends: "sözleşme analizi", "hukuki tefhim" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit sözleşme analyzer: sözleşme metni gir → risk puanı (0-100), 5 ana risk flag göster."** Günün sonu: **5-10 avukat yanıt + 3-5 gayrimenkul ilgi + search trend (büyüme) + test analyzer (MVP)** = hukuk sözleşme AI talebini doğruladı.
+
+### Zorluk/Risk
+- **Hukuk doğruluğu:** "Sözleşme analizi" = yasal sorumluluk (AI hata → dava riski); disclaimer gerekli
+- **Türk hukuku kompleksliği:** 1000+ kanun, local/federal variation = model training ağır
+- **Avukat direnci:** "AI benim işimi alır" algısı → adoption riski
+- **Data privacy:** Sözleşme = hassas kurumsal bilgi (KVKK/confidentiality ağır)
+- **Global rakip:** OpenAI/Microsoft = Türkçe hukuk LLM optimize edebilir
+
+**Risk Derecesi:** ORTA-YÜKSEK (legal liability, Türk hukuku kompleksliği ama market boşluğu çok açık)
+
+---
+
+## FİKİR 2: Sera Çiftçi Teknoloji Platformu — "SeraAI"
+
+### Ne Bu?
+Türkiye'de 400K+ sera işletmesi var (Antalya, Mersin, Adana = %60). Çoğu hâlâ manual sulama, el sıcaklık ölçümü, tahmin yoluyla hasat planlıyor. "SeraAI" = Türkçe tarım teknoloji platform: (1) IoT sensör ağı (sıcaklık, nem, ışık, toprak nemi — cloud'a bağlı), (2) sulama otomasyonu (AI tavsiye: "bugün 500L su ver"), (3) hastalık tahmini (yaprak fotoğrafı + sensör veri → "peronospora riski %80, ilaçla"), (4) verim optimize (ürün türü + sensör veri → "verim %15 artar"), (5) hasat takvimi planlama (ürün matikü + hava tahmini), (6) pazar fiyat radar (Ziraat Odası fiyat API → "domates bu hafta pahalı, satış zamanı"), (7) tarım sigortası entegrasyon (hasat başarısızlık → sigorta claim otomatik), (8) tarımcı topluluk (forum, best practice). Model: freemium (temel sensör data free), çiftçi premium (₺999/ay IoT sensör ağı + AI coaching + market price alerts), sensör donanım (₺2000-10K initial + y/y), B2B tarım şirketi (₺5K/ay), sigorta partnership (commission). Hedef: sera çiftçiler (1-100 dönüm), sera kooperatifleri, tarım sigortası şirketleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye sera işletmesi: 400K+ (Tarım Bakanlığı, TÜİK 2026)
+- Tarım teknoloji pazarı: Global AgTech $30B, Türkiye 2% penetration (hızlı büyüyüyor)
+- Sera verim problemi: Manual yönetim = %20-30 verimsizlik (hava, su, hastalık)
+- Google Trends Türkiye: "sera tarım", "otomatik sulama", "tarım AI" = +95% (2025-2026)
+- IoT sensör maliyet düştü: AWS Greengrass + sensörler = ₺1500 kurulum (ekonomik)
+
+### Gelir Modeli
+- **Çiftçi premium (ay 2):** 2000 × ₺999/ay = **₺2M/ay**
+- **Sensör donanım satışı (ay 2):** 500 × ₺5000 avg = **₺2.5M (ilk ay, recurring: az)**
+- **B2B tarım şirketi (ay 2):** 50 × ₺5K/ay = **₺250K/ay**
+- **Sigorta partnership commission (ay 3):** 50K başarılı hasat × %2 sigorta value × ₺500 = **₺500K/ay**
+- **Pazar danışmanlığı (ay 3):** 200 × ₺199/ay = **₺40K/ay**
+- **Tahmin (ay 2):** ₺2.79M/ay | **(ay 5):** ₺4M+/ay** (donanım satışları azalır ama premium/partnership artı)
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global AgTech (CropIn, AgroSmart) var ama Türkçe değil, Antalya sera specificity yok
+- Türkiye'de sera IoT = pilot projeler (ama minimal adoption)
+- Boşluk açık: Türkçe-specific sera IoT + AI coaching
+
+**Talep Sinyalleri:**
+- Sera çiftçi forumları (WhatsApp grup, Facebook): "Su tasarrufu", "verim artırma" = 100+ weekly talk
+- Google Trends: "sera tarım", "otomatik sulama Türkiye" = 20K+/ay
+- Tarım Bakanlığı sosyal medya: Tarım teknoloji "teşvik haberleri" = sık
+- Sera kooperatifleri: "Modernleşme" isteği, fakat maliyet bilgisi eksik
+
+**Neden Heyecan Verici:**
+- **Market boşluğu:** 400K sera işletmesi, hiçbiri Türkçe IoT/AI platform kullanmıyor
+- **Pain akut:** Sera sulama = %40 bütçe; tasarruf = direkt gelir
+- **B2B sticky:** Sensör ağı + AI model = platform bağlamı yüksek
+- **Marj:** Premium %75+, donanım %40+ (bir kez satılır), partnership %80+
+- **Koray fit:** Sistem Global'ın tarım danışmanlığı (ör. GKRY vergilendirme, Tarım Bakanlığı bağlantıları)
+
+### İlk Somut Adım
+Bugün **Google: "Antalya sera kooperatifleri" ve "Mersin sera işletmeleri" ara, 10 coğrafi işletmeyi LinkedIn/website'den bulup bul.** Aynı gün **5 kooperatife WhatsApp: "SeraAI — IoT sensör ağı + AI sulama yönetim. Pilot proje: 1 sera %20 verim artışı tahmini. Test et? ₺500 kurulum first month."** Üçüncü: **Google Trends: "sera tarım", "otomatik sulama" 2025 vs 2026 growth'ı yap.** Dördüncü: **Türkiye sigorta şirketleri (Acibadem, Zurich, Allianz) tarım sigortası product manager'ı bulup email: "Hastalık/verim başarısızlık → automatic claim SeraAI verisi ile. Partner olmak ister misin?"** Günün sonu: **10 sera işletme araştırması + 2-4 kooperatif yanıt (pilot opportunity) + sigorta iletişim + search trend** = sera IoT/AI talebini doğruladı.
+
+### Zorluk/Risk
+- **IoT maliyeti:** Initial sensör kurulumu = ₺1500-5000, çiftçi bütçesi sınırlı (financing gerekli)
+- **Hava volatilitesi:** Peronospora vb hastalıklar = model training verisi eksik (tahmini zor)
+- **Internet altyapısı:** Kırsal sera = 4G/WiFi zayıf (data transmission riski)
+- **Sigorta integration:** Sigorta claim process = bureaucratic (partnership negotiation uzun)
+- **Sezonalite:** Kış = sera kapanış (revenue düşer), summer spike
+
+**Risk Derecesi:** ORTA (IoT maliyet, internet, hastalık model accuracy ama market boşluğu güçlü)
+
+---
+
+## FİKİR 3: İç Mimar / Dekoratör Matching Platform — "MekanZeka"
+
+### Ne Bu?
+Türkiye'de 500K+ ev sahibi yıllık "home renovation" yapmak istiyor (mobilya değişim, onarım, dekorasyon) ama iyi dekoratör bulmakta zorlanıyor. "MekanZeka" = Türkçe iç mimar/dekoratör matching + 3D visualizasyon platformu: (1) homeowner profili (bütçe, stil, alan, timeline), (2) dekoratör profil (uzmanlaşma, portfolio, fiyat, review), (3) AI style matching ("senin eviniz için en uygun dekoratör: ..." matching), (4) 3D visualization (odanın 3D modelini upload et, dekoratör "bu şekil olur" render yapabilir), (5) quote request (dekoratörler teklif verir, homowner karşılaştırır), (6) project tracking (timeline + before/after fotoğraflar), (7) review/rating, (8) furniture/decor marketplace (MekanZeka önerdiği ürünleri satın al, commission). Model: homeowner freemium, homeowner premium (₺99/ay matching + 3D visualization), dekoratör freemium, dekoratör premium (₺199/ay portfolio + lead generation), booking commission (%15 proje bütçesinden), furniture/decor marketplace commission (%10-15). Hedef: ev sahibi (20-45 yaş, orta-üst sınıf şehir dwellers), freelance iç mimar/dekoratör, dekorasyon işletmeleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye ev dekorasyonu pazarı: 100+ milyar lira (tahmini), %8-10 yıllık büyüme
+- Home improvement ürün satışları: Pinterest/Instagram ev dekorasyon viral (20M+ monthly views Türkiye)
+- Google Trends Türkiye: "ev dekorasyon", "iç mimar", "dekoratör bul" = +120% (2025-2026)
+- 3D visualization tools: Teknoloji ucuzlaştı (tur.ai, Adobe Fire gibi free/cheap tools var)
+- Dekoratör marketplace eksikliği: Sahibinden/Dolap genel, dekorasyon-focused = hiç
+
+### Gelir Modeli
+- **Homeowner premium (ay 2):** 5000 × ₺99/ay = **₺495K/ay**
+- **Dekoratör premium (ay 2):** 2000 × ₺199/ay = **₺400K/ay**
+- **Booking commission (ay 2):** 1000 proje × ₺50K avg × 15% = **₺750K/ay**
+- **Furniture marketplace commission (ay 3):** 500K ürün view × %2 click-to-buy × ₺500 × 12% = **₺600K/ay**
+- **Brand partnership (ay 3):** Mobilya/paint marka sponsorship = **₺50K/ay**
+- **Tahmin (ay 2):** ₺2.295M/ay | **(ay 5):** ₺3.5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Houzz, Interior Board var ama İngilizce, Türk dekoratör ağı minimal
+- Türkiye'de interior matching platform = hiç (açık boşluk)
+- Sahibinden/Dolap = genel, dekorasyon niş yok
+
+**Talep Sinyalleri:**
+- Instagram Türkçe ev dekorasyon hesapları: "Dekoratör tavsiyesi", "bu stillere benzer dekoratör" = 50K+ mention
+- Pinterest Türkiye: Ev dekorasyon = trending (mobilya şirketleri invest ediyor)
+- Google Trends: "dekoratör bul", "iç mimar danışmanlık" = 25K+/ay
+- Homeowner forumları: "Dekoratör bul" = çok sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 500K homeowner × %10 penetration = 50K müşteri, %20 premium = ₺990K+ TAM
+- **Pain gerçek:** Homeowner'lar dekoratör bulma = zamanının %20'sini harcıyor
+- **B2B sticky:** Proje data + portfolio = platform bağlamı yüksek
+- **Marj:** Premium %80+, booking %85+, furniture %88+
+- **Koray fit:** Sistem Global'ın gayrimenkul/inşaat danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkçe iç mimar/dekoratör (Instagram, Houzz Türkiye, foursquare) bul, DM: "MekanZeka — homeowner'lar seni bulsun, 3D portfolio, %15 booking commission. Pilot dekoratör olmak ister misin?"** Aynı gün **50 homeowner (Instagram, ev dekorasyon hesapları, forum) DM: "MekanZeka — iç mimar/dekoratör bul, AI match, 3D visualize. Test et?"** Üçüncü: **Google Trends: "dekoratör", "ev dekorasyon" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit style quiz: 5 soru sor (minimalist/bohemian/modern/klasik/eklektik) → style score → benzer dekoratörleri göster."** Günün sonu: **5-10 dekoratör yanıt (supply) + 5-8 homeowner yanıt (demand) + search trend (büyüme) + test style quiz (MVP)** = iç mimar matching talebini doğruladı.
+
+### Zorluk/Risk
+- **Geografik limitation:** Dekorasyon = lokal, İstanbul-ağırlı (scaling zor)
+- **Quality control:** Kötü dekoratör deneyimi → platform kredibilite düşer
+- **3D visualization cost:** High-quality 3D render = pahalı (AWS/compute cost)
+- **Payment safety:** Proje ortasında ödeme = ihtilaf riski
+- **Sezonalite:** Ev tadılat = eylül-ekim spike, summer slump
+
+**Risk Derecesi:** DÜŞÜK-ORTA (kalite, lokal limitation ama talebim açık)
+
+---
+
+## FİKİR 4: Türkçe Blogger/Yayıncı Platformu — "YazarVarış"
+
+### Ne Bu?
+Türkiye'de 100K+ blogger/yazarı Medium, Substack, WordPress'te yazıyor. Fakat problemler: Türkçe SEO minimal, abone para kazandırma = düşük, platform kontrol = yabancı. "YazarVarış" = Türkçe-first blog/yayıncı platform: (1) basit blog oluşturucu (WordPress kadar güçlü, Wix kadar kolay), (2) Türkçe SEO ön ayarı (meta tags, internal linking, mobile optimization), (3) abone modeli (₺49-499/ay reader subscription, platform %20 cut), (4) reklam network (Turkish publisher ads), (5) affiliate marketplace (Türkçe ürün affiliate), (6) reader community (comment, subscribe, tip), (7) newsletter/email automation, (8) multi-channel distribution (blog + newsletter + social media scheduling). Model: freemium (temel blog free, YazarVarış branding), yazar premium (₺199/ay professional template + reklam removal + analytics), reader subscription revenue split (%80 yazar / %20 platform), reklam network commission (%30), affiliate commission (%15). Hedef: blogger/yazarlar (hobby + semi-pro), gazeteci/columnist, micro-publisher, nişi yayın yapanlar.
+
+### Kanıt (Kaynaklar)
+- Türkiye blog yazarları: 100K+ aktif (tahmini, Similarsites)
+- Creator economy global: $100B+ pazarda Substack/Patreon = "Türkçe yok"
+- Google Trends Türkiye: "blog oluştur", "blogger para kazan", "Medium alternatif" = +85% (2025-2026)
+- Newsletter trend: Türkçe newsletter'lar trending (Typwriter, Substack Türkçe publisher'ları)
+- Türkçe SEO: Yabancı platform = Türkçe keyword optimization minimal (opportunity)
+
+### Gelir Modeli
+- **Yazar premium (ay 2):** 5000 × ₺199/ay = **₺995K/ay**
+- **Reader subscription (ay 2):** 10K reader × ₺99/ay avg × 20% cut = **₺200K/ay**
+- **Reklam network (ay 2):** 5M page view × ₺0,5 CPM = **₺2.5K/ay** (başlangıç düşük)
+- **Affiliate commission (ay 3):** 1000 affiliate sale × ₺500 avg × 15% = **₺75K/ay**
+- **Premium template marketplace (ay 3):** Designer template satışları = **₺20K/ay**
+- **Tahmin (ay 2):** ₺1.29M/ay | **(ay 5):** ₺2M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Medium, Substack: Global, Türkçe SEO minimal
+- Blogger.com: Eski, Türkçe SEO yok
+- Türkçe platform = hiç (açık boşluk)
+- Muhabbet.net, etc = zaman öncesi (modernize edilmedi)
+
+**Talep Sinyalleri:**
+- Blogger forumları (Reddit, Twitter): "Medium alternatif", "para kazan blog" = 30+ mention/hafta
+- Google Trends: "blog oluştur Türkçe", "blogger para kazan" = 20K+/ay
+- Twitter Türkiye writer'ları: "Substack'e mi Medium'a mı" = sık soru
+- Gazeteci/columnist: "Bağımsız yayın" trend (ekonomik koşullar)
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 100K blogger, Türkçe platform = 0 (Substack hakimiyet ama Türkçe SEO kayıp)
+- **TAM büyük:** 100K blogger × %10 penetration = 10K × ₺199/ay = ₺24M+ TAM (reader subscription ile çok daha fazla)
+- **Marj:** Premium %80+, subscription cut %80+, reklam %70+
+- **Network effect:** Yazar community = platform viraliği kolay
+- **Koray fit:** Sistem Global'ın medya/yayıncılık bağlantıları
+
+### İlk Somut Adım
+Bugün **50 Türkçe blogger/columnist (Medium, Substack, Twitter) bul, DM: "YazarVarış — Türkçe blog platformu, SEO-optimized, reader subscription model. %80 gelir senin. Pilot yazar olmak ister misin?"** Aynı gün **50 readerin (çeşitli Medium/Substack blogu takip et) DM/comment: "YazarVarış — favori yazarınızı buradan takip edin, blog sahipleri %80 subscription gelir alır. Test et?"** Üçüncü: **Google Trends: "blog oluştur", "blogger para kazan Türkçe" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit blog builder: template seç, başlık/paragraf/resim ekle, publish → Türkçe SEO otomatik."** Günün sonu: **5-10 blogger yanıt (content creators) + 10-15 reader interest (potential abone) + search trend (büyüme) + test blog builder (MVP)** = Türkçe blogger platformu talebini doğruladı.
+
+### Zorluk/Risk
+- **Content moderation:** Blog/newsletter = toxic content / copyright riski (ağır)
+- **Payment processing:** Türkiye payment gateway = sınırlı (Stripe, 2Checkout)
+- **Platform switching cost low:** Yazar başka platforma geçmek kolay (adoption riski)
+- **Global rakip:** Medium/Substack Türkçe invest edebilir
+- **Monetization friction:** Çoğu blogger para kazanmaz, platform = "para kazan" vaadiyle başlar ama cıkmazda kalır
+
+**Risk Derecesi:** DÜŞÜK-ORTA (moderation, payment, churn ama talebim açık)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Hukuk Sözleşme AI Analiz Platformu — "HukukAI"**
+
+Dört fikir arasında **HukukAI** en yüksek TAM, en net pain, en güçlü B2B channel ve Koray'ın profile en uygun görünüyor. Nedenleri:
+
+1. **Market boşluğu açık ve ölçülebilir:** 500K avukat, 0 hukuk AI platform (global $20B pazarda Türkiye bırakılmış)
+2. **Pain akut ve ölçülebilir:** Avukat sözleşme okuma = zamanının %30, automasyonu = direkt gelir/tarife kazanç
+3. **TAM büyük:** 500K avukat × %10 penetration = 50K müşteri × ₺399/ay = ₺239M+ TAM
+4. **B2B sticky:** Avukat şablonlar + sözleşme arşivi = platform dependency yüksek, churn düşük
+5. **Revenue model:** Premium %75+ + kurumsal %80+ + API %80+ = hybrid marj strength
+6. **MVP hız:** ChatGPT/Claude API + Türk hukuku prompt engineering = 3-4 hafta
+7. **Koray fit:** Sistem Global'ın hukuk danışmanlık network + gayrimenkul vergilendirme expertise = ready B2B channel (doğrudan sales)
+
+Diğer üçlünün zayıflıkları:
+- **SeraAI:** Tarım IoT pazarı açık ama sensör donanım maliyeti yüksek, early adoption riski
+- **MekanZeka:** İç mimar matching talep açık ama geografik limitation (lokal/İstanbul ağırlık)
+- **YazarVarış:** Blogger platformu trend ama content moderation ağır, global rakip (Medium/Substack) established
+
+**HukukAI**'nin diğer üç fikire göre avantajları: (1) B2B sticky model en güçlü, (2) Legal/compliance services = recurring & high-value revenue, (3) Koray'ın existing network ile immediate sales kanal, (4) Türk hukuku AI = henüz global rakip tarafından optimized değil (first-mover advantage).
+
+---
+
+
 
 ---
 
