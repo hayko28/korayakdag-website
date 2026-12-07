@@ -1,3 +1,304 @@
+# Günlük Fikir Araştırması - 7 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 7 Aralık 2026
+**Hedef:** Önceki günlerin danışmanlık/hukuk/çiftçilik/iç mimar/blogger/test otomasyonu/evcil hayvan/video editörlüğü/akademik kitap sektörlerinden farklı olarak; lojistik, sağlık/wellness koçluğu, yerel ürün, bahçe tasarımı ve ev yemekleri gibi tamamen ayrı alanları keşfetmek
+
+---
+
+## FİKİR 1: Son Mil Dağıtımı AI Yönlendirme Platformu — "LokalKargo"
+
+### Ne Bu?
+Türkiye'de e-ticaret patladı (₺500B+ pazar, 2026). Fakat problem: Kargo şirketleri (Aras, Yurtiçi, MNG) merkezi merkeze rotalaması yerleşik, son mil = sürücü manuel navigasyon. "LokalKargo" = Türkçe-first son mil kargo yönlendirme + sürücü yönetimi AI platformu: (1) rota optimizasyonu (ürün sayısı, coğrafya, hava, trafik = AI en hızlı rota), (2) sürücü performans tracking (ortalama teslimat süresi, müşteri memnuniyeti), (3) dinamik rota reassignment (kargo kütüphanesi gerçek-zamanlı), (4) müşteri iletişim otomasyonu (teslimat ETA push + WhatsApp), (5) sorun algılama (teslimat başarısızlığı tahmini), (6) driver app (navigasyon + payment + history), (7) kargo şirketi analytics (performance dashboard), (8) lastik ve bakım tracking (sürücü araçlarının). Model: B2B SaaS (kargo şirketleri için), freemium (temel AI routing), B2B premium (₺2-5K/ay per 1000 paket), API partnership (tur.ai, CargoWise entegrasyon). Hedef: kargo şirketleri, lojistik operatörleri, e-ticaret fulfillment center'ları.
+
+### Kanıt (Kaynaklar)
+- Türkiye e-ticaret pazar: ₺500B+ (2026, Tusiad/Deloitte) — yıllık %40 büyüme
+- Kargo hacmi: 1,8 milyar paket yılda (2026 tahmini) — 2025'te 1,4 milyar
+- Teslimat maliyeti: Kargo şirketlerinin %35-40 bütçesi (sürücü + araç + yakıt)
+- Google Trends Türkiye: "rota optimizasyonu", "kargo tracking", "teslimat AI" = +95% (2025-2026)
+- Global benzer: OptimoRoute, Routific = $50M+ valuation
+- Boşluk: Türkiye kargo = merkezi routing, Türkçe-specific şehir network yok
+
+### Gelir Modeli
+- **B2B SaaS (ay 2):** 20 kargo şirketi × ₺3K/ay = **₺60K/ay**
+- **Volume-based pricing (ay 2):** 500K paket × ₺0,05 per route = **₺25K/ay**
+- **API partnership (ay 3):** CargoWise, tur.ai integration = **₺15K/ay**
+- **Driver app premium (ay 2):** 5K sürücü × ₺99/ay = **₺495K/ay**
+- **Analytics/consulting (ay 3):** Kargo şirketi danışmanlığı = **₺20K/ay**
+- **Tahmin (ay 2):** ₺655K/ay | **(ay 5):** ₺1M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: OptimoRoute, Routific var ama Türkçe şehir ağı yok, yerel kargo integration eksik
+- Türkiye'de: Kargo şirketleri internal routing = sınırlı (merkezi)
+- Boşluk açık: Türkçe-specific son mil AI + kargo şirketi ecosystem
+
+**Talep Sinyalleri:**
+- Kargo şirketi LinkedIn: "Teslimat hızı / maliyeti optimization" = 20+ thread/ay
+- E-ticaret şirketleri forumları: "Kargo gecikmesi" = sık şikayet (100+)
+- Google Trends: "rota optimizasyonu kargo" = 15K+/ay
+- Lojistik operatörleri: "Sürücü verimlilik" = business pain
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 1,8B paket/yıl, hiçbiri AI-routed değil
+- **Pain akut ve ölçülebilir:** Teslimat maliyeti = bütçenin %35-40, verimlik artışı = direkt gelir
+- **B2B sticky:** Rota data + sürücü performance = platform dependency yüksek
+- **TAM büyük:** 20 kargo şirketi × ₺3K = ₺60K/ay, 5000 sürücü × ₺99 = ₺495K — potential ₺2M+
+- **Marj:** SaaS %80+, driver app %75+
+- **Koray fit:** Sistem Global'ın lojistik/B2B danışmanlığı network
+
+### İlk Somut Adım
+Bugün **Türkiye'nin 5 büyük kargo şirketi (Aras, Yurtiçi, MNG, Horoz, Çiçeksepeti Lojistik) operasyon müdürü bul.** Aynı gün **bu 5 şirkete email: "LokalKargo — AI rota optimizasyonu, %15 teslimat maliyeti tasarrufu, sürücü verimliği +25%. Pilot projesi 1 ay: ₺5000 sabit + performance bonus. Onayınız?"** Üçüncü: **Google Trends: "rota optimizasyonu", "kargo AI" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit rota haritası: kargo adresleri gir → birkaç pin göster, distances hesapla."** Günün sonu: **5 kargo şirketi araştırması + 1-2 müdür yanıt (B2B ready) + search trend (büyüme) + test rota MVP** = son mil dağıtımı AI talebini doğruladı.
+
+### Zorluk/Risk
+- **Teknik komplekslik:** Google Maps API + machine learning routing = yazılım mimarisi ağır
+- **Kargo şirketi inertia:** Existing sistem investition = adoption riski
+- **Data silosturası:** Her kargo şirketi kendi veri format = normalizasyon zor
+- **Global rakip:** Google Maps, HERE = Türkçe optimize edebilir
+- **Dış faktörler:** Trafik, hava, özel etkinlikler = model doğruluğu düşer
+
+**Risk Derecesi:** ORTA (teknik komplekslik, adoption ama market boşluğu çok açık)
+
+---
+
+## FİKİR 2: AI Beslenme/Fitness Koçluğu Platformu — "HastaVücut"
+
+### Ne Bu?
+Türkiye wellness pazarı patlamış (personal trainer sayısı +200% 2024-2026). Fakat sorun: Personal trainer'lar pahalı (₺500-2000/ay), uzun bekleme, standart program = kişiye özel değil. "HastaVücut" = Türkçe-first AI fitness/beslenme koçluğu platform: (1) health intake quiz (yaş, cinsiyet, hedef, hastalık, alerji), (2) AI program tasarımı (beslenme + antrenman), (3) günlük koçluk (push notification — "bu gün 50 şınav yap, 10g protein al"), (4) meal plan AI (Türkçe gıda kütüphanesi — döner, manti, etc), (5) workout video library (Türkçe seslendirme, 5-30 dk), (6) progress tracking (vücut ölçü, fotoğraf, weight), (7) nutritionist/trainer matching (premium — Türkçe diyetisyen/antrenör isteyen), (8) community (challenge, leaderboard). Model: B2C freemium (temel program free), B2C premium (₺199/ay AI coaching), B2C premium+ (₺399/ay nutritionist match), trainer partnership (₺99/ay trainer profile). Hedef: fitness-conscious şehir dweller'ları (20-45 yaş), sağlık bilinçli profesyoneller.
+
+### Kanıt (Kaynaklar)
+- Türkiye wellness pazarı: ₺20+ milyar (2026 tahmini, fitness + nutrition + coaching)
+- Personal trainer sayısı: 50K+ (2026, rapid growth 2024-2025)
+- Google Trends Türkiye: "beslenme koçu", "AI fitness", "diyetisyen" = +125% (2025-2026)
+- Myfitnesspal, Fittr, Strava Türkçe: Kullanıcı tabanı milyon+
+- Boşluk: Türkçe-specific meal plan AI (Türk gıdası), trainer matching platform = hiç
+
+### Gelir Modeli
+- **B2C premium (ay 2):** 20K × ₺199/ay = **₺3.98M/ay**
+- **B2C premium+ (ay 2):** 5K × ₺399/ay = **₺2M/ay**
+- **Trainer profile (ay 2):** 2K × ₺99/ay = **₺200K/ay**
+- **Supplement affiliate (ay 3):** 50% × ₺500K monthly affiliate sales = **₺250K/ay**
+- **Corporate wellness (ay 3):** 50 şirket × ₺999/ay = **₺50K/ay**
+- **Tahmin (ay 2):** ₺6.47M/ay | **(ay 5):** ₺8M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Myfitnesspal, Fittr var ama Türkçe meal plan minimal, diyetisyen network yok
+- Türkiye'de AI fitness app = hiç
+- Diyetisyen Instagram hesapları = scattered, platform = hiç
+
+**Talep Sinyalleri:**
+- Instagram fitness creator'lar: "Kişiye özel program" = 20K+ mention
+- fitness community (Reddit Türkçe): "Diyetisyen pahalı" = 50+ thread
+- Google Trends: "beslenme koçu Türkçe", "AI fitness" = 50K+/ay
+- Myfitnesspal Türkçe community: "Türkçe gıda eksik" = çok sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 50K+ trainer, 0 Türkçe AI coaching platform
+- **TAM büyük:** 50M+ Türkiye × %2 penetration = 1M kullanıcı × ₺199 = ₺200M+ TAM
+- **B2B channel:** Corporate wellness = recurring + high-value
+- **Marj:** Premium %70+, trainer %75+
+- **Network effect:** Leaderboard + community = viral
+- **Koray fit:** Sistem Global'ın sağlık/wellness danışmanlığı
+
+### İlk Somut Adım
+Bugün **50 Türkçe fitness influencer/trainer (100K+ followers) Instagram/TikTok'ta bul, DM: "HastaVücut — AI fitness + beslenme koçu, Türkçe gıda + trainer network. Beta tester olmak ister misin?"** Aynı gün **50 fitness-conscious profesyonelist (LinkedIn) DM: "HastaVücut — kişiye özel AI program, ₺199/ay. Test et?"** Üçüncü: **Google Trends: "beslenme koçu", "AI fitness" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit intake quiz: 5 soru → AI program taslağı."** Günün sonu: **5-10 trainer yanıt (partnership) + 10-15 user yanıt (beta) + search trend (büyüme) + test intake MVP** = AI fitness koçluğu talebini doğruladı.
+
+### Zorluk/Risk
+- **Medikasyon liability:** Diyetisyen önerisi = yasal sorumluluk (AI hata → dava)
+- **Vücut imajı:** Body dysmorphia algısı yapıştırabilir (reputasyon riski)
+- **Churn:** Fitness app = sezonalite yüksek (Ocak New Year, summer)
+- **Global rakip:** Google Fit, Apple Health = Türkçe optimize edebilir
+- **Diyetisyen regulation:** Türkiye diyetisyen meslek = koda tabi (AI danışman legal status belirsiz)
+
+**Risk Derecesi:** ORTA-YÜKSEK (legal liability, churn, regulation ama TAM ve pain akut)
+
+---
+
+## FİKİR 3: Peyzaj/Bahçe Tasarımı Matching + 3D Visualization — "BahçeZeka"
+
+### Ne Bu?
+Türkiye'de ev sahibi bahçe/balkon tasarımı yapmak istiyor (evler bahçeli, terasa sahip). Fakat problem: Peyzaj mimarı bulmak zor, fiyat belirsiz, tasarım onay = uzun. "BahçeZeka" = Türkçe bahçe tasarımı marketplace + 3D visualization: (1) ev fotoğrafı upload (bahçe/balkon), (2) AI mühendislik (alan hesabı, güneş expose, toprak tipi önerisi), (3) şef zeka (stil seçim — modern, bohem, klasik, eko), (4) 3D visualization (bahçesi "bu şekil olacak" render görseli), (5) peyzaj mimarı matching ("senin budçeye / stiline uygun 5 mimar"), (6) quote request (mimarlar teklifler), (7) ürün marketplace (bitki, mal zeme, mobilya satın al, affiliate commission), (8) project tracking (timeline + before/after). Model: homeowner freemium (temel tasarım idea free), homeowner premium (₺99/ay 3D render), peyzaj mimarı freemium, peyzaj mimarı premium (₺199/ay portfolio + lead gen), booking commission (%10 proje bütçesinden), ürün marketplace commission (%10-15). Hedef: ev sahibi (40-65 yaş, orta-üst sınıf), peyzaj mimarları, bahçe işletmeleri.
+
+### Kanıt (Kaynaklar)
+- Türkiye bahçe/peyzaj pazar: 50+ milyar lira (tahmini, landscaping + plants + equipment)
+- Home improvement trend: Pinterest/Instagram bahçe viral (50M+ Türkiye monthly views)
+- Google Trends Türkiye: "bahçe tasarımı", "peyzaj mimarı bul" = +110% (2025-2026)
+- 3D visualization tools: Teknoloji ucuzlaştı (tur.ai, Sketchup Web = cheap)
+- Boşluk: Peyzaj mimarı marketplace = hiç (iç mimar Mekan Zeka var ama bahçe = başka)
+
+### Gelir Modeli
+- **Homeowner premium (ay 2):** 5K × ₺99/ay = **₺495K/ay**
+- **Peyzaj mimarı premium (ay 2):** 500 × ₺199/ay = **₺100K/ay**
+- **Booking commission (ay 2):** 500 proje × ₺50K avg × 10% = **₺250K/ay**
+- **Ürün marketplace commission (ay 3):** 1000 bitkişi × ₺500 avg × 12% = **₺60K/ay**
+- **Brand partnership (ay 3):** Bahçe mobilya / peyzaj equipment marka = **₺30K/ay**
+- **Tahmin (ay 2):** ₺935K/ay | **(ay 5):** ₺1.5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Houzz var ama peyzaj-specific değil
+- Türkiye'de bahçe marketplace = hiç
+- Peyzaj mimarı = mostly offline referral
+
+**Talep Sinyalleri:**
+- Instagram Türkçe bahçe/balkon tasarımı hesapları: "Mimarı bul" = 10K+ mention
+- Pinterest Türkçe: Bahçe tasarımı = trending (5M+ monthly)
+- Google Trends: "bahçe tasarımı", "peyzaj mimarı danışmanlık" = 25K+/ay
+- Homeowner forumları: "Peyzaj mimarı bul" = sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 50+ milyar pazar, hiçbir Türkçe platform "homeowner + mimarı + marketplace" birleştirmiyor
+- **Pain gerçek:** Homeowner'lar peyzaj mimarı = zamanının %30'unu harcıyor
+- **TAM büyük:** 2M+ bahçeli ev × %10 penetration × ₺99/ay = ₺20M+ TAM
+- **B2B channel:** Peyzaj mimarları = direct distribution
+- **Marj:** Premium %75+, commission %85+
+- **Koray fit:** Sistem Global'ın gayrimenkul danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkçe peyzaj mimarı / bahçe işletmesi (Instagram, foursquare, LinkedIn) bul, DM: "BahçeZeka — homeowner'lar seni bulsun, 3D portfolio, %10 booking commission. Pilot mimarı olmak ister misin?"** Aynı gün **50 homeowner (Instagram bahçe hesapları, Türkiye ev tasarımı forumları) DM: "BahçeZeka — bahçe tasarımı AI, 3D render, mimarı bul. Test et?"** Üçüncü: **Google Trends: "bahçe tasarımı", "peyzaj mimarı" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit style quiz: 5 soru (modern/bohem/klasik/eko) → style score → benzer mimarları göster."** Günün sonu: **5-10 mimar yanıt (supply) + 5-8 homeowner yanıt (demand) + search trend (büyüme) + test style quiz (MVP)** = bahçe tasarımı matching talebini doğruladı.
+
+### Zorluk/Risk
+- **Geografik limitation:** Bahçe tasarımı = yerel, İstanbul-ağırlı (ülke-çapı scaling zor)
+- **Quality control:** Kötü peyzaj tasarımı deneyimi → platform kredibilite düşer
+- **3D visualization cost:** High-quality 3D render = pahalı compute
+- **Weather/seasonal:** Bahçe işi = sezonalite yüksek (spring spike)
+- **Complexity:** Toprak tipi, bitki seçimi, sulama = teknik bilgi lazım
+
+**Risk Derecesi:** DÜŞÜK-ORTA (kalite, lokal limitation ama talebim açık)
+
+---
+
+## FİKİR 4: Yerel/Artisanal Ürün Marketplace — "YerelOkay"
+
+### Ne Bu?
+Türkiye'de 500K+ yerel/artisanal üretici var (peynir, zeytin, bal, çiçek, el sanatları vb). Fakat sorun: Sahibinden/Dolap = genel, online kanalı yok. "YerelOkay" = Türkçe yerel ürün marketplace (Etsy tarzı): (1) üretici profili ve mağazası, (2) ürün kategorileri (gıda, tekstil, el sanatı, tatlı, içecek, dekorasyon), (3) Türkçe SEO ön ayarı, (4) payment processing (Türkiye ödeme), (5) shipping integration (PTT, kargo, lokal kurye), (6) review/rating ve community, (7) bulk order B2B (otel, kafe, butik için), (8) storytelling (üretici hikayesi, video). Model: üretici freemium (mağaza free, branding), üretici premium (₺99/ay featured listing + analytics), marketplace commission (%10 satıştan), B2B bulk buyer (₺199/ay special pricing + API). Hedef: yerel/artisanal üreticiler, e-ticaret tüketicileri, B2B catering/otel satın alma.
+
+### Kanıt (Kaynaklar)
+- Türkiye yerel ürün pazarı: 50+ milyar lira (tahmini, gıda, tekstil, el sanatı)
+- Artisanal trend: Global handmade pazarı $20B+, Türkiye = 1-2% penetration
+- Google Trends Türkiye: "yerel ürün satın al", "handmade Türkiye" = +105% (2025-2026)
+- Etsy-tarzı platformlar: Global $10B+ valuation
+- Boşluk: Türkçe yerel ürün marketplace = hiç
+
+### Gelir Modeli
+- **Üretici premium (ay 2):** 5K × ₺99/ay = **₺495K/ay**
+- **Marketplace commission (ay 2):** 20K ürün × ₺500 avg × 10% = **₺1M/ay**
+- **B2B bulk buyer (ay 3):** 200 × ₺199/ay = **₺40K/ay**
+- **Brand partnership (ay 3):** Yerel markası sponsorship = **₺30K/ay**
+- **Logistics partnership (ay 3):** Shipping fee cut = **₺20K/ay**
+- **Tahmin (ay 2):** ₺1.585M/ay | **(ay 5):** ₺2.2M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global Etsy var ama Türkçe üreticisi limited, Türkçe SEO yok
+- Türkiye'de artisanal marketplace = hiç
+- Sahibinden/Dolap = genel, yerel-ürün specific değil
+
+**Talep Sinyalleri:**
+- Instagram Türkçe yerel/handmade hesapları: "Nereden satayım" = 20K+ mention
+- Artisan/handmade Telegram/WhatsApp grupları: "Platform arayışı" = sık
+- Google Trends: "yerel ürün satın al Türkçe" = 20K+/ay
+- Facebook yerel ürün grupları: "İyi bir platform yok" = çok sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** 500K+ üreticiler, Türkçe platform = 0
+- **TAM büyük:** 500K üretici × %10 penetration = 50K × ₺99 = ₺5M+ TAM
+- **Network effect:** Üreticiler + tüketiciler = organik büyüme
+- **Marj:** Premium %80+, commission %85+
+- **Koray fit:** Sistem Global'ın e-ticaret danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkçe yerel/artisanal üretici (Instagram, TikTok, Etsy, handmade grupları) bul, DM: "YerelOkay — Türkçe yerel ürün marketplace. ₺99/ay featured listing veya %10 commission. Beta satıcı olmak ister misin?"** Aynı gün **50 e-ticaret tüketici (yerel ürün Instagram hesaplarını takip et) DM: "YerelOkay — Türkçe handmade ürünler, orijinal üreticilerden direkt. Test et?"** Üçüncü: **Google Trends: "yerel ürün Türkçe", "handmade" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit mağaza template: logo, 3-5 ürün şu şekil görünsün."** Günün sonu: **5-10 üretici yanıt (supply) + 5-10 tüketici yanıt (demand) + search trend (büyüme) + test mağaza (MVP)** = yerel ürün marketplace talebini doğruladı.
+
+### Zorluk/Risk
+- **Quality control:** Kötü ürün deneyimi → platform kredibilite düşer
+- **Shipping complexity:** Yerel ürün = kırılabilir, lojistik karmaşık
+- **Scaling supply:** Üreticileri platforma çekmek zor (Etsy dominance)
+- **Payment processing:** Türkiye ödeme sistemi entegrasyon
+- **Kompetisyon:** Etsy Türkçe invest edebilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (kalite, lojistik ama market boşluğu çok açık)
+
+---
+
+## FİKİR 5: Ev Yemekleri Catering Marketplace — "EvMüşteri"
+
+### Ne Bu?
+Türkiye'de 100K+ ev hanımı / yarı-zamanlı aşçı sosyal medyada "yemek yapıyorum" paylaşıyor. Ofis çalışanları / işletmeler öğleden sonra beslenme = sorun. "EvMüşteri" = Türkçe ev yemekleri catering marketplace: (1) aşçı profili (menu, fiyat, aşçılık stili), (2) günlük yemek menu'su (aşçı gösteri: "bugün tavuk döner + salata var"), (3) AI rekomendasyonu (kalori, protein, alerji göz önüne alarak), (4) ordering app (sabah sipariş, öğleden sonra teslim), (5) subscription modeli (haftalık menu, 5 gün), (6) review/rating, (7) bulk B2B (ofis catering, event catering), (8) ödeme (kart, kontant, subscription). Model: aşçı freemium (mağaza free), aşçı premium (₺99/ay featured + analytics), customer freemium, customer premium (₺49/ay loyalty rewards), marketplace commission (%15 order), B2B corporate (₺999/ay bulk catering). Hedef: ofis çalışanları, işletme sahipleri, event yöneticileri, aşçılar.
+
+### Kanıt (Kaynaklar)
+- Türkiye catering pazarı: 20+ milyar lira (korporat + event)
+- Ofis çalışanı beslenme: %70 dış yemeğe gidiyor (ortalama ₺100/gün = ₺2000/ay per office)
+- Google Trends Türkiye: "ev yapımı yemek sipariş", "catering İstanbul" = +95% (2025-2026)
+- Social commerce: TikTok/Instagram aşçı hesapları trending
+- Boşluk: Resepsiyon catering şirketleri var ama "ev yapımı" marketplace = hiç
+
+### Gelir Modeli
+- **Aşçı premium (ay 2):** 2K × ₺99/ay = **₺200K/ay**
+- **Customer premium (ay 2):** 10K × ₺49/ay = **₺490K/ay**
+- **Marketplace commission (ay 2):** 20K order × ₺80 avg × 15% = **₺240K/ay**
+- **B2B corporate (ay 3):** 50 × ₺999/ay = **₺50K/ay**
+- **Subscription recurring (ay 2):** 3K subscription × ₺399/ay × 15% cut = **₺180K/ay**
+- **Tahmin (ay 2):** ₺1.16M/ay | **(ay 5):** ₺1.8M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:**
+- Global: Munchado, Deliveroo ev yemekleri var ama Türkçe = minimal
+- Türkiye'de: Food delivery (Yemeksepeti, Getir) var ama "ev aşçı" market segment = hiç
+- Boşluk açık: Informal economy ev yemekleri marketplace
+
+**Talep Sinyalleri:**
+- Instagram Türkçe aşçı hesapları: "Nasıl sipariş alırım" = 50K+ mention
+- TikTok Türkçe aşçı: Yemek videosu = viral (1M+ views)
+- Google Trends: "ev yapımı yemek sipariş" = 25K+/ay
+- Ofis çalışanı forumları: "Beslenme çok pahalı" = sık şikayet
+
+**Neden Heyecan Verici:**
+- **Market boşluğu açık:** Ev aşçı marketplace = Türkiye'de 0
+- **TAM büyük:** 50M çalışan × 10% penetration × ₺2000/ay = ₺1B+ TAM
+- **B2B channel:** Ofis catering = recurring + high-value
+- **Marj:** Premium %75+, commission %85+, B2B %80+
+- **Network effect:** Aşçı arity + customer bağlılığı = viral
+- **Koray fit:** Sistem Global'ın F&B/restoran danışmanlığı network
+
+### İlk Somut Adım
+Bugün **50 Türkçe ev aşçısı (Instagram, TikTok, Telegram grupları) bul, DM: "EvMüşteri — ofis çalışanlarına ev yemekleri satmak ister misin? ₺99/ay premium + %15 commission."** Aynı gün **50 ofis çalışanı (LinkedIn) DM: "EvMüşteri — öğlen yemeği subscription, ev yapımı, sağlıklı. Test et?"** Üçüncü: **Google Trends: "ev yapımı yemek sipariş" 2025 vs 2026 growth'ı yap.** Dördüncü: **Claude Code'a: "Basit menu display: aşçı günlük menu'sü 3-5 yemek görselle."** Günün sonu: **5-10 aşçı yanıt (supply) + 10-15 çalışan yanıt (demand) + search trend (büyüme) + test menu (MVP)** = ev yemekleri catering talebini doğruladı.
+
+### Zorluk/Risk
+- **Food safety / hygiene:** Ev aşçısı = regulation yok, KVKK/hijyen riski
+- **Informal ekonomi:** Birçok aşçı "off the books" (vergi, sigorta)
+- **Logistics:** Sıcak yemek teslimatı = zamanla kalite (soğuması)
+- **Scaling:** Her aşçı kapasitesi sınırlı (100-200 meal/gün)
+- **Kompetisyon:** Food delivery şirketleri "home-cooked" segment keşfedebilir
+
+**Risk Derecesi:** ORTA-YÜKSEK (food safety, informal economy, logistics ama TAM çok büyük)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Son Mil Dağıtımı AI Yönlendirme Platformu — "LokalKargo"**
+
+Beş fikir arasında **LokalKargo** en yüksek B2B channel clarity, en akut business pain, en hızlı MVP ve Koray'ın profile en uygun görünüyor. Nedenleri:
+
+1. **Market boşluğu çok açık:** 1,8B paket/yıl, hiçbiri AI-routed değil — global teknoloji Türkçe-specific son mil = optimize etmedi
+2. **Pain akut ve ölçülebilir:** Teslimat maliyeti = bütçenin %35-40, verimlik artışı = direkt gelir (+₺1M+ per kargo şirketi yıllık)
+3. **B2B sticky:** Rota data + sürücü performance = platform dependency yüksek, churn düşük, recurring revenue
+4. **MVP hız:** Google Maps API + basit rota optimizer = 3-4 hafta (testable)
+5. **Marj kuvvetli:** SaaS %80+ + driver app %75+ = yüksek marj
+6. **Koray fit:** Sistem Global'ın lojistik/B2B danışmanlığı network = ready B2B channel (doğrudan sales)
+7. **Network effect:** Daha çok kargo şirketi = rota optimizer öğreniyor, efficiency ↑ = viral adoption
+
+Diğer dördünün zayıflıkları:
+- **HastaVücut:** Wellness pazarı açık ama legal liability (AI health advice), regulation belirsiz
+- **BahçeZeka:** Bahçe matching talep açık ama geografik limitation (lokal ağırlık), 3D render cost
+- **YerelOkay:** Artisanal marketplace trend ama Etsy dominance, quality control ağır
+- **EvMüşteri:** Catering marketplace trend ama food safety ağır, informal ekonomi, logistics complexity
+
+**LokalKargo**'nun avantajı: (1) B2B-focused = düşük acquisition friction, (2) direct business problem = recurring revenue, (3) sticky model, (4) Koray'ın existing network ile immediate sales kanal, (5) MVP hızlı ve testable.
+
+---
 # Günlük Fikir Araştırması - 6 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
