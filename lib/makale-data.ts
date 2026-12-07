@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "vergi-borcunda-yuzde-18-faizli-taksitlendirme",
+    title:
+      "Vergi Borcunu Taksitlendirmek Ne Zaman Cezadan Çok Finansmana Dönüşür?",
+    excerpt:
+      "Hazine ve Maliye Bakanlığı'nın 3 Aralık 2026'da yayımladığı Tahsilat Genel Tebliği'yle 30 Kasım itibarıyla vadesi geçmiş vergi borçları yıllık yüzde 18 faizle 48 ile 72 ay arasında taksitlendirilebiliyor. KDV borçları bu kolaylıktan sadece 36 ay yararlanıyor, ÖTV ve BSMV ise kapsam dışı; başvuru için son tarih 5 Şubat 2027.",
+    tag: "Hukuk ve Vergi",
+    date: "7 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "savunma-havacilik-ihracati-yuzde-66-artis",
     title: "Genel İhracat Yüzde 9 Büyürken Savunma Sektörü Neden Yüzde 66 Büyüdü?",
     excerpt:
