@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "yurt-disi-lojistik-dagitim-aglari-ylda-destegi-2026",
+    title: "Yurt Dışında Depo veya Dağıtım Ağı Kuran Lojistik Şirketlerine 300 Milyon TL'ye Kadar Destek: YLDA Programı Nedir?",
+    excerpt: "Ticaret Bakanlığı'nın Yurt Dışı Lojistik Dağıtım Ağları (YLDA) Programı, 26/2/2026 tarihli ve 10962 sayılı Karar ile yenilendi. Yurt dışında depo, cep depo ve taşımacılık ağı kuran Türk sermayeli lojistik şirketlerine kurulum, kira, tanıtım ve istihdam giderlerinde %50 oranında, ağ başına 300 milyon TL'ye kadar destek sağlanıyor. Kimler yararlanabilir, başvuru nasıl yapılır ve eski 5449 sayılı Karar'dan farkı nedir; resmî kaynaklarla derledik.",
+    category: "TİCARET BAKANLIĞI • YURT DIŞI LOJİSTİK DAĞITIM AĞLARI (YLDA) • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1773126378915-793b5c48fb38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "e-ihracat-destegi-yillik-ust-sinir-2027",
     title: "E-İhracat Desteğinde Yıllık Üst Sınır Başlıyor: 2027'de Destek Tutarınız Neden Yarıya İnebilir?",
     excerpt: "Ticaret Bakanlığı'nın E-İhracat Desteklerine İlişkin Genelgesi 16 Kasım 2026'da değişti: 1 Ocak 2027'den itibaren bir şirkete ödenecek yıllık toplam destek, o şirketin aynı yıldaki toplam e-ihracat değerinin yarısını aşamayacak. Çevrim içi mağaza desteği eşiğinin 500 bin dolara inmesi, Madrid Sistemi'nde marka tescil kolaylığı, kullanılmayan destek yıllarının telafi hakkı ve ön onay iptal/yeniden başvuru imkânıyla 5986 sayılı Karar'a dayanan güncel rehber.",
