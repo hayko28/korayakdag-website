@@ -3080,6 +3080,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: 37 ay sonra gelen bu ilk indirim küçük görünse de, kredi kartı veya KMH üzerinden kısa vadeli nakit yönetimi yapan işletmelere bir maliyet avantajı sağlayabilir. Yine de bu oranlar hâlâ yüksek seviyede; işletmelere kart ve KMH kullanımını banka kredisi gibi diğer finansman seçenekleriyle maliyet açısından karşılaştırarak planlamalarını öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "3 Aralık 2026",
+    eklendiTarihi: "2026-12-07",
+    baslik:
+      "Kasım ihracatı yıllık yüzde 9,1 artışla 24,6 milyar dolara çıktı, Cumhuriyet tarihinin en yüksek kasım rakamı oldu",
+    ozet:
+      "Ticaret Bakanı Ömer Bolat'ın 3 Aralık 2026'da İzmir'de açıkladığı verilere göre kasım ihracatı yıllık yüzde 9,1 artışla 24 milyar 562 milyon dolara çıkarak Cumhuriyet tarihinin en yüksek kasım ayı rakamına ulaştı. Ocak-kasım döneminde ihracat yüzde 5,9 artışla 261,4 milyar dolara, yıllıklandırılmış mal ihracatı ise 287,7 milyar dolarla tüm zamanların en yüksek seviyesine çıktı. Kasım ithalatı enerji fiyatlarındaki artışın etkisiyle yüzde 14,7 artarak 34 milyar 988 milyon dolara yükseldi, dış ticaret açığı yüzde 30,2 büyüyerek 10,4 milyar dolara ulaştı; enerji hariç açık ise yüzde 24,1 azaldı.",
+    kaynakUrl:
+      "https://www.cnbce.com/haberler/ihracatta-tarihi-rekor-ithalatta-enerji-baskisi-bakan-bolat-rakamlari-acikladi-h43190",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: İhracat rakamı rekor kırarken ithalattaki enerji kaynaklı sıçrama ve büyüyen dış ticaret açığı gözden kaçmamalı. Enerji yoğun üretim yapan işletmelere maliyet ve fiyatlandırma planlarını bu ayrışmaya göre gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "SPK",
+    tarih: "1 Aralık 2026",
+    eklendiTarihi: "2026-12-07",
+    baslik:
+      "SPK, Polisan Holding'de yönetim kontrolü değişikliği sonrası zorunlu pay alım teklifini onayladı",
+    ozet:
+      "Sermaye Piyasası Kurulu'nun 1 Aralık 2026 tarihli bülteninde, Corex Ports and Terminals Dilovası Liman İşletmeleri'nin Polisan Holding'de yüzde 77,7268 oranındaki payı devralarak yönetim kontrolünü ele geçirmesi sonrası hazırlanan zorunlu pay alım teklifi bilgi formu onaylandı. Teklif fiyatı, 1 TL nominal pay başına 25,27 TL ile işlem tarihinden önceki iş günü TCMB döviz alış kuruyla hesaplanacak 0,54026945 ABD doları karşılığı TL tutarından yüksek olanı esas alacak. Aynı bültende Tarım Kredi Lojistik'in, sermayesinin tamamına sahip olduğu Tarım Kredi Tarım Ürünleri Lisanslı Depoculuk'u kolaylaştırılmış usulde devralmasına ilişkin birleşme başvurusu da onaylandı.",
+    kaynakUrl:
+      "https://www.cnbce.com/borsa/spkdan-yeni-kararlar-pay-satislari-milyarlik-ihraclar-ve-birlesme-onayi-g42979",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Zorunlu pay alım teklifi fiyatının TL ve döviz bazlı iki ayrı formülden yüksek olanına bağlanması, kontrol değişikliği sonrası azınlık pay sahiplerinin çıkış fiyatını kur hareketlerine karşı da koruyor. Benzer bir kontrol değişikliğine giren şirketlerin pay sahiplerine, teklif fiyatının hesaplanma yöntemini erken aşamada incelemelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
