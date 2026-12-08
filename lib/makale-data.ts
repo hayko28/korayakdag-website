@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "tcmb-karari-oncesi-yatirim-plani",
+    title:
+      "TCMB Perşembe Günü Karar Veriyor: Yatırım Kararınızı Kaç Gün Bekletebilirsiniz?",
+    excerpt:
+      "Merkez Bankası 10 Aralık Perşembe saat 14.00'te yılın son faiz kararını açıklarken, 3 Aralık'ta yayımlanan Kasım enflasyonu beklenmedik şekilde yüzde 29,77'den yüzde 30,08'e yükseldi. On iki kurumdan dokuzu hâlâ indirim beklese de, bu artış bir yatırım veya kredi kararını kararı bekleyerek ertelemenin maliyetini yeniden sorgulatıyor.",
+    tag: "Strateji",
+    date: "8 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "vergi-borcunda-yuzde-18-faizli-taksitlendirme",
     title:
       "Vergi Borcunu Taksitlendirmek Ne Zaman Cezadan Çok Finansmana Dönüşür?",
