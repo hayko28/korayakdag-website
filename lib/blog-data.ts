@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "vergi-sgk-borcu-tecil-faizi-yuzde-18-oldu-2026",
+    title: "Vergi ve SGK Borcunuzu 72 Aya Kadar Taksitle Ödeyebilirsiniz: Tecil Faizi Neden %18'e Düştü?",
+    excerpt: "3 Aralık 2026 tarihli ve 33449 sayılı Resmî Gazete'de yayımlanan Tahsilat Genel Tebliği (Seri:B Sıra No:21) ile vergi dairesi borçlarında, aynı gün yayımlanan SGK Genelgesi 2026/24 ile de prim borçlarında tecil faizi yıllık %29'dan %18'e indirildi. Hangi borçlar kapsamda, taksit sayısı likidite oranına göre nasıl belirleniyor ve başvuru son tarihleri ne zaman; resmî kaynaklarla güncel rehber.",
+    category: "VERGİ VE SGK DANIŞMANLIĞI • TECİL FAİZİ İNDİRİMİ • 2026/2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1637497601387-0cc99a234251?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "yurt-disi-lojistik-dagitim-aglari-ylda-destegi-2026",
     title: "Yurt Dışında Depo veya Dağıtım Ağı Kuran Lojistik Şirketlerine 300 Milyon TL'ye Kadar Destek: YLDA Programı Nedir?",
     excerpt: "Ticaret Bakanlığı'nın Yurt Dışı Lojistik Dağıtım Ağları (YLDA) Programı, 26/2/2026 tarihli ve 10962 sayılı Karar ile yenilendi. Yurt dışında depo, cep depo ve taşımacılık ağı kuran Türk sermayeli lojistik şirketlerine kurulum, kira, tanıtım ve istihdam giderlerinde %50 oranında, ağ başına 300 milyon TL'ye kadar destek sağlanıyor. Kimler yararlanabilir, başvuru nasıl yapılır ve eski 5449 sayılı Karar'dan farkı nedir; resmî kaynaklarla derledik.",
