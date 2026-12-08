@@ -3108,6 +3108,32 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Zorunlu pay alım teklifi fiyatının TL ve döviz bazlı iki ayrı formülden yüksek olanına bağlanması, kontrol değişikliği sonrası azınlık pay sahiplerinin çıkış fiyatını kur hareketlerine karşı da koruyor. Benzer bir kontrol değişikliğine giren şirketlerin pay sahiplerine, teklif fiyatının hesaplanma yöntemini erken aşamada incelemelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "30 Kasım 2026 (Ekim 2026 verileri)",
+    eklendiTarihi: "2026-12-08",
+    baslik:
+      "TÜİK: Ekim 2026'da işsizlik oranı 0,1 puan düşüşle yüzde 8,3'e geriledi",
+    ozet:
+      "Türkiye Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı'nın 30 Kasım 2026'da açıkladığı TÜİK verilerine göre mevsim etkisinden arındırılmış işsizlik oranı Ekim'de bir önceki aya göre 0,1 puan azalarak yüzde 8,3'e geriledi; işsiz sayısı 29 bin kişi azalarak 2 milyon 937 bine indi. İstihdam edilenlerin sayısı 131 bin kişi artarak 32 milyon 582 bine, istihdam oranı yüzde 48,5'e yükseldi; işsizlik oranı erkeklerde yüzde 6,8, kadınlarda yüzde 11,1 olarak ölçüldü ve 15-24 yaş grubunda genç işsizlik oranı 0,5 puan düşüşle yüzde 14,4'e geriledi.",
+    kaynakUrl: "https://www.sbb.gov.tr/2026-yili-ekim-ayi-isgucu-piyasasi-gelismeleri-aciklandi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Eylül'deki sıçramanın ardından işsizliğin tekrar hafif gerilemesi, istihdam piyasasındaki dalgalı seyrin sürdüğünü gösteriyor. İşe alım planlayan işletmelere, tek bir aylık iyileşmeye güvenmeden kadın ve genç işsizliğindeki farklı seyri de ayrıca takip etmelerini öneririm.",
+  },
+  {
+    kurum: "TCMB",
+    tarih: "20 Kasım 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-08",
+    baslik:
+      "TCMB verileri: Reel kesim güveni Kasım'da hafif yükseldi, kapasite kullanım oranı geriledi",
+    ozet:
+      "Türkiye Cumhuriyet Merkez Bankası'nın 20 Kasım 2026'da açıkladığı İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi çalışmasına göre, mevsimsellikten arındırılmış Reel Kesim Güven Endeksi Kasım'da ekimdeki 101,1'den 101,3'e yükseldi; arındırılmamış endeks ise 0,6 puan gerileyerek 99,2'ye indi. Aynı dönemde imalat sanayinde mevsimsellikten arındırılmış kapasite kullanım oranı yüzde 74,3'ten yüzde 74,1'e geriledi. Anket, imalat sanayinde faaliyet gösteren 1.960 iş yerinin 2-13 Kasım 2026 arasındaki yanıtlarına dayanıyor.",
+    kaynakUrl: "https://bloomberght.com/reel-kesim-guveni-kasim-3795246",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Güven endeksindeki ufak artışa karşın kapasite kullanımının gerilemesi, imalatçı işletmelerde üretim hacminin beklentilerden daha yavaş seyrettiğine işaret ediyor. İmalat KOBİ'lerine yıl sonu stok ve üretim planlarını bu ayrışmayı göz önünde bulundurarak gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
