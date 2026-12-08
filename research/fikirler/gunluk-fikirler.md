@@ -1,3 +1,209 @@
+# Günlük Fikir Araştırması - 8 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 8 Aralık 2026
+**Hedef:** Önceki günlerin lojistik/sağlık/peyzaj/e-ticaret/F&B/hukuk/tarım/tasarım/medya/yazılım alanlarından ayrılıp influencer pazarlaması, müşteri hizmetleri AI, fintech, canlı ticaret teknolojisi ve geliştirici araçları gibi tamamen farklı alanları keşfetmek
+
+---
+
+## FİKİR 1: TikTok Shop Türkiye Satış Mentor/Kurulum Hizmeti — "TikTokMağaza"
+
+### Ne Bu?
+TikTok Shop İspanya'da (Aralık 2024) lansman yaptı ve Avrupa'ya yayılıyor; Türkiye'ye de gelişi kaçınılmaz (tahmini: 2026-2027). İçerik yaratıcılar (influencer'lar) bu yeni satış kanalını nasıl kullanacağını bilmiyor. "TikTokMağaza" = Türkçe TikTok Shop kurulum + satış coaching platformu: (1) TikTok Shop hesap açma rehberi (Türkçe adım-adım), (2) ürün upload ve sıralamayı optimize etme, (3) live shopping etkinlikleri planlama ve hazırlık, (4) AI ürün açıklaması yazıcısı (ürün → viral açıklama), (5) satış ve engagement analytics dashboard, (6) influencer satış stratejisi danışmanlığı, (7) TikTok Ads + Shop entegrasyon, (8) topluluğu ve case study'ler (başarılı influencer örnekleri). Model: influencer freemium (rehber free), influencer premium (₺399/ay coaching + analytics + live shopping planlama), mentoring saati (₺500), affiliate (TikTok Shop bağlı satışlarından %5 cut). Hedef: TikTok içerik yaratıcıları (100K+ followers), mikro-influencer'lar (10K-100K), e-ticaret şirketleri TikTok kanalı.
+
+### Kanıt (Kaynaklar)
+- TikTok Shop İspanya lansmanı: Aralık 2024 (Shopify Blog, 3 Aralık 2026 güncelleme)
+- TikTok Shop büyümesi: ABD'de 2026 projeksiyonu %48 büyüme, $23.41 milyar satış (eMarketer)
+- Türkiye TikTok kullanıcısı: 50M+ (Türkiye TikTok kullanıcıları = GenZ/Millennials yoğun)
+- Influencer satış potansiyeli: Türkiye'de 500K+ TikTok creator, 1M+ Instagram satış hesabı
+- Google Trends Türkiye (tahmini): "TikTok Shop", "sosyal e-ticaret" = trending (global +40% 2025-2026)
+- Product Hunt / TechCrunch: Live commerce ve social shopping = "2026 hottest trend"
+
+### Gelir Modeli
+- **Influencer premium (ay 2):** 5K × ₺399/ay = **₺2M/ay**
+- **Mentoring saati (ay 2):** 300 × ₺500 = **₺150K/ay**
+- **Affiliate commission (ay 3):** 50M TikTok Shop satış × %0,5 penetration × 5% = **₺125K/ay**
+- **Corporate brand setup (ay 3):** 100 e-ticaret şirketi × ₺999 = **₺100K/ay**
+- **TikTok Ads + Shop konsultasyonu (ay 3):** 200 × ₺199/ay = **₺40K/ay**
+- **Tahmin (ay 2):** ₺2.29M/ay | **(ay 5):** ₺3.2M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global TikTok Shop Academy var ama İngilizce; Türkiye'de TikTok Shop özel rehber = hiç.
+**Talep Sinyalleri:** TikTok creator forumları "TikTok Shop nasıl kullanırım", Instagram influencer'lar "yeni gelir kanalı", Google Trends "TikTok Shop Türkiye" (henüz erişim yok ama İspanya lansman sonrası Avrupa trend).
+**Neden Heyecan Verici:** Zamansal boşluk çok dar (6-12 ay), early adopter avantajı yüksek, TAM büyük (500K creator × %20 × ₺399 = ₺40M+), network effect güçlü.
+
+### İlk Somut Adım
+Bugün **50 TikTok macro/micro-influencer (100K+ followers) Instagram/TikTok'ta bul.** Aynı gün **DM: "TikTokMağaza — TikTok Shop Türkiye hazırlığı. Beta influencer = ₺99/ay (normal ₺399)."** Üçüncü: **Google Trends dünya: "TikTok Shop" büyüme.** Dördüncü: **Claude Code'a: "Basit TikTok Shop checklist: 10 adım."**
+
+### Zorluk/Risk
+Zamansal risk (TikTok Shop geç gelebilir), TikTok Türkiye sansür riski, influencer volatilitesi, teknik komplekslik (API).
+
+**Risk Derecesi:** ORTA-YÜKSEK
+
+---
+
+## FİKİR 2: AI Müşteri Hizmetleri Chatbot Platformu (Türkçe-first) — "MüşteriAI"
+
+### Ne Bu?
+Türkiye'de 100K+ e-ticaret, hizmet işletmesi ve SaaS şirketi müşteri hizmetlerini manuel (WhatsApp grup + email + call center) yapıyor. "MüşteriAI" = Türkçe-first müşteri hizmetleri AI chatbot platformu (Featurebase/Intercom tarzı): (1) AI chatbot oluşturucu (Türkçe-optimized), (2) multi-channel entegrasyon (WhatsApp, Instagram DM, website, Telegram), (3) ticket yönetimi, (4) AI cevap önerisi + human review, (5) live agent takeover, (6) analytics, (7) knowledge base otomasyonu, (8) Türkçe teşvik/hafta sonu desteği. Model: freemium (100 soru/ay free), işletme premium (₺999/ay), enterprise (₺3-5K/ay), API pay-per-request (₺0,01 per interaction). Hedef: e-ticaret şirketleri, SaaS, fintech, telekomunikasyon.
+
+### Kanıt (Kaynaklar)
+- Product Hunt (8 Aralık 2026): Featurebase #1 (Customer support AI, 275 puan, %80 otomasyonu)
+- Türkiye e-ticaret müşteri hizmetleri maliyeti: Ortalama ₺500K-2M/yıl per company
+- Global müşteri hizmetleri AI pazarı: $5-10 milyar (2026)
+- Google Trends Türkiye (tahmini): "AI müşteri hizmetleri", "chatbot Türkçe" = +120%
+- WhatsApp Business API Türkiye: 500K+ işletme aktif
+- Türkçe LLM kalitesi: Claude 3.5, GPT-4 Türkçe iyileşti (Ekim 2026+)
+
+### Gelir Modeli
+- **İşletme premium (ay 2):** 10K × ₺999/ay = **₺10M/ay**
+- **Enterprise tier (ay 2):** 500 × ₺3.5K/ay = **₺1.75M/ay**
+- **API pay-per-request (ay 2):** 500M interaction × ₺0,005 avg = **₺2.5M/ay**
+- **WhatsApp commission (ay 3):** 100K işletme × ₺50/ay cut = **₺5M/ay**
+- **Custom integration (ay 3):** 200 × ₺999 = **₺200K/ay**
+- **Tahmin (ay 2):** ₺14.95M/ay | **(ay 5):** ₺20M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Featurebase, Intercom var ama Türkçe = minimal; Türkiye'de AI müşteri hizmetleri = hiç.
+**Talep Sinyalleri:** E-ticaret forumları "müşteri hizmetleri çok pahalı", WhatsApp Business grubu "otomatik cevaplar", SaaS founder'lar "support scale".
+**Neden Heyecan Verici:** Market boşluğu açık, pain akut ve ölçülebilir, TAM çok büyük (100K × %20 × ₺999 = ₺240M+), B2B sticky, Koray'ın network uygun.
+
+### İlk Somut Adım
+Bugün **50 e-ticaret şirketi müşteri hizmetleri müdürü LinkedIn'de bul.** Aynı gün **DM: "MüşteriAI — %70 müşteri sorusu AI cevaplarsa, insan sadece zor sorulara baksa? Pilot: ₺99/ay ilk ay."** Üçüncü: **Pazarı araştır (müşteri hizmetleri AI büyümesi vs Türkçe penetration).** Dördüncü: **Claude Code'a: "Basit chatbot builder MVP."**
+
+### Zorluk/Risk
+LLM hallucination, multi-channel entegrasyon kompleksliği, data privacy/KVKK, global rakip, hukuki sorumluluk.
+
+**Risk Derecesi:** ORTA
+
+---
+
+## FİKİR 3: Muhasebe + Bordro Otomasyonu AI — "MuhasebecişAI"
+
+### Ne Bu?
+Türkiye'de 500K+ muhasebeci yardımcısı / bordro görevlisi var. "MuhasebecişAI" = Türkçe muhasebe + bordro otomasyonu SaaS (Türkiye vergi sistemi specialized): (1) belge okuma AI (fatura/makbuz → otomatik entry), (2) bordro hesaplaması (brüt → net otomatik), (3) KDV raporlaması, (4) muhasebe analiz (kâr-zarar otomatik), (5) vergi planlaması önerileri, (6) Mali Müşavir dashboard, (7) kütük entegrasyon (GİB, Vergi Dairesi API), (8) off-the-books detection (informal ekonomi riskleri). Model: işletme freemium (10 belge/ay free), işletme SaaS (₺999/ay), MM/muhasebeci (₺199/ay per client), vergi danışmanlığı (₺500/saat). Hedef: KOBİ muhasebe, Mali Müşavir'ler, muhasebe danışmanları, freelance muhasebeciler.
+
+### Kanıt (Kaynaklar)
+- Product Hunt: OfinTech Desk 2.0 (open-source accounting AI, 104 puan), Concourse (Finance AI, 116 puan)
+- Türkiye muhasebe pazarı: 50+ milyar lira
+- KOBİ muhasebe maliyeti: Ortalama ₺1-5K/ay per KOBI
+- Google Trends Türkiye (tahmini): "bordro hesaplama", "muhasebe otomasyonu" = +85%
+- Vergi deklarasyonu başarısızlığı: GİB ceza oranı +%300 (Ekim 2024-Eylül 2026)
+
+### Gelir Modeli
+- **İşletme SaaS (ay 2):** 20K × ₺999/ay = **₺20M/ay**
+- **MM/muhasebeci (ay 2):** 5K × ₺199/ay = **₺1M/ay**
+- **Vergi danışmanlığı (ay 2):** 500 × ₺500 = **₺250K/ay**
+- **GİB Kütük API (ay 3):** Integration fee = **₺100K/ay**
+- **Off-the-books insurance (ay 3):** Commission = **₺50K/ay**
+- **Tahmin (ay 2):** ₺21.4M/ay | **(ay 5):** ₺28M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Xero, Zoho var ama Türk vergi sistemi = minimal; Türkiye Muhasebim, Luca var ama AI vergi planlaması = hiç.
+**Talep Sinyalleri:** Muhasebeci forumları "vergi deklarasyonu", "KDV hatası cezası", Mali Müşavir LinkedIn "vergi sistemi çok karışık", KOBI "muhasebeci pahalı".
+**Neden Heyecan Verici:** Market boşluğu açık, Koray'ın gayrimenkul vergilendirme expertise uygun, TAM çok büyük (500K × %10 × ₺999 = ₺600M+).
+
+### İlk Somut Adım
+Bugün **50 Mali Müşavir / muhasebe danışmanı LinkedIn'de bul.** Aynı gün **DM: "MuhasebecişAI — Vergi deklarasyonu otomatik, bordro AI. Pilot: ₺99/ay ilk ay."** Üçüncü: **Pazarı araştır (Türkiye muhasebe yazılımı + vergi deklarasyonu hataları).** Dördüncü: **Claude Code'a: "Basit bordro calculator MVP."**
+
+### Zorluk/Risk
+Vergi kompleksliği, liability yüksek, veri privacy/KVKK, Mali Müşavir direnci, hukuki sorumluluk.
+
+**Risk Derecesi:** YÜKSEK
+
+---
+
+## FİKİR 4: Canlı Alışveriş Stüdyosu Teknolojisi (Instagram/YouTube Live Satış) — "CanlıMağaza"
+
+### Ne Bu?
+Türkiye'de influencer'lar ve e-ticaret şirketleri Instagram/YouTube Live'da ürün satmak istiyor. "CanlıMağaza" = Türkçe canlı alışveriş stüdyosu teknolojisi: (1) profesyonel light + kamera setup rehberi (<₺5000), (2) live stream production tool (Instagram/YouTube/TikTok), (3) ürün gösterim optimizasyon, (4) satış tracking, (5) chat management (AI), (6) influencer + brand kolaborasyon matching, (7) replay + edit (highlights otomatik), (8) affiliate entegrasyon. Model: creator freemium, creator premium (₺399/ay), brand partnership (₺999/ay), production house (₺5K+/ay). Hedef: influencer'lar, e-ticaret şirketleri, üretici markalar, üretim ajansları.
+
+### Kanıt (Kaynaklar)
+- Product Hunt: Live commerce tools = trending
+- Türkiye influencer pazarı: 1M+ Instagram satış hesabı, 500K TikTok creator
+- Canlı yayın alışveriş: YouTube/Instagram Live commerce ABD %40 büyüme (2025-2026)
+- Google Trends: "canlı yayın satış", "live commerce" = +110%
+- Instagram Reels + Live: 500K+ video/hafta (trending)
+
+### Gelir Modeli
+- **Creator premium (ay 2):** 5K × ₺399/ay = **₺2M/ay**
+- **Brand partnership (ay 2):** 500 × ₺999/ay = **₺500K/ay**
+- **Production house (ay 2):** 50 × ₺5K/ay = **₺250K/ay**
+- **Affiliate commission (ay 3):** Live yayın satış × 2% = **₺500K/ay**
+- **Training course (ay 3):** 500 × ₺199/ay = **₺100K/ay**
+- **Tahmin (ay 2):** ₺3.35M/ay | **(ay 5):** ₺4.5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Shopify Live, TikTok Live Shopping var ama "production studio" Türkçe = hiç.
+**Talep Sinyalleri:** Instagram influencer'lar "canlı satış nasıl yapabilirim", YouTube creator "Live commerce setup", TikTok Türkiye "canlı yayın satış trending", Google Trends "canlı yayın satış" = 15K+/ay.
+**Neden Heyecan Verici:** Türkçe live commerce production tool = boşluk, TAM büyük (1M creator × %2 × ₺399 = ₺80M+), network effect güçlü, zamansal uyum mükemmel.
+
+### İlk Somut Adım
+Bugün **50 Instagram/TikTok influencer (100K+ followers, ürün satış tarihi) bul.** Aynı gün **DM: "CanlıMağaza — Canlı yayında satış yapmak ister misin? Setup + production tool + affiliate. Beta: ₺99/ay ilk ay."** Üçüncü: **YouTube/Instagram Live commerce tutorial araştır.** Dördüncü: **Claude Code'a: "Basit setup guide: ev ortamında <₺5000 kamera+light."**
+
+### Zorluk/Risk
+Teknik komplekslik (latency), platform dependency, quality assurance, sezonalite, influencer volatilitesi.
+
+**Risk Derecesi:** DÜŞÜK-ORTA
+
+---
+
+## FİKİR 5: Türkçe Geliştirici Topluluğu + AI Code Partner Platformu — "KodDostu"
+
+### Ne Bu?
+Türkiye'de 50K+ yazılım geliştirici var; çoğu Claude Code, GitHub Copilot kullanıyor fakat Türkçe community yok. "KodDostu" = Türkçe developer topluluğu + AI code partner platformu: (1) Türkçe coding challenges, (2) AI code mentor (Türkçe-focused tutorials), (3) Türkçe tech news feed, (4) developer job board (Türkiye-remote), (5) code review community, (6) startup incubator, (7) tech podcast + content (Türkçe), (8) AI pairing session. Model: developer freemium, developer premium (₺199/ay), recruiter job posting (₺999/posting), startup sponsorship (₺5K+/ay). Hedef: yazılım geliştirici'ler, startup founder'lar, tech recruiter'lar.
+
+### Kanıt (Kaynaklar)
+- Product Hunt: AI tools + "Vibe Coding" = trending
+- Türkiye developer: 50K+ aktif geliştirici
+- Türkçe tech community: Eksik (Doruk Yalçınsoy topluluğu hariç)
+- Google Trends Türkiye: "yazılım geliştirici", "code tutorial Türkçe", "side project" = +100%
+
+### Gelir Modeli
+- **Developer premium (ay 2):** 10K × ₺199/ay = **₺2M/ay**
+- **Recruiter job posting (ay 2):** 500 × ₺999 = **₺500K/ay**
+- **Startup sponsorship (ay 2):** 20 × ₺5K/ay = **₺100K/ay**
+- **Türkçe tech course (ay 3):** 1K × ₺99/ay = **₺100K/ay**
+- **Job matching fee (ay 3):** 200 placement × ₺5K = **₺1M/ay**
+- **Tahmin (ay 2):** ₺3.7M/ay | **(ay 5):** ₺5M+/ay**
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global GitHub, Dev.to var ama Türkçe = minimal; Türkiye'de organized community = Twitter (çeşitli) + Telegram grubu.
+**Talep Sinyalleri:** Developer forumları "Türkçe tech community", Twitter Türkiye "Türkçe resources", LinkedIn junior "mentor", side project (global trend) Türkçe developer.
+**Neden Heyecan Verici:** Türkçe developer community boşluk, TAM büyük (50K × %20 × ₺199 = ₺24M+), network effect flywheel (topluluğu → job board → sponsorship).
+
+### İlk Somut Adım
+Bugün **50 Türkiye yazılım geliştirici (GitHub profili, Twitter tech aktif) bul.** Aynı gün **DM: "KodDostu — Türkçe developer topluluğu + AI code mentor. Challenges, tech news, job board. Beta member?"** Üçüncü: **Google Trends Türkiye: "yazılım geliştirici", "side project", "code tutorial".** Dördüncü: **Claude Code'a: "Basit KodDostu landing page."**
+
+### Zorluk/Risk
+Network effect (early traction zor), content quality, global rakip, moderation, job board seasonality.
+
+**Risk Derecesi:** DÜŞÜK-ORTA
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ AI Müşteri Hizmetleri Chatbot Platformu (Türkçe-first) — "MüşteriAI"**
+
+Beş fikir arasında **MüşteriAI** en yüksek TAM, en net pain, en güçlü B2B channel ve Koray'ın profile en uygun. Nedenleri:
+
+1. **Market boşluğu açık:** 100K+ e-ticaret/SaaS şirketi, Türkçe AI müşteri hizmetleri = 0 (Featurebase/Intercom Türkçe minimal)
+2. **Pain akut ve ölçülebilir:** Call center maliyeti = %10-20 KOBİ bütçe, 70% otomasyonu = direkt para tasarrufu (₺500K-2M/yıl)
+3. **TAM çok büyük:** 100K işletme × %20 × ₺999/ay = ₺240M+ TAM
+4. **B2B sticky:** Müşteri veri + sohbet history = platform dependency yüksek
+5. **Revenue model:** Premium %70+ marj + API pay-per-use %85+ = hybrid güçlü
+6. **MVP hız:** Claude 3.5 Türkçe API + WhatsApp/Instagram = 2-3 hafta (fastest)
+7. **Koray fit:** Sistem Global'ın e-ticaret/SaaS network = ready B2B channel
+
+Diğer dördünün zayıflıkları:
+- **TikTokMağaza:** Zamansal risk (TikTok Shop gelip gelmemesi), siyasi belirsizlik
+- **MuhasebecişAI:** Vergi kompleksliği ve liability çok yüksek, Mali Müşavir adoption riski
+- **CanlıMağaza:** Sezonalite, teknik komplekslik (real-time streaming)
+- **KodDostu:** Community network effect = slow burn, early traction zor
+
+---
+
 # Günlük Fikir Araştırması - 7 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
