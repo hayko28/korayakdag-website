@@ -3,17 +3,18 @@ import { Metadata } from "next";
 import BlogLayout from "@/components/blog/BlogLayout";
 
 export const metadata: Metadata = {
-  title: "İstihdamı Koruma Destek Programı 2026-2 Dönemi | Koray Akdağ",
-  description: "1 Eylül-30 Kasım 2026 başvuru döneminde sadece finansman desteği (12 puan) açık; KOBİ 50M TL/büyük işletme 150M TL kredi limiti, Ocak-Haziran 2026 referans dönemiyle güncel rehber.",
+  title: "İstihdamı Koruma Destek Programı 2028'e Uzatıldı: 2026-2 Dönemi Sonrası Ne Olacak? | Koray Akdağ",
+  description: "7590 sayılı Kanun'la (31 Temmuz 2026, RG 33326) programın yasal dayanağı 31/12/2028'e uzatıldı. 2026-2 dönemi (1 Eylül-30 Kasım 2026) başvuruları kapandı; KOBİ 50M TL/büyük işletme 150M TL kredi limiti, referans dönem kuralları ve yeni dönem beklentisiyle güncel rehber.",
   keywords: [
     "İstihdamı Koruma Destek Programı",
-    "İstihdamı Koruma Destek Programı 2026-2 dönemi",
+    "İstihdamı Koruma Destek Programı 2028",
+    "7590 sayılı kanun istihdamı koruma",
     "KOSGEB finansman desteği 2026",
     "imalat sanayi istihdam desteği",
     "istihdamı koruma kredi limiti hesaplama",
     "KOBİ istihdam koruma programı",
     "büyük işletme istihdamı koruma",
-    "KOSGEB prim gün desteği Ocak Haziran 2026",
+    "4447 sayılı kanun geçici 35 madde",
   ],
   alternates: {
     canonical: "/blog/istihdami-koruma-destek-programi-2026",
@@ -23,14 +24,14 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <BlogLayout
-      title="İstihdamı Koruma Destek Programı 2026-2 Dönemi: Sadece Finansman Desteği Açık (1 Eylül-30 Kasım 2026)"
-      description="KOSGEB'in 2026-2 başvuru döneminde (1 Eylül-30 Kasım 2026) sadece finansman desteği (12 puan) sunuluyor; 3.500 TL'lik performans desteği bu dönemde yok. Ocak-Haziran 2026 referans dönemi, Temmuz-Aralık 2026 koruma dönemi, KOBİ/büyük işletme kredi limitleri ve örnek hesaplamalarla güncel rehber."
-      category="KOSGEB • İSTİHDAM DESTEĞİ • 2026"
-      date="2026"
+      title="İstihdamı Koruma Destek Programı 2028'e Uzatıldı: 2026-2 Dönemi Sonrası Ne Olacak?"
+      description="7590 sayılı Kanun'la (31 Temmuz 2026, RG 33326) programın yasal dayanağı 31/12/2028'e uzatıldı. 2026-2 dönemi (1 Eylül-30 Kasım 2026) başvuruları kapandı; KOBİ/büyük işletme kredi limitleri, referans dönem kuralları ve yeni dönem beklentisiyle güncel rehber."
+      category="KOSGEB • İSTİHDAM DESTEĞİ • 2026-2028"
+      date="Aralık 2026"
       readTime="13 Dakika"
       slug="istihdami-koruma-destek-programi-2026"
-      programDurumu="acik"
-      sonBasvuruTarihi="30 Kasım 2026"
+      programDurumu="kapali"
+      sonBasvuruTarihi="30 Kasım 2026 (2026-2 dönemi)"
       coverImage="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
     >
         <div className="rounded-2xl border border-blue-200 bg-blue-50 p-8">
@@ -48,24 +49,53 @@ export default function BlogPage() {
             <strong>2026-1 döneminde</strong> (3 Mart-30 Nisan 2026
             başvuru) hem 3.500 TL&apos;lik performans desteği hem de
             10 puanlık finansman desteği birlikte sunulmuştu.{" "}
-            <strong>Şu an açık olan 2026-2 döneminde</strong> (1
-            Eylül-30 Kasım 2026 başvuru) ise kurallar değişti:
+            <strong>2026-2 döneminde</strong> (1 Eylül-30 Kasım
+            2026 başvuru, şu an kapalı) ise kurallar değişti:
             performans desteği bu dönemde YOK, yalnızca finansman
             desteği (12 puana çıkarıldı) uygulanıyor ve kapsam artık
-            büyük işletmeleri de kapsayacak şekilde genişletildi. Bu
-            rehberi, hangi dönemin hangi kurala tabi olduğunu net
-            ayırt edecek şekilde güncelledik.
+            büyük işletmeleri de kapsayacak şekilde genişletildi.
+            Programın yasal süresi ise 7590 sayılı Kanun&apos;la 2028
+            sonuna uzatıldı. Bu rehberi, hangi dönemin hangi kurala
+            tabi olduğunu ve güncel yasal durumu net ayırt edecek
+            şekilde güncelledik.
           </p>
           <ul className="space-y-4 text-lg text-gray-700">
-            <li>✔ Şu an açık dönem (2026-2) ile geçmiş dönem (2026-1) arasındaki fark</li>
+            <li>✔ Programın yasal süresi neden 2026&apos;dan 2028&apos;e uzatıldı?</li>
+            <li>✔ 2026-2 dönemi (1 Eylül-30 Kasım 2026) ile geçmiş dönem (2026-1) arasındaki fark</li>
             <li>✔ Kimler başvurabilir, hangi şart aranıyor?</li>
-            <li>✔ Neden bu dönemde performans desteği (3.500 TL) yok?</li>
             <li>✔ Kredi limiti nasıl hesaplanıyor? (KOBİ ve büyük işletme, formüllü örnekler)</li>
             <li>✔ Referans dönem ve koruma dönemi hangi aylar?</li>
-            <li>✔ Başvuru tarihleri ve Eylül 2026 itibarıyla durum</li>
+            <li>✔ Aralık 2026 itibarıyla başvuru durumu ve 2027&apos;de yeni dönem beklentisi</li>
             <li>✔ Şirketlerden gerçekçi örnek hesaplamalar</li>
             <li>✔ Dikkat edilmesi gereken kritik noktalar</li>
           </ul>
+        </div>
+
+        {/* GÜNCELLEME KUTUSU */}
+        <div className="mt-10 rounded-2xl border-l-4 border-emerald-500 bg-emerald-50 p-8">
+          <h2 className="mb-4 text-2xl font-bold text-[#071A2F]">
+            🆕 Güncelleme (9 Aralık 2026): Program 2028&apos;e Kadar Uzatıldı
+          </h2>
+          <p className="leading-8 text-gray-700">
+            31 Temmuz 2026 tarihli ve 33326 sayılı Resmî Gazete&apos;de
+            yayımlanan <strong>7590 sayılı Kanun&apos;un 10. maddesi</strong>{" "}
+            ile, programın yasal dayanağı olan 4447 sayılı İşsizlik
+            Sigortası Kanunu geçici 35. maddesinin birinci fıkrasındaki
+            &quot;31/12/2026&quot; ibaresi <strong>&quot;31/12/2028&quot;</strong>{" "}
+            olarak değiştirildi; aynı cümlede İşsizlik Sigortası
+            Fonu&apos;ndan ayrılacak kaynağın hesaplanmasına esas yıllara
+            da &quot;2026 ve 2027&quot; eklendi. Yani İmalat Sanayinde
+            İstihdamı Koruma Destek Programı, bu ayki hâliyle sona
+            ermiyor: kanuni çerçeve 2028 sonuna kadar yürürlükte kalacak
+            ve önümüzdeki dönemlerde yeni başvuru pencereleri açılması
+            bekleniyor. Ancak bugün itibarıyla (9 Aralık 2026),
+            aşağıda detaylandırılan <strong>2026-2 dönemi başvuruları
+            30 Kasım 2026&apos;da kapanmış</strong> durumda ve KOSGEB
+            henüz yeni bir dönem (2027-1) duyurusu yapmadı. Bu rehberi,
+            hem güncel yasal durumu hem de kapanan son dönemin kurallarını
+            (gelecekteki dönemler için de referans olması amacıyla)
+            gösterecek şekilde güncelledik.
+          </p>
         </div>
 
         {/* KISACA / TEK CÜMLE ÖZET */}
@@ -74,21 +104,25 @@ export default function BlogPage() {
             🎯 Kısaca: Program Ne Yapıyor?
           </h2>
           <p className="text-xl leading-9 text-gray-800">
-            <strong>Şu an açık olan 2026-2 döneminde</strong> (başvuru:
-            1 Eylül-30 Kasım 2026), <strong>2026 yılı Ocak-Haziran
-            ayları ortalama SGK prim gün sayısını Temmuz-Aralık 2026
-            döneminde koruyan imalat sanayi işletmelerine</strong>{" "}
+            Programın yasal süresi 2028 sonuna kadar uzatıldı, ancak{" "}
+            <strong>son açık dönem olan 2026-2&apos;de</strong> (başvuru:
+            1 Eylül-30 Kasım 2026, şu an kapalı), <strong>2026 yılı
+            Ocak-Haziran ayları ortalama SGK prim gün sayısını
+            Temmuz-Aralık 2026 döneminde koruyan imalat sanayi
+            işletmelerine</strong>{" "}
             kredi faizinin/kâr payının bir kısmını karşılayan{" "}
-            <strong>finansman desteği</strong> sağlanır; bu dönemde
-            çalışan başına nakdi <strong>performans desteği (3.500 TL)
-            yoktur</strong>, sadece finansman kanalı açık. Şirket yeni
-            personel almak zorunda değil; Ocak-Haziran 2026
-            döneminde çalıştırdığı kişi sayısını (prim günü olarak)
-            Temmuz-Aralık 2026&apos;da düşürmeden sürdürmesi yeterli.
-            (Geçmiş 2026-1 döneminde hem 3.500 TL performans desteği
-            hem finansman desteği birlikte sunulmuştu ve referans
-            dönem Kasım-Aralık 2025&apos;ti. Bu eski dönemin kuralları
-            Bölüm 3&apos;te ayrıca özetlenmiştir.)
+            <strong>finansman desteği</strong> sağlanıyordu; bu
+            dönemde çalışan başına nakdi <strong>performans desteği
+            (3.500 TL) yoktu</strong>, sadece finansman kanalı
+            açıktı. Şirketin yeni personel almak zorunda olmaması,
+            Ocak-Haziran 2026 döneminde çalıştırdığı kişi sayısını
+            (prim günü olarak) Temmuz-Aralık 2026&apos;da düşürmeden
+            sürdürmesinin yeterli olması gibi temel kurallar, 2027&apos;de
+            açılacak yeni dönemler için de büyük olasılıkla benzer
+            mantıkla devam edecektir. (Daha eski 2026-1 döneminde hem
+            3.500 TL performans desteği hem finansman desteği birlikte
+            sunulmuştu ve referans dönem Kasım-Aralık 2025&apos;ti. Bu
+            eski dönemin kuralları Bölüm 3&apos;te ayrıca özetlenmiştir.)
           </p>
         </div>
 
@@ -140,13 +174,19 @@ export default function BlogPage() {
             İstihdamı Koruma Destek Programı, imalat sanayinde üretim
             sürekliliğini korumak, işverenlerin personel maliyetlerini
             hafifletmek ve işletmelerin finansmana erişimini
-            kolaylaştırmak amacıyla 2026 yılında hayata geçirilen yeni
-            bir destek mekanizmasıdır. Program, 4447 sayılı Kanun&apos;un
+            kolaylaştırmak amacıyla 2026 yılında hayata geçirilen bir
+            destek mekanizmasıdır. Program, 4447 sayılı Kanun&apos;un
             geçici 35. maddesi uyarınca İşsizlik Sigortası Fonu
             kaynaklarıyla, Sanayi ve Teknoloji Bakanlığı ile KOSGEB
-            tarafından uygulanıyor. KOSGEB&apos;in duyurusuna göre 2026-2
-            döneminde hem KOBİ&apos;ler hem de büyük işletmeler finansman
-            desteği başvurusunu KOSGEB e-hizmetleri üzerinden yapıyor.
+            tarafından uygulanıyor. Bu maddenin uygulama süresi, 31
+            Temmuz 2026 tarihli ve 33326 sayılı Resmî Gazete&apos;de
+            yayımlanan <strong>7590 sayılı Kanun&apos;un 10.
+            maddesi</strong> ile 31/12/2026&apos;dan <strong>31/12/2028&apos;e
+            uzatıldı</strong>, yani program tek seferlik bir uygulama
+            değil, en az 2028 sonuna kadar sürecek kalıcı bir mekanizma.
+            KOSGEB&apos;in duyurusuna göre 2026-2 döneminde hem
+            KOBİ&apos;ler hem de büyük işletmeler finansman desteği
+            başvurusunu KOSGEB e-hizmetleri üzerinden yapmıştı.
           </p>
           <div className="my-10 rounded-2xl border border-blue-200 bg-blue-50 p-8">
             <h3 className="mb-6 text-2xl font-bold text-[#071A2F]">
@@ -312,9 +352,9 @@ export default function BlogPage() {
             performans desteği</strong> ve imalat sanayinin geneline
             yönelik <strong>kredi + faiz/kâr payı desteği</strong>
             (finansman desteği). Ancak bu iki unsur her dönemde birlikte
-            sunulmuyor: <strong>şu an açık olan 2026-2 döneminde
-            (1 Eylül-30 Kasım 2026) sadece finansman desteği var,
-            performans desteği bu dönemde uygulanmıyor.</strong> Aşağıdaki
+            sunulmuyor: <strong>son açık dönem olan 2026-2&apos;de
+            (1 Eylül-30 Kasım 2026, şu an kapalı) sadece finansman desteği
+            vardı, performans desteği bu dönemde uygulanmamıştı.</strong> Aşağıdaki
             tablo her iki dönemi ayrı ayrı gösteriyor.
           </p>
           <div className="mt-4 overflow-x-auto rounded-2xl border border-gray-200">
@@ -323,7 +363,7 @@ export default function BlogPage() {
                 <tr>
                   <th className="p-5">Kalem</th>
                   <th className="p-5">2026-1 Dönemi (kapandı)</th>
-                  <th className="p-5">2026-2 Dönemi (şu an açık)</th>
+                  <th className="p-5">2026-2 Dönemi (kapandı)</th>
                 </tr>
               </thead>
               <tbody>
@@ -380,7 +420,7 @@ export default function BlogPage() {
               💡 Destek Nasıl Ödeniyor?
             </h3>
             <p className="leading-8 text-gray-700">
-              <strong>Şu an açık olan 2026-2 döneminde</strong> işletme
+              <strong>Son açık dönem olan 2026-2&apos;de</strong> işletme
               KOSGEB&apos;in protokollü olduğu bir banka veya finans
               kuruluşundan kredi kullanır; anaparayı kendisi öderken
               faiz/kâr payı yükünün <strong>12 puana kadar olan
@@ -403,8 +443,8 @@ export default function BlogPage() {
               🧮 Kredi Limiti Nasıl Hesaplanıyor?
             </h3>
             <p className="mb-6 leading-8 text-gray-700">
-              <strong>Şu an açık olan 2026-2 döneminde</strong>{" "}
-              geçerli formül:
+              <strong>Son açık dönem olan 2026-2&apos;de</strong>{" "}
+              geçerli olan formül:
             </p>
             <div className="grid gap-6 md:grid-cols-2">
               <div className="rounded-xl border bg-white p-6">
@@ -454,7 +494,7 @@ export default function BlogPage() {
             <strong>kapanmış 2026-1 dönemine</strong> ait (yeni
             başvuru yapacaklar için artık geçerli değil, sadece o
             dönemde katılmış işletmeler için referans niteliğinde);
-            üçüncü ve dördüncü örnek <strong>şu an açık olan 2026-2 dönemine</strong>{" "}
+            üçüncü ve dördüncü örnek <strong>son açık dönem olan 2026-2&apos;ye</strong>{" "}
             göre hazırlandı. Kendi işletmeniz için kesin tutar, SGK
             kayıtlarınız ve KOSGEB değerlendirmesiyle netleşir.
           </p>
@@ -575,8 +615,8 @@ export default function BlogPage() {
             5. Hangi Sektörler Hangi Destekten Yararlanıyor?
           </h2>
           <p className="mb-10 text-lg leading-9 text-gray-700">
-            <strong>Şu an açık olan 2026-2 döneminde bu ayrımın bir
-            önemi yok</strong>: performans desteği hiçbir sektör için
+            <strong>Son açık dönem olan 2026-2&apos;de bu ayrımın bir
+            önemi yoktu</strong>: performans desteği hiçbir sektör için
             uygulanmıyor, NACE Kısım C (İmalat) altındaki tüm KOBİ ve
             büyük işletmeler yalnızca finansman kanalından
             yararlanabiliyor. Aşağıdaki sektör ayrımı, geri ödemesiz
@@ -613,26 +653,29 @@ export default function BlogPage() {
         {/* 5. TAKVİM */}
         <section id="takvim" className="mt-24 scroll-mt-24">
           <h2 className="mb-8 border-l-4 border-orange-500 pl-5 text-4xl font-extrabold text-[#071A2F]">
-            6. Başvuru Süreci ve Kasım 2026 İtibarıyla Durum
+            6. Başvuru Süreci ve Aralık 2026 İtibarıyla Durum
           </h2>
           <div className="mb-8 rounded-2xl border-l-4 border-blue-500 bg-blue-50 p-6">
             <p className="leading-8 text-gray-700">
-              <strong>Güncelleme (1 Kasım 2026):</strong> KOSGEB, 2026-2
-              dönemi için başlangıçta ilan edilen 31 Ekim 2026 son başvuru
-              tarihini, 30 Ekim 2026 tarihli duyurusuyla <strong>30 Kasım
-              2026&apos;ya</strong> uzattı. Aşağıdaki bilgiler bu yeni
-              tarihe göre güncellenmiştir.
+              <strong>Güncelleme (9 Aralık 2026):</strong> 2026-2 dönemi
+              başvuruları, 30 Ekim 2026 tarihli duyuruyla uzatılan
+              son tarih olan <strong>30 Kasım 2026&apos;da kapandı</strong>.
+              Aynı zamanda programın yasal çerçevesi 7590 sayılı
+              Kanun&apos;la 2028 sonuna kadar uzatıldığı için, KOSGEB&apos;in
+              önümüzdeki aylarda yeni bir dönem (muhtemelen 2027-1)
+              açması bekleniyor; ancak bu rehberin yayımlandığı tarihte
+              resmî bir yeni dönem duyurusu bulunmuyor.
             </p>
           </div>
           <p className="mb-8 text-lg leading-9 text-gray-700">
             Program dönemsel olarak yürütülüyor; her dönemin kendi
             başvuru tarih aralığı var. 2026-2 dönemi başvuruları{" "}
-            <strong>şu anda açık.</strong>
+            <strong>kapandı</strong>, yeni dönem henüz duyurulmadı.
           </p>
           <div className="grid gap-6 md:grid-cols-2">
-            <div className="rounded-xl border-2 border-emerald-500 bg-emerald-50 p-6 shadow-sm">
+            <div className="rounded-xl border p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-[#071A2F]">2026-2 Dönemi Başvuru Tarihi</h3>
-              <p className="text-gray-700 font-semibold">1 Eylül - 30 Kasım 2026 (açık)</p>
+              <p className="text-gray-700 font-semibold">1 Eylül - 30 Kasım 2026 (kapandı)</p>
             </div>
             <div className="rounded-xl border p-6 shadow-sm">
               <h3 className="mb-3 text-xl font-bold text-[#071A2F]">2026-1 Dönemi Başvuru Tarihi</h3>
@@ -641,24 +684,25 @@ export default function BlogPage() {
           </div>
           <div className="mt-10 rounded-2xl border-l-4 border-emerald-500 bg-emerald-50 p-8">
             <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
-              📅 Eylül 2026 İtibarıyla Durum
+              📅 Aralık 2026 İtibarıyla Durum ve 2027 Beklentisi
             </h3>
             <p className="leading-8 text-gray-700">
               28 Ağustos 2026&apos;da KOSGEB&apos;in yaptığı duyuruyla
-              2026-2 dönemi başvuruları <strong>1 Eylül 2026&apos;da
-              açıldı ve 30 Kasım 2026&apos;a kadar</strong> devam ediyor.
-              Bu dönemde sadece finansman desteği başvurusu alınıyor;
-              performans desteği (3.500 TL) için yeni başvuru
-              yapılamıyor. 2026-1 döneminde (Mart-Nisan 2026) başvurup
-              onay almış işletmeler, kendi koruma dönemleri (Ocak-Aralık
-              2026) boyunca istihdamlarını korumaları koşuluyla ödeme
-              talebinde bulunmaya devam edebiliyor. Bu iki grup
-              birbirinden bağımsız işliyor. Henüz başvurmamış ve şu an
-              açık olan finansman desteğinden yararlanmak isteyen
-              işletmelerin, 30 Kasım 2026 son tarihine kadar KOSGEB
-              üzerinden başvurusunu tamamlaması gerekiyor. Güncel
-              duyurular KOSGEB&apos;in resmî internet sitesi ve KOBİ
-              Bilgi Sistemi üzerinden yayımlanmaktadır.
+              açılan 2026-2 dönemi başvuruları, 30 Kasım 2026&apos;da
+              sona erdi. O dönemde sadece finansman desteği başvurusu
+              alınmıştı; performans desteği (3.500 TL) için yeni başvuru
+              kabul edilmemişti. 2026-1 döneminde (Mart-Nisan 2026) veya
+              2026-2 döneminde başvurup onay almış işletmeler, kendi
+              koruma dönemleri boyunca istihdamlarını korumaları
+              koşuluyla ödeme talebinde bulunmaya devam edebiliyor. Henüz
+              başvurmamış işletmeler için ise şu an aktif bir başvuru
+              penceresi yok; ancak programın yasal süresinin 2028&apos;e
+              uzatılmış olması, 2027 içinde yeni bir dönemin açılacağına
+              işaret ediyor. Güncel duyurular KOSGEB&apos;in resmî
+              internet sitesi ve KOBİ Bilgi Sistemi üzerinden
+              yayımlanmaktadır; işletmelerin başvuruya hazır olmak için
+              KOBİ Bilgi Sistemi kayıtlarını ve prim gün verilerini
+              güncel tutması önerilir.
             </p>
           </div>
         </section>
@@ -738,7 +782,8 @@ export default function BlogPage() {
           </h2>
           <div className="rounded-2xl border border-red-200 bg-red-50 p-8">
             <ul className="ml-6 list-disc space-y-4 text-gray-700 marker:text-red-500">
-              <li><strong>2026-2 döneminde (şu an açık) performans desteği (3.500 TL) YOKTUR</strong>: sadece finansman desteği başvurusu alınıyor, bu konuda yanlış/eski bilgiyle hareket etmeyin.</li>
+              <li><strong>2026-2 döneminde (kapandı) performans desteği (3.500 TL) YOKTU</strong>: sadece finansman desteği başvurusu alınmıştı, yeni dönem açılana kadar bu konuda eski bilgiyle hareket etmeyin.</li>
+              <li><strong>Program sona ermedi</strong>: 7590 sayılı Kanun&apos;la yasal süresi 31/12/2028&apos;e uzatıldı; yeni dönem duyurusu yapıldığında bu sayfa güncellenecektir.</li>
               <li>Destek, yalnızca <strong>imalat sanayinde (NACE Kısım C)</strong> faaliyet gösteren işletmeleri kapsar; hizmet ve ticaret sektörleri programın dışındadır.</li>
               <li>Referans dönem ortalama prim gün sayısının altına düşen aylar için finansman desteği talep edilemez; personel planlaması koruma dönemi (2026-2&apos;de Temmuz-Aralık 2026) boyunca dikkatle yönetilmelidir.</li>
               <li>Referans döneminde ortalama prim gün sayısı sıfır olan veya sigortalı çalıştırmadığı için beyanname vermeyen işyerleri programdan yararlanamaz.</li>
@@ -747,6 +792,37 @@ export default function BlogPage() {
               <li>Kredi kullandırımı, KOSGEB ile protokol imzalamış banka ve finans kuruluşlarının kendi değerlendirme kriterlerine de tabidir.</li>
               <li>2026-1 ve 2026-2 dönemleri farklı kurallara tabidir; hangi döneme göre başvurduğunuzu/onay aldığınızı karıştırmayın.</li>
               <li>Güncel destek tutarları, üst limitler ve başvuru tarihleri zaman içinde güncellenebileceğinden, başvuru öncesinde KOSGEB&apos;in yürürlükteki Uygulama Yönetmeliği ve Yönergesi esas alınmalıdır.</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* RESMÎ KAYNAKLAR */}
+        <section className="mt-24 scroll-mt-24">
+          <h2 className="mb-8 border-l-4 border-orange-500 pl-5 text-4xl font-extrabold text-[#071A2F]">
+            Resmî Kaynaklar
+          </h2>
+          <div className="rounded-2xl border border-gray-200 bg-white p-8">
+            <ul className="ml-6 list-disc space-y-3 text-gray-700 marker:text-orange-500">
+              <li>
+                <a href="https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm" target="_blank" rel="noopener noreferrer" className="text-orange-600 underline">
+                  7590 sayılı Kanun, Madde 10 (31 Temmuz 2026 tarihli ve 33326 sayılı Resmî Gazete)
+                </a> &ndash; 4447 sayılı Kanun geçici 35. maddesindeki uygulama süresinin 31/12/2028&apos;e uzatılması
+              </li>
+              <li>
+                <a href="https://www.resmigazete.gov.tr/eskiler/2026/08/20260828-7.htm" target="_blank" rel="noopener noreferrer" className="text-orange-600 underline">
+                  İstihdamı Koruma Destek Programı Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (28 Ağustos 2026 tarihli ve 33354 sayılı Resmî Gazete)
+                </a>
+              </li>
+              <li>
+                <a href="https://www.kosgeb.gov.tr" target="_blank" rel="noopener noreferrer" className="text-orange-600 underline">
+                  KOSGEB &ndash; İstihdamı Koruma Destek Programı duyuruları
+                </a>
+              </li>
+              <li>
+                <a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4447.pdf" target="_blank" rel="noopener noreferrer" className="text-orange-600 underline">
+                  4447 sayılı İşsizlik Sigortası Kanunu (mevzuat.gov.tr)
+                </a>
+              </li>
             </ul>
           </div>
         </section>
@@ -762,9 +838,10 @@ export default function BlogPage() {
                 İstihdamı Koruma Destek Programı hibe mi, kredi mi?
               </h3>
               <p className="leading-8 text-gray-700">
-                Duruma göre değişir. <strong>Şu an açık olan 2026-2
-                döneminde</strong> sadece kredi + faiz desteği modeli
-                var: işletme bankadan kredi kullanır, anaparayı öder;
+                Duruma göre değişir. <strong>Son açık dönem olan
+                2026-2&apos;de</strong> sadece kredi + faiz desteği modeli
+                vardı: işletme bankadan kredi kullanıyor, anaparayı
+                kendisi ödüyor;
                 KOSGEB faiz/kâr payının 12 puana kadarlık kısmını geri
                 ödemesiz karşılar. Geçmiş 2026-1 döneminde ise tekstil,
                 giyim, deri, mobilya ve düğme/fermuar sektörlerinde
@@ -799,16 +876,21 @@ export default function BlogPage() {
             </div>
             <div className="rounded-2xl border p-8">
               <h3 className="mb-3 text-2xl font-bold text-[#071A2F]">
-                2026-2 döneminde başvurmak için şimdi ne yapmalıyım?
+                Program 2026&apos;da sona mı eriyor, yoksa yeni dönem gelecek mi?
               </h3>
               <p className="leading-8 text-gray-700">
-                Başvurular <strong>1 Eylül - 30 Kasım 2026</strong>{" "}
-                arasında açık. İşletmenizin Ocak-Haziran 2026 dönemine
-                ait prime esas kazanç/prim gün verilerini, KOBİ Bilgi
-                Sistemi kayıtlarınızı güncel tutup KOSGEB üzerinden
-                başvurunuzu 30 Kasım 2026&apos;ya kadar tamamlamanız
-                gerekiyor; bu tarihten sonra bu dönem için başvuru
-                alınmaz.
+                Program sona ermiyor. 31 Temmuz 2026 tarihli ve 33326
+                sayılı Resmî Gazete&apos;de yayımlanan 7590 sayılı
+                Kanun&apos;un 10. maddesiyle, programın yasal dayanağı
+                olan 4447 sayılı Kanun geçici 35. maddesindeki uygulama
+                süresi 31/12/2026&apos;dan <strong>31/12/2028&apos;e</strong>{" "}
+                uzatıldı. 2026-2 dönemi başvuruları 30 Kasım 2026&apos;da
+                kapanmış olsa da, bu yasal uzatma 2027 ve 2028&apos;de
+                yeni başvuru dönemlerinin açılacağına işaret ediyor.
+                Henüz başvurmamış işletmelerin, yeni dönem duyurusuna
+                hazır olmak için Ocak-Haziran 2026 dönemine ait prime
+                esas kazanç/prim gün verilerini ve KOBİ Bilgi Sistemi
+                kayıtlarını güncel tutması önerilir.
               </p>
             </div>
             <div className="rounded-2xl border p-8">
@@ -816,7 +898,7 @@ export default function BlogPage() {
                 Büyük işletmeler kredi limitini nasıl hesaplar?
               </h3>
               <p className="leading-8 text-gray-700">
-                <strong>2026-2 döneminde (şu an açık):</strong> 2026
+                <strong>Son açık dönem olan 2026-2&apos;de:</strong> 2026
                 Ocak-Haziran dönemine ait prime esas kazanç toplamının
                 aylık ortalaması esas alınır (6 aylık koruma döneminde
                 çarpan 1, teknik kriterlere uyanlarda 2 kat), 150.000.000
@@ -905,19 +987,21 @@ export default function BlogPage() {
           </h2>
           <p className="mb-8 text-lg leading-9 text-gray-700">
             İstihdamı Koruma Destek Programı dönemsel olarak işliyor ve
-            her dönemin kuralları farklı olabiliyor. <strong>Şu an açık
-            olan 2026-2 döneminde (1 Eylül-30 Kasım 2026 başvuru)</strong>{" "}
-            sadece finansman desteği var; performans desteği (3.500
-            TL) bu dönemde uygulanmıyor, ama karşılığında finansman
-            puanı 12&apos;ye çıkarıldı, kredi limiti büyük işletmelerde
-            150 milyon TL&apos;ye kadar yükseldi ve kapsam ilk kez
-            büyük işletmeleri de içerecek şekilde genişledi. İmalat
+            her dönemin kuralları farklı olabiliyor. <strong>Son açık
+            dönem olan 2026-2&apos;de (1 Eylül-30 Kasım 2026 başvuru,
+            şu an kapalı)</strong>{" "}
+            sadece finansman desteği vardı; performans desteği (3.500
+            TL) bu dönemde uygulanmamıştı, ama karşılığında finansman
+            puanı 12&apos;ye çıkarılmış, kredi limiti büyük işletmelerde
+            150 milyon TL&apos;ye kadar yükselmiş ve kapsam ilk kez
+            büyük işletmeleri de içerecek şekilde genişlemişti. Daha
+            önemlisi, <strong>7590 sayılı Kanun&apos;la programın yasal
+            süresi 31/12/2028&apos;e uzatıldı</strong>; yani imalat
             sanayinde faaliyet gösteren KOBİ ve büyük işletmeler için
-            2026&apos;nın en kapsamlı istihdam odaklı finansman
-            mekanizmalarından biri olmaya devam ediyor. 30 Kasım 2026
-            son başvuru tarihine kadar zaman var, ama referans dönem
-            (Ocak-Haziran 2026) verilerinizi ve KOBİ Bilgi Sistemi
-            kayıtlarınızı şimdiden hazırlamanız başvuruyu hızlandırır.
+            program, 2026&apos;da bitmeyecek, önümüzdeki iki yıl içinde
+            yeni dönemlerle devam edecek. Yeni dönem duyurusuna hazır
+            olmak için referans dönem verilerinizi ve KOBİ Bilgi Sistemi
+            kayıtlarınızı şimdiden güncel tutmanız başvuruyu hızlandırır.
           </p>
           <p className="mb-8 text-lg leading-9 text-gray-700">
             Şirketinizin bu programdan ve diğer güncel devlet destek/teşvik
@@ -956,7 +1040,7 @@ export default function BlogPage() {
       </section>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"İstihdamı Koruma Destek Programı hibe mi, kredi mi?","acceptedAnswer":{"@type":"Answer","text":"Duruma göre değişir. Şu an açık olan 2026-2 döneminde sadece kredi + faiz desteği modeli var: işletme bankadan kredi kullanır, anaparayı öder; KOSGEB faiz/kâr payının 12 puana kadarlık kısmını geri ödemesiz karşılar. Geçmiş 2026-1 döneminde ise tekstil, giyim, deri, mobilya ve düğme/fermuar sektörlerinde çalışan başına aylık 3.500 TL doğrudan geri ödemesiz (hibe niteliğinde) destek de vardı, ama bu, yeni başvurular için artık geçerli değil."}},{"@type":"Question","name":"30 günden az prim günüm varsa destek nasıl hesaplanır?","acceptedAnswer":{"@type":"Answer","text":"Performans desteği, fiilî prim gününe göre değil referans dönemi ortalama prim gün sayısına göre hesaplanır: istihdamın korunduğu her ay için (referans dönemi ortalama prim gün sayısı ÷ 30) × 3.500 TL. Önemli olan, ödeme talep edilen ayın (veya koruma döneminin başından itibarenki ortalamanın) prim gününün referans ortalamanın altına düşmemesidir. Örnek 1'deki Anadolu Tekstil hesaplamasında bu mantık uygulanmıştır."}},{"@type":"Question","name":"Hizmet veya ticaret sektöründeki bir şirket başvurabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Program yalnızca imalat sanayinde faaliyet gösteren işletmeleri kapsamaktadır."}},{"@type":"Question","name":"2026-2 döneminde başvurmak için şimdi ne yapmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Başvurular 1 Eylül - 30 Kasım 2026 arasında açık. İşletmenizin Ocak-Haziran 2026 dönemine ait prime esas kazanç/prim gün verilerini, KOBİ Bilgi Sistemi kayıtlarınızı güncel tutup KOSGEB üzerinden başvurunuzu 30 Kasım 2026'ya kadar tamamlamanız gerekiyor; bu tarihten sonra bu dönem için başvuru alınmaz."}},{"@type":"Question","name":"Büyük işletmeler kredi limitini nasıl hesaplar?","acceptedAnswer":{"@type":"Answer","text":"2026-2 döneminde (şu an açık): 2026 Ocak-Haziran dönemine ait prime esas kazanç toplamının aylık ortalaması esas alınır (6 aylık koruma döneminde çarpan 1, teknik kriterlere uyanlarda 2 kat), 150.000.000 TL üst limitini aşamaz (bkz. Örnek 4). Yatırım teşvik belgeli işletmeler için ise farklı bir formül var: teşvik belgesinde öngörülen ilave istihdam sayısı × başvuru yılının Ocak ayı brüt asgari ücreti × 6 (bkz. Örnek 3). Bu yalnızca kredi limitini belirler; desteği fiilen hak etmek ayrı bir şarttır."}},{"@type":"Question","name":"Bu programda mevcut çalışanlarım mı korunuyor, yoksa yeni personel mi almalıyım?","acceptedAnswer":{"@type":"Answer","text":"KOBİ'ler ve genel imalat işletmeleri için: mevcut çalışanlarınız korunuyor; somut bir kişi sayısı şartı yok, yalnızca referans dönem ortalama prim gün sayınızı koruma döneminde (en az 6 ay) koruyor olmanız yeterli. Yatırım teşvik belgeli büyük ölçekli işletmeler için ise durum farklı: bu işletmelerin teşvik belgesinde zaten taahhüt ettiği \"ilave istihdam\" sayısının en az yarısını, tamamlama vizesini takip eden 6 aylık dönemde (yarısı × 180 gün prim eşdeğeri) fiilen istihdam etmiş olması gerekiyor; bu grup için gerçekten yeni personel alıp sürdürme şartı var."}},{"@type":"Question","name":"Destek tutarı her ay otomatik mi yatıyor?","acceptedAnswer":{"@type":"Answer","text":"Hayır. İşletmenin her ay istihdamını koruduğunu SGK kayıtlarıyla göstermesi ve ödeme talep formunu sistem üzerinden doldurması gerekir; ödeme talepleri son ay dışında her ayın beşinci günü sonuna kadar yapılabilir. Onaylanan tutar SGK'nın banka hesabına veya işletmenin Go Dijital Cüzdan hesabına aktarılır ve yalnızca vergi dairesi ile SGK prim borcu ödemesinde kullanılabilir."}},{"@type":"Question","name":"Danışmanlık desteği almak zorunlu mu?","acceptedAnswer":{"@type":"Answer","text":"Zorunlu değildir, ancak işletmenin hangi destek kanalına (performans mı finansman mı) uygun olduğunun doğru tespit edilmesi, kredi limiti formülünün doğru uygulanması, prim gün hesaplamalarının titizlikle takip edilmesi ve başvuru/ödeme talep süreçlerinin zamanında yürütülmesi alınacak destek tutarını doğrudan etkilemektedir."}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"İstihdamı Koruma Destek Programı hibe mi, kredi mi?","acceptedAnswer":{"@type":"Answer","text":"Duruma göre değişir. Son açık dönem olan 2026-2'de sadece kredi + faiz desteği modeli vardı: işletme bankadan kredi kullanıyor, anaparayı kendisi ödüyor; KOSGEB faiz/kâr payının 12 puana kadarlık kısmını geri ödemesiz karşılıyordu. Geçmiş 2026-1 döneminde ise tekstil, giyim, deri, mobilya ve düğme/fermuar sektörlerinde çalışan başına aylık 3.500 TL doğrudan geri ödemesiz (hibe niteliğinde) destek de vardı, ama bu, yeni başvurular için artık geçerli değil."}},{"@type":"Question","name":"30 günden az prim günüm varsa destek nasıl hesaplanır?","acceptedAnswer":{"@type":"Answer","text":"Performans desteği, fiilî prim gününe göre değil referans dönemi ortalama prim gün sayısına göre hesaplanır: istihdamın korunduğu her ay için (referans dönemi ortalama prim gün sayısı ÷ 30) × 3.500 TL. Önemli olan, ödeme talep edilen ayın (veya koruma döneminin başından itibarenki ortalamanın) prim gününün referans ortalamanın altına düşmemesidir. Örnek 1'deki Anadolu Tekstil hesaplamasında bu mantık uygulanmıştır."}},{"@type":"Question","name":"Hizmet veya ticaret sektöründeki bir şirket başvurabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Program yalnızca imalat sanayinde faaliyet gösteren işletmeleri kapsamaktadır."}},{"@type":"Question","name":"Program 2026'da sona mı eriyor, yoksa yeni dönem gelecek mi?","acceptedAnswer":{"@type":"Answer","text":"Program sona ermiyor. 31 Temmuz 2026 tarihli ve 33326 sayılı Resmî Gazete'de yayımlanan 7590 sayılı Kanun'un 10. maddesiyle, programın yasal dayanağı olan 4447 sayılı Kanun geçici 35. maddesindeki uygulama süresi 31/12/2026'dan 31/12/2028'e uzatıldı. 2026-2 dönemi başvuruları 30 Kasım 2026'da kapanmış olsa da, bu yasal uzatma 2027 ve 2028'de yeni başvuru dönemlerinin açılacağına işaret ediyor. Henüz başvurmamış işletmelerin, yeni dönem duyurusuna hazır olmak için Ocak-Haziran 2026 dönemine ait prime esas kazanç/prim gün verilerini ve KOBİ Bilgi Sistemi kayıtlarını güncel tutması önerilir."}},{"@type":"Question","name":"Büyük işletmeler kredi limitini nasıl hesaplar?","acceptedAnswer":{"@type":"Answer","text":"Son açık dönem olan 2026-2'de: 2026 Ocak-Haziran dönemine ait prime esas kazanç toplamının aylık ortalaması esas alınır (6 aylık koruma döneminde çarpan 1, teknik kriterlere uyanlarda 2 kat), 150.000.000 TL üst limitini aşamaz (bkz. Örnek 4). Yatırım teşvik belgeli işletmeler için ise farklı bir formül var: teşvik belgesinde öngörülen ilave istihdam sayısı × başvuru yılının Ocak ayı brüt asgari ücreti × 6 (bkz. Örnek 3). Bu yalnızca kredi limitini belirler; desteği fiilen hak etmek ayrı bir şarttır."}},{"@type":"Question","name":"Bu programda mevcut çalışanlarım mı korunuyor, yoksa yeni personel mi almalıyım?","acceptedAnswer":{"@type":"Answer","text":"KOBİ'ler ve genel imalat işletmeleri için: mevcut çalışanlarınız korunuyor; somut bir kişi sayısı şartı yok, yalnızca referans dönem ortalama prim gün sayınızı koruma döneminde (en az 6 ay) koruyor olmanız yeterli. Yatırım teşvik belgeli büyük ölçekli işletmeler için ise durum farklı: bu işletmelerin teşvik belgesinde zaten taahhüt ettiği \"ilave istihdam\" sayısının en az yarısını, tamamlama vizesini takip eden 6 aylık dönemde (yarısı × 180 gün prim eşdeğeri) fiilen istihdam etmiş olması gerekiyor; bu grup için gerçekten yeni personel alıp sürdürme şartı var."}},{"@type":"Question","name":"Destek tutarı her ay otomatik mi yatıyor?","acceptedAnswer":{"@type":"Answer","text":"Hayır. İşletmenin her ay istihdamını koruduğunu SGK kayıtlarıyla göstermesi ve ödeme talep formunu sistem üzerinden doldurması gerekir; ödeme talepleri son ay dışında her ayın beşinci günü sonuna kadar yapılabilir. Onaylanan tutar SGK'nın banka hesabına veya işletmenin Go Dijital Cüzdan hesabına aktarılır ve yalnızca vergi dairesi ile SGK prim borcu ödemesinde kullanılabilir."}},{"@type":"Question","name":"Danışmanlık desteği almak zorunlu mu?","acceptedAnswer":{"@type":"Answer","text":"Zorunlu değildir, ancak işletmenin hangi destek kanalına (performans mı finansman mı) uygun olduğunun doğru tespit edilmesi, kredi limiti formülünün doğru uygulanması, prim gün hesaplamalarının titizlikle takip edilmesi ve başvuru/ödeme talep süreçlerinin zamanında yürütülmesi alınacak destek tutarını doğrudan etkilemektedir."}}]}) }}
       />
     </BlogLayout>
   );
