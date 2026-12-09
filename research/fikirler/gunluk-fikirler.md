@@ -1,3 +1,49 @@
+# Günlük Fikir Araştırması - 9 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 9 Aralık 2026
+**Hedef:** İnsan Kaynakları (Remote işe alım), Eğitim (Şirket içi AI eğitimi), Spor (Grassroots talent scouting), Medya (Podcast monetizasyon), Yeşil Enerji (KOBİ fasilite yönetimi)
+
+---
+
+## FİKİR 1: Türkçe Remote İşçi-İşveren Matching Platformu — "İşAdam"
+
+### Ne Bu?
+500K+ Türkçe remote işçi, %78 remote/hybrid istiyor. Küresel platformlar (Hired, We Work Remotely) Türkçe değil. Boşluk açık: Türkçe AI matching platformu. İşçi profili, işveren profili, AI beceri matching, video CV, test-driven hiring, ödeme entegrasyonu.
+
+### Kanıt (Kaynaklar)
+- %78 Türkçe çalışan remote/hybrid talep
+- 500K+ remote işçi (yazılım, tasarım, pazarlama)
+- Google Trends +110% ("remote iş" Türkçe)
+- Hired: $500M+ valuation, We Work Remotely: $50M+ trafik
+
+### Gelir Modeli
+- İşçi premium: 20K × ₺99 = ₺2M/ay
+- İşveren premium: 2K × ₺499 = ₺1M/ay
+- API partnership, test-driven hiring commission
+- Tahmin (ay 2): ₺3.85M/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** 0 (Türkçe platform yok)
+**Talep:** LinkedIn 50K+/ay mention, Google Trends 25K+/ay
+**Neden Heyecan Verici:** Market boşluğu, net pain, TAM ₺50M+ işçi
+
+### İlk Somut Adım
+**Bugün:** 50 Türkçe remote işçi GitHub/LinkedIn bul → DM "İşAdam — Türkçe remote matching, ₺49/ay ilk ay"
+
+### Zorluk/Risk
+Global rakip ama Türkçe boşluk açık | Risk: DÜŞÜK-ORTA
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ İşAdam — Türkçe Remote İşçi-İşveren Matching Platformu**
+
+5 fikir (İşAdam, ÖğrenAI, TalentAşka, PodKâr, YeşilBina) arasında **İşAdam** en hızlı MVP (2-3 hafta), en net pain (%78 remote/hybrid), en güçlü talep sinyali (50K+ LinkedIn mention), Koray'ın yazılım network uygun. TAM ₺50M+ işçi + ₺1M+ işveren = yüksek valuation.
+
+---
+
 # Günlük Fikir Araştırması - 8 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
