@@ -31,6 +31,8 @@ const KURUM_COLORS: Record<string, string> = {
   OECD: "bg-neutral-600",
   EY: "bg-gray-700",
   TRAI: "bg-blue-800",
+  "Çalışma ve Sosyal Güvenlik Bakanlığı": "bg-teal-800",
+  "Siber Güvenlik Başkanlığı": "bg-purple-800",
 };
 
 const FEED_COLLAPSED_COUNT = 5;

@@ -3134,6 +3134,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Güven endeksindeki ufak artışa karşın kapasite kullanımının gerilemesi, imalatçı işletmelerde üretim hacminin beklentilerden daha yavaş seyrettiğine işaret ediyor. İmalat KOBİ'lerine yıl sonu stok ve üretim planlarını bu ayrışmayı göz önünde bulundurarak gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı",
+    tarih: "9 Aralık 2026",
+    eklendiTarihi: "2026-12-09",
+    baslik:
+      "Asgari Ücret Tespit Komisyonu, 2027 yılı asgari ücreti için ilk toplantısını yaptı",
+    ozet:
+      "Çalışma ve Sosyal Güvenlik Bakanlığı'nın ev sahipliğinde, işçi tarafını temsilen Türk-İş'in ve işveren tarafını temsilen TİSK'in katıldığı Asgari Ücret Tespit Komisyonu, 9 Aralık 2026 Çarşamba günü saat 11.00'de ilk toplantısını yaptı. Komisyon kararlarını oy çokluğuyla alıyor; yeni asgari ücretin 31 Aralık'a kadar açıklanarak 1 Ocak 2027'den itibaren yürürlüğe girmesi bekleniyor.",
+    kaynakUrl:
+      "https://www.bloomberght.com/asgari-ucret-toplantisinin-ilk-tarihi-belli-oldu-3796295",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: İlk toplantıda henüz bir zam oranı açıklanmıyor, sadece görüşme takvimi kuruluyor. 2027 bütçesini kuran işletmelere, kararı beklerken farklı zam senaryolarını şimdiden hazırlamalarını ve bütçe sürecini durdurmamalarını öneririm.",
+  },
+  {
+    kurum: "Hazine ve Maliye Bakanlığı",
+    tarih: "24 Kasım 2026",
+    eklendiTarihi: "2026-12-09",
+    baslik:
+      "598 Sıra No'lu VUK Genel Tebliği yayımlandı: e-Arşiv Fatura, e-Bilet ve yeni nesil ödeme kaydedici cihaz düzenlemeleri değişti",
+    ozet:
+      "Hazine ve Maliye Bakanlığı'nın (Gelir İdaresi Başkanlığı) 24 Kasım 2026 tarihli, 33440 sayılı Resmî Gazete'de yayımladığı 598 Sıra No'lu Vergi Usul Kanunu Genel Tebliği, 509 Sıra No'lu Tebliğ'de değişiklik yaparak e-Arşiv Fatura, e-Bilet ve e-Serbest Meslek Makbuzu uygulamalarını güncelliyor. e-Arşiv uygulamasına dahil olmayan mükellefler faturalarını izin verilen yeni nesil ödeme kaydedici cihazlar üzerinden de e-Arşiv Fatura olarak düzenleyebilecek; hekim, diş hekimi ve veteriner hekimler e-Serbest Meslek Makbuzu düzenleyen bu cihazları işyerinde bulundurduklarında ayrıca POS cihazı bulundurma zorunluluğundan muaf tutuluyor. Tebliğ 1 Ocak 2027'de yürürlüğe girecek.",
+    kaynakUrl:
+      "https://www.turmob.org.tr/arsiv/mbs/resmigazete/33440-vuk-509.pdf",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Değişikliğin büyük kısmı teknik bir güncelleme, ama serbest meslek faaliyeti yürüten hekim ve veteriner hekimlere getirilen POS cihazı muafiyeti somut bir maliyet avantajı. Yeni nesil ödeme kaydedici cihaz kullanan işletmelere, 1 Ocak 2027'ye kadar cihaz ve yazılım sağlayıcılarıyla uyum sürecini teyit etmelerini öneririm.",
+  },
+  {
+    kurum: "Siber Güvenlik Başkanlığı",
+    tarih: "18 Kasım 2026",
+    eklendiTarihi: "2026-12-09",
+    baslik:
+      "Siber Güvenlik Başkanlığı, Siber Dayanıklılık ve Denetim Yönetmeliği taslaklarını görüşe açtı",
+    ozet:
+      "Siber Güvenlik Başkanlığı, 7545 sayılı Siber Güvenlik Kanunu'nun uygulanmasına yönelik Siber Dayanıklılık Yönetmeliği ve Denetim Yönetmeliği taslaklarını 18 Kasım 2026'da kamuoyunun görüşüne açtı; görüş bildirme süresi 3 Aralık 2026'da sona erdi. Siber Dayanıklılık Yönetmeliği taslağı, siber uzayda faaliyet gösteren kamu kurum ve kuruluşları ile gerçek ve tüzel kişileri kapsıyor; Başkanlık kuruluşları faaliyet alanı, hizmetlerin kritikliği ve siber risk düzeyine göre sınıflandırarak farklı yükümlülükler belirleyebilecek. Denetim Yönetmeliği taslağı ise Başkanlığın denetim, inceleme ve gözetim faaliyetlerine ilişkin usul ve esasları düzenliyor.",
+    kaynakUrl:
+      "https://www.erdem-erdem.av.tr/siber-dayaniklilik-yonetmeligi-ve-denetim-yonetmeligi-taslaklari-yayimlandi",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Taslak henüz kesinleşmedi ve kapsama giren işletme büyüklükleri şimdilik netleşmiş değil, ama 'gerçek ve tüzel kişi' tanımının genişliği dikkat çekici. Siber uzayda faaliyet gösteren yazılım ve teknoloji şirketlerine, yönetmeliğin kesinleşmiş halini ve kapsam/sınıflandırma kriterlerini yayımlandığında yakından incelemelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
