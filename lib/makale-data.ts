@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "kontrol-degisikliginde-azinlik-hissedarin-cikis-fiyati",
+    title:
+      "Bir Şirketin Kontrolü Değiştiğinde, Azınlık Hissedarın Çıkış Fiyatını Kim Belirler?",
+    excerpt:
+      "Sermaye Piyasası Kurulu'nun 1 Aralık 2026'da onayladığı işlemle Corex Ports and Terminals, Polisan Holding'in yüzde 77,73'ünü devralıp yönetim kontrolünü ele geçirince kalan pay sahiplerine pay başına 25,27 TL ile kur bazlı tutardan yüksek olanını esas alan zorunlu bir çıkış teklifi sunmak zorunda kaldı. Halka açık şirketlerde bu fiyatı kanun belirliyor; halka açık olmayan bir ortaklıkta aynı sorunun cevabı, sadece sözleşmeye yazılmışsa var.",
+    tag: "Kurumsal Gelişim ve Değerleme",
+    date: "9 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "tcmb-karari-oncesi-yatirim-plani",
     title:
       "TCMB Perşembe Günü Karar Veriyor: Yatırım Kararınızı Kaç Gün Bekletebilirsiniz?",
