@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "2025-faturasinin-kdv-indirim-suresi-doluyor",
+    title:
+      "2025 Tarihli Bir Fatura Hâlâ Deftere İşlenmediyse, KDV İndirim Hakkı Ne Zaman Biter?",
+    excerpt:
+      "Katma Değer Vergisi Kanunu'nun 29/3. maddesine göre bir faturanın KDV'si, faturanın ait olduğu takvim yılını takip eden yılın sonuna kadar indirim konusu yapılabiliyor; 2025 tarihli bir fatura için bu süre 31 Aralık 2026'da doluyor. O tarihe kadar kayıtlara alınmayan faturanın KDV'si bir daha hiç indirilemiyor, tek seçenek doğrudan gider yazmak kalıyor.",
+    tag: "Hukuk ve Vergi",
+    date: "10 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "kontrol-degisikliginde-azinlik-hissedarin-cikis-fiyati",
     title:
       "Bir Şirketin Kontrolü Değiştiğinde, Azınlık Hissedarın Çıkış Fiyatını Kim Belirler?",
