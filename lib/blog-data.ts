@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "oncelikli-finansman-belgesi-nedir-yatirim-tesvik-kredi-2026",
+    title: "Teşvik Belgeniz Varsa Krediye Öncelik Kazanabilirsiniz: Öncelikli Finansman Belgesi (ÖFB) Nedir?",
+    excerpt: "Sanayi ve Teknoloji Bakanlığı'nın 3 Eylül 2026 tarihli ve 33359 sayılı Resmî Gazete'de yayımladığı tebliğ değişikliğiyle getirdiği Öncelikli Finansman Belgesi, imalat sanayine yönelik teşvik belgesi sahibi şirketlerin banka kredisi başvurularında öncelik kazanmasını sağlıyor. En az 100 milyon TL yatırım tutarı şartı, Ek-5 doğrudan muafiyet ve Ek-6 puanlama sistemi, 1 milyar TL eşikli TSP Belgesi'nden farkı ve faiz desteğiyle ilişkisiyle resmî tebliğe dayanan rehber.",
+    category: "YATIRIM TEŞVİKLERİ • ÖNCELİKLİ FİNANSMAN BELGESİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1735494033690-c74aa2641fb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "vergi-sgk-borcu-tecil-faizi-yuzde-18-oldu-2026",
     title: "Vergi ve SGK Borcunuzu 72 Aya Kadar Taksitle Ödeyebilirsiniz: Tecil Faizi Neden %18'e Düştü?",
     excerpt: "3 Aralık 2026 tarihli ve 33449 sayılı Resmî Gazete'de yayımlanan Tahsilat Genel Tebliği (Seri:B Sıra No:21) ile vergi dairesi borçlarında, aynı gün yayımlanan SGK Genelgesi 2026/24 ile de prim borçlarında tecil faizi yıllık %29'dan %18'e indirildi. Hangi borçlar kapsamda, taksit sayısı likidite oranına göre nasıl belirleniyor ve başvuru son tarihleri ne zaman; resmî kaynaklarla güncel rehber.",
