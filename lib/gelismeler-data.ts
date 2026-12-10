@@ -3176,6 +3176,33 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Taslak henüz kesinleşmedi ve kapsama giren işletme büyüklükleri şimdilik netleşmiş değil, ama 'gerçek ve tüzel kişi' tanımının genişliği dikkat çekici. Siber uzayda faaliyet gösteren yazılım ve teknoloji şirketlerine, yönetmeliğin kesinleşmiş halini ve kapsam/sınıflandırma kriterlerini yayımlandığında yakından incelemelerini öneririm.",
   },
+  {
+    kurum: "TÜBİTAK",
+    tarih: "4 Kasım 2026",
+    eklendiTarihi: "2026-12-10",
+    baslik: "TÜBİTAK, 2244 Sanayi Doktora Programı 2026 yılı çağrısını açtı",
+    ozet:
+      "TÜBİTAK Bilim İnsanı Destek Programları Başkanlığı'nın (BİDEB) 4 Kasım 2026'da yayımladığı duyuruya göre 2244 Sanayi Doktora Programı'nın 2026 yılı çağrısı başvuruya açıldı; başvurular TÜBİTAK Yönetim Bilgi Sistemi (TYBS) üzerinden 22 Aralık 2026'ya kadar alınacak. Program, Ar-Ge veya tasarım merkezi bulunan, teknopark bünyesindeki ya da daha önce bir TÜBİTAK projesi tamamlamış şirketlerin bir üniversiteyle protokol imzalayarak doktora öğrencisi istihdam etmesini destekliyor; 1 Ocak 2026'dan itibaren tam zamanlı bursiyer desteği aylık 35.000 TL, yarı zamanlı bursiyer desteği aylık 9.500 TL olarak uygulanıyor.",
+    kaynakUrl:
+      "https://tubitak.gov.tr/tr/duyuru/2244-sanayi-doktora-programi-2026-yili-cagrisi-acildi-0",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Ar-Ge veya tasarım merkezi olan ya da teknoparkta yer alan şirketler için bu program, doktoralı bir araştırmacıyı bursla istihdam etmenin maliyetinin büyük kısmını TÜBİTAK'a taşıyor. Başvuru bir üniversiteyle protokol imzalanmasını gerektirdiğinden, 22 Aralık'a kadar kalan süreyi dar bulan şirketlere işbirliği yapacakları üniversiteyle şimdiden iletişime geçmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "12 Kasım 2026",
+    eklendiTarihi: "2026-12-10",
+    baslik:
+      "Reklam Kurulu 375. toplantısında 119 dosyada durdurma, yaklaşık 35,9 milyon TL idari para cezası kararı aldı",
+    ozet:
+      "Ticaret Bakanlığı Reklam Kurulu'nun 12 Kasım 2026'da yaptığı 375. toplantısında değerlendirilen 141 dosyadan 119'unda durdurma cezası verildi, toplam 35 milyon 866 bin 446 TL idari para cezası kesildi. Toplantıda öne çıkan ihlaller arasında mağazaların tüm ürünlerde sürekli yüksek oranlı indirim iddiası taşıyan reklamlar ile mobil operatörlerin '12 ay taahhüt' kampanyalarında gerçek taahhüt koşullarının tüketici beklentisini karşılamaması yer aldı.",
+    kaynakUrl:
+      "https://www.dha.com.tr/gundem/reklam-kurulundan-mevzuata-aykiri-reklamlara-35-9-milyon-lira-ceza-2983180",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Sürekli indirim vurgusu yapan kampanyalar ve taahhütlü tarife reklamları, kurulun son dönemde yakından izlediği başlıklar arasında. Kampanya metnini yayına almadan önce fiyat ve indirim iddialarının süresini, taahhüt koşullarının ise reklamda açıkça ve tüketici beklentisiyle örtüşecek şekilde belirtildiğini kontrol etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
