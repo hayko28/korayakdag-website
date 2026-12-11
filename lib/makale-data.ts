@@ -11,6 +11,15 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "bir-sirket-bagimsiz-denetim-esigini-ikinci-kez-astiginda",
+    title: "Bir Şirket Bağımsız Denetim Eşiğini İkinci Kez Aştığında Ne Oluyor?",
+    excerpt:
+      "Kamu Gözetimi Kurumu'nun bu yıl yükselttiği bağımsız denetim eşikleri (500 milyon TL aktif, 1 milyar TL net satış, 150 çalışan) çoğu şirketi kapsam dışına çıkarıyor gibi görünse de, hızlı büyüyen bir grup için tam tersi oluyor: bu üç ölçütten ikisini art arda iki yıl aşan şirketler, yeni ve daha yüksek eşikleri de geçerek kapsama yeni giriyor.",
+    tag: "Kurumsal Gelişim ve Değerleme",
+    date: "11 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "2025-faturasinin-kdv-indirim-suresi-doluyor",
     title:
       "2025 Tarihli Bir Fatura Hâlâ Deftere İşlenmediyse, KDV İndirim Hakkı Ne Zaman Biter?",
