@@ -3203,6 +3203,46 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Sürekli indirim vurgusu yapan kampanyalar ve taahhütlü tarife reklamları, kurulun son dönemde yakından izlediği başlıklar arasında. Kampanya metnini yayına almadan önce fiyat ve indirim iddialarının süresini, taahhüt koşullarının ise reklamda açıkça ve tüketici beklentisiyle örtüşecek şekilde belirtildiğini kontrol etmelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "3 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-11",
+    baslik: "TÜİK: Kasım 2026'da yıllık enflasyon yüzde 30,08'e yükseldi",
+    ozet:
+      "Türkiye İstatistik Kurumu'nun 3 Aralık 2026'da açıkladığı verilere göre tüketici fiyatları kasımda aylık yüzde 1,11, yıllık yüzde 30,08 arttı; yıllık enflasyon ekimdeki yüzde 29,77 seviyesinden yeniden yüzde 30'un üzerine çıktı. Aynı dönemde yıllık çekirdek enflasyon (B endeksi) yüzde 27,92, on iki aylık ortalamalara göre artış yüzde 31,13 olarak ölçüldü.",
+    kaynakUrl:
+      "https://www.capital.com.tr/haberler/tum-haberler/tuik-2026-yili-kasim-ayi-enflasyon-rakamlarini-acikladi",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yıllık enflasyonun yeniden yüzde 30'un üzerine çıkması, 2027 bütçesini düşük bir enflasyon senaryosuyla kuran işletmeler için bir uyarı niteliğinde. Fiyatlandırma ve maliyet planlarını tek bir aylık veriye göre değil, son birkaç ayın eğilimine göre gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "TCMB",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-11",
+    baslik: "TCMB yılın son PPK toplantısında politika faizini yüzde 36'da sabit tuttu",
+    ozet:
+      "Türkiye Cumhuriyet Merkez Bankası Para Politikası Kurulu, 10 Aralık 2026'daki yılın son toplantısında bir hafta vadeli repo ihale faizini yüzde 36'da, gecelik borç verme ve borçlanma faizlerini de değiştirmeden bıraktı. Karar metninde, aylık dalgalanmalara rağmen son verilerin enflasyonun ana eğilimindeki gerilemeyi doğruladığı ve sıkı para politikası duruşunun fiyat istikrarı sağlanana kadar sürdürüleceği belirtildi.",
+    kaynakUrl:
+      "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Faizin beklentiyle uyumlu şekilde sabit kalması piyasalarda sürpriz yaratmadı, ama 2027 bütçesini düşük faiz senaryosuyla kuran işletmeler için kredi maliyetlerinin yakın vadede hızla gerilemeyeceğini gösteriyor. Yatırım ve kredi kararlarını tek bir toplantıya göre değil, kurulun önümüzdeki aylarda yayımlayacağı toplantı özetlerini de takip ederek şekillendirmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "1 Aralık 2026",
+    eklendiTarihi: "2026-12-11",
+    baslik:
+      "Ticaret Bakanlığı e-ihracat desteklerinde başvuru eşiğini düşürdü, yıllık destek tavanı getirdi",
+    ozet:
+      "Ticaret Bakanlığı'nın 1 Aralık 2026'da güncellediği E-İhracat Desteklerine İlişkin Genelge'yle Çevrim İçi Mağaza ve Hedef Ülke E-Ticaret Paydaşlarından Alınan Hizmetler Desteği için aranan yıllık e-ihracat tutarı 1 milyon dolardan 500 bin dolara düşürüldü. Aynı güncellemeyle 1 Ocak 2027'den itibaren gerçekleştirilecek faaliyetlere ilişkin başvurularda bir firmaya ödenebilecek yıllık toplam destek, o firmanın yıllık e-ihracat değerinin yüzde 50'siyle sınırlandırıldı; firmalar destek ödemesi almadıkları yılları bir defaya mahsus olmak üzere destek süresinin sonuna ekleyebilecek.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Başvuru eşiğinin yarıya inmesi daha küçük hacimli e-ihracatçılara bu desteğe erişim imkanı açıyor, ama yüzde 50'lik yıllık tavan büyüyen firmalar için 2027'den itibaren bir sınır oluşturuyor. E-ihracat hacmi hızla büyüyen işletmelere, destek başvurularını 2027 öncesinde bu yeni tavanı göz önünde bulundurarak planlamalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
