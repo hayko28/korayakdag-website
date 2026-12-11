@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "arge-merkezi-teknopark-evden-calisma-tesviki-2027",
+    title: "Ar-Ge Merkezinde Evden Çalışma Teşviki 31 Aralık 2026'da Bitiyor: 2027'de Oran Yüzde 20'ye Mi Düşecek?",
+    excerpt: "Ar-Ge merkezi, tasarım merkezi ve teknopark personelinin bölge/merkez dışında (evden) geçirdiği sürelerin gelir vergisi stopajı teşvikine konu edilme oranı, 10766 sayılı Cumhurbaşkanı Kararı ile bilişim personelinde %100, diğer personelde %75 olarak 31 Aralık 2026'ya kadar uygulanıyor. Aralık 2026 itibarıyla 2027'yi kapsayan yeni bir karar henüz yayımlanmadı; yeni karar çıkmazsa kanuni oran olan %20'ye dönülecek. 5746 ve 4691 sayılı kanunlara dayanan güncel rehber.",
+    category: "AR-GE VE İNOVASYON • GELİR VERGİSİ STOPAJI TEŞVİKİ • 2027",
+    date: "Aralık 2026",
+    readTime: "11 Dakika",
+    image: "https://images.unsplash.com/photo-1747999918007-e3442cabb23a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "oncelikli-finansman-belgesi-nedir-yatirim-tesvik-kredi-2026",
     title: "Teşvik Belgeniz Varsa Krediye Öncelik Kazanabilirsiniz: Öncelikli Finansman Belgesi (ÖFB) Nedir?",
     excerpt: "Sanayi ve Teknoloji Bakanlığı'nın 3 Eylül 2026 tarihli ve 33359 sayılı Resmî Gazete'de yayımladığı tebliğ değişikliğiyle getirdiği Öncelikli Finansman Belgesi, imalat sanayine yönelik teşvik belgesi sahibi şirketlerin banka kredisi başvurularında öncelik kazanmasını sağlıyor. En az 100 milyon TL yatırım tutarı şartı, Ek-5 doğrudan muafiyet ve Ek-6 puanlama sistemi, 1 milyar TL eşikli TSP Belgesi'nden farkı ve faiz desteğiyle ilişkisiyle resmî tebliğe dayanan rehber.",
