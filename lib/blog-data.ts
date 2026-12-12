@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "ihracatta-goturu-gider-indirimi-nedir-binde-5",
+    title: "İhracatta Götürü Gider İndirimi Nedir? Belgesiz Giderlerinizi Hasılatın Binde 5'ine Kadar Nasıl Yazarsınız?",
+    excerpt: "193 sayılı Gelir Vergisi Kanunu'nun 40/1 maddesi, ihracat ile yurt dışında inşaat, onarma, montaj, teknik hizmet ve taşımacılık yapan gelir ve kurumlar vergisi mükelleflerine, belgelendiremedikleri döviz giderlerini hasılatlarının binde 5'ine kadar götürü olarak gider yazma hakkı tanıyor. 194, 197 ve 233 Seri No'lu Gelir Vergisi Genel Tebliğlerine dayanan kapsam, hesaplama yöntemi, muhasebe kaydı ve ihraç kayıtlı teslimle sık karıştırılan noktalarla kapsamlı rehber.",
+    category: "VERGİ DANIŞMANLIĞI • İHRACATTA GÖTÜRÜ GİDER İNDİRİMİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1494412552100-42e4e7a74ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "arge-merkezi-teknopark-evden-calisma-tesviki-2027",
     title: "Ar-Ge Merkezinde Evden Çalışma Teşviki 31 Aralık 2026'da Bitiyor: 2027'de Oran Yüzde 20'ye Mi Düşecek?",
     excerpt: "Ar-Ge merkezi, tasarım merkezi ve teknopark personelinin bölge/merkez dışında (evden) geçirdiği sürelerin gelir vergisi stopajı teşvikine konu edilme oranı, 10766 sayılı Cumhurbaşkanı Kararı ile bilişim personelinde %100, diğer personelde %75 olarak 31 Aralık 2026'ya kadar uygulanıyor. Aralık 2026 itibarıyla 2027'yi kapsayan yeni bir karar henüz yayımlanmadı; yeni karar çıkmazsa kanuni oran olan %20'ye dönülecek. 5746 ve 4691 sayılı kanunlara dayanan güncel rehber.",
