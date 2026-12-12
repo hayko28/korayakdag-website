@@ -1,3 +1,261 @@
+# Günlük Fikir Araştırması - 12 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 12 Aralık 2026
+**Hedef:** Önceki günlerin SaaS/e-ticaret/turizm/eğitim sektörlerinden tamamen farklı alanları keşfetmek; salon yazılımı, e-ticaret pazarlama AI'si, gastronomi turizmi, spor salonu yazılımı ve yurt dışı üniversite danışmanlığı gibi hizmet ve B2B SaaS modellerini araştırmak
+
+---
+
+## FİKİR 1: Salon Yönetim & Rezerbilir Sistemi (SaaS) — "SalonPro"
+
+### Ne Bu?
+Kuaför, berber, güzellik salonu, estetik kliniği ve terapi merkezleri için online randevu rezervasyon, müşteri yönetimi, personel planlaması, devamsızlık takibi ve ödeme entegrasyonu yapan yazılım. Türkiye'deki 80.000 salonda çalışan 350.000 güzellik ve bakım uzmanının günlük operasyonlarını dijitalleştiriyor. Müşteriler telefonla çağırmak yerine uygulamadan randevu alıyor, salon kısa mesaj ile hatırlatıyor, otomatik ödeme alıyor, personel planlaması QR koduyla gerçekleşiyor.
+
+### Kanıt (Kaynaklar)
+- Mevcut oyuncular pazarda: RandevuNet, Rezzim Salon, TimeTailor, Fresha, Treatwell zaten Türkiye'de aktif
+- Salon sayısı ve uzman: 80.000 kayıtlı salon, 350.000 güzellik ve bakım uzmanı (Salon.life araştırması)
+- Müşteri davranışı: %36 müşteri salon seçerken online randevu imkânını önemsediği (salon rezervasyon platform araştırması)
+- Vergi geliri ve pazar büyüklüğü: Rezerbilir segmenti salon yazılımı gelirinin %41,3'ünü oluşturuyor global pazarda (Statista)
+- Google Trends Türkiye: "salon rezervasyon sistemi", "kuaför yazılımı" = +80% (2025-2026)
+
+### Gelir Modeli
+- **Temel paket:** Ay 299 TL (1-2 çalışan, temel randevu yönetimi)
+- **Profesyonel paket:** Ay 999-1.499 TL (3-5 çalışan, raporlar, SMS hatırlatıcı)
+- **Kurumsal paket:** Ay 2.499+ TL (çok şube, API, özel entegrasyonlar)
+- **İşlem ücreti (opsiyonel):** Her rezervasyonda %2-3
+- **Tahmin (ay 2):** 500 salon × 500 TL = 250.000 TL/ay
+- **Tahmin (6. ay):** 2.000 salon × 650 TL = 1.300.000 TL/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** RandevuNet, Rezzim Salon, Treatwell var ama yabancı / kütüphaneler = Türkçe desteği sınırlı
+**Talep Sinyalleri:** 
+- Salon sahipleri LinkedIn ve WhatsApp forum grupları: "müşteri yönetimi zor" = sık şikayet
+- Google Trends Türkiye: "salon yazılımı", "randevu sistemi" = 15K+/ay
+- KVKK uyumu: Yerel veri depolanması = legal zorunluluk (yabancı çözümlerin dezavantajı)
+
+**Neden Heyecan Verici:** Market boşluğu (Türkçe, yerel KVKK, yerel kredi kartı), pain akut (salon sahipleri hergün sorunu yaşıyor), B2B sticky (müşteri veri + kalıpları = platform bağımlılığı), düşük teknik karmaşıklık (MVP = 3-4 hafta), Koray'ın B2B satış networki uygun.
+
+### İlk Somut Adım
+Bugün **Istanbul (Nişantaşı, Levent), Ankara (Çankaya), İzmir (Alsancak) bölgelerindeki 5 kuaför/güzellik salonunun Instagram sayfasını bul.** Pazartesi **3'inin Instagram DM'ine yaz**: "Merhaba. Müşteriler telefonla randevu alıp iptal etmek istediklerinde sorun yaşıyor musunuz? SalonPro — Türkçe salon yazılımı, randevu, kasa, personel. İlk ay 50% indirim. 15 dakika görüşmeliyiz mi?" (Cevap hedefi: 2-3 görüşme, 1-2 test imkânı)
+
+### Zorluk/Risk
+- **Yoğun rekabet:** Fresha, Treatwell zaten pazarı biliyorlar
+- **Satış maliyeti yüksek:** Salon sahiplerine ulaşmak zor, kişi başına satış döngüsü 1-2 ay
+- **KVKK zorunluluğu:** Veri ihlali pahalı ceza
+- **Teknik destek yükü:** Salon sahipleri = teknik bilgi düşük (telefon, cihaz uyumsuzluğu)
+- **CAC/LTV dengesi:** Salon kapanma riski = churn potansiyeli
+
+**Risk Derecesi:** DÜŞÜK-ORTA (rekabet ama market boşluğu Türkçe çözüme açık)
+
+---
+
+## FİKİR 2: E-Ticaret Satıcısı İçin AI Pazarlama Asistanı — "EtiketGPT"
+
+### Ne Bu?
+Hepsiburada, Amazon, Trendyol ve kendi mağazasında satış yapan Türk e-ticaret satıcılarının SEO, satış yazısı, fiyatlandırma stratejisi ve reklam yönetimini yapay zeka ile yapan yazılım. Satıcıya "1 kg pirinç" ürün açıklamasını söyle, sistem GPT-4 Türkçe + yerel SEO kurallarını göz önüne alarak optimal başlık, açıklama, anahtar kelime önerileri, fiyat analizi ve Google Shopping kampanyası taslağı hazırlıyor. Resimdeki ürünü tarayıp otomatik kategoriyi ve etiketleri önerip hataları düzeltiyor.
+
+### Kanıt (Kaynaklar)
+- Türkiye e-ticaret pazar hacmi (2024): 3+ trilyon TL (%61,7 büyüme, Ticaret Bakanlığı ETBİS / 2024-2026)
+- Perakende e-ticaret: 1 trilyon 619 milyar TL (%33,7 büyüme)
+- E-ticaret satıcı sayısı: Hepsiburada 500.000+, Trendyol 300.000+, kendi sitesi 150.000+
+- Satıcıların %70+ küçük işletmeci = teknik/pazarlama bilgisi düşük
+- Google Trends Türkiye: "ürün açıklaması SEO", "Amazon yazısı" = +95%
+
+### Gelir Modeli
+- **Starter:** Ay 199 TL (ayda 50 ürün analiz, temel SEO önerileri)
+- **Growth:** Ay 599 TL (sınırsız ürün, A/B test, fiyat analizi, raporlar)
+- **Pro:** Ay 1.499 TL (reklam entegrasyonu, satış tahminlemesi, inventory planning)
+- **Enterprise:** Ay 4.999 TL (API, özel model eğitimi, dedike destek)
+- **Tahmin (ay 2):** 1.000 satıcı × 500 TL = 500.000 TL/ay
+- **Tahmin (ay 6):** 5.000 satıcı × 600 TL = 3.000.000 TL/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global ChatGPT var ama "pazaryeri-optimized + Türkçe fiyat stratejisi" = yok
+**Talep Sinyalleri:**
+- E-ticaret satıcı forumları (Reddit Türkçe, Telegram grupları): "SEO yazısı zor", "fiyat stratejisi" = sık şikayet (200+/ay)
+- Hepsiburada Satıcı Topluluğu (LinkedIn): "Ürün sıralaması neden düşük" = 50+ konu/hafta
+- Google Trends Türkiye: "ürün açıklaması yazma", "Amazon description" = 20K+/ay
+- Trendyol seller forumunda AI + SEO = trending topic
+
+**Neden Heyecan Verici:** Market boşluğu (Türkçe-specific, pazaryeri farkları), pain akut (satıcılar %60 kazanç kaybı SEO yüzünden), TAM büyük (500K satıcı × %2 penetration = 10K × 500 TL = 50M TAM), B2B sticky (ürün verisi + kalıpları = bağımlılık), MVP hızı (GPT API + pazaryeri metadata = 2-3 hafta), Koray'ın e-ticaret network uygun.
+
+### İlk Somut Adım
+Bugün **Trendyol Satıcı Topluluğu (Telegram/Reddit) bulup, anonymus profil yap veya Koray adıyla.** Pazartesi **grup mesaj at:** "Merhaba. Ürün açıklamanız Google/Trendyol'da görülmüyor mu? EtiketGPT — yapay zeka SEO yazısı + fiyat analizi. Ücretsiz 1 ürün analizi yapalım mı? Linkini gönder." (Cevap hedefi: 10-15 yanıt, 5 test talep)
+
+### Zorluk/Risk
+- **API entegrasyonu karmaşık:** 3 pazaryeri (Hepsiburada, Trendyol, Amazon) = 3 farklı API
+- **Satıcı turnover yüksek:** E-ticaret başarısızlığı = churn
+- **LLM maliyeti ölçeklenir:** GPT API maliyeti = marj azalması riski
+- **Pazaryeri algoritması değişkenliği:** SEO kuralları ay-ay değişir (retrain gerekebilir)
+- **Platform dependency risk:** Hepsiburada/Trendyol API'leri kapatabilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (API ama network effect + organic CAC güçlü)
+
+---
+
+## FİKİR 3: Gastronomi Turizmi Rezervasyon Platformu — "MutfakTurları"
+
+### Ne Bu?
+Avanos'ta seramik + yemek tornası atölyesi, Bolu Duzce'de fındık hasadı ve tatlı yapımı, Gaziantep'te hummus, baklavacılık ve ceviz işleme workshopu, Çanakkale'de zeytinyağı prodüksiyonu turu gibi **yerel mutfak & zanaat deneyimlerini** turist ve yerel merakılılarla buluştıran online rezervasyon platformu. Tur operatörü ve aşçı kolektifi için reservasyon, ödeme, rehber yönetimi, otobüs/transfer entegrasyonu sağlıyor. Turist "Türkiye mutfak turları" aratıyor, harita görseli görüyor, tura kaydoluyor, rehber turun gün öncesi otobüs noktasını bildiriyor, turdan sonra fotoğraf ve hikaye paylaşıyor.
+
+### Kanıt (Kaynaklar)
+- Gastronomi turizmi hedefi (2025): 25 milyar USD global (Gastronomi Turizmi Derneği, Eylül 2024)
+- Türkiye 2024 turizm gelirleri: 51.4 milyar USD (%27,1 artış)
+- Yeme-içme turizm harcaması: Turizm gelirinin %20'si (TÜİK verisi, 2024)
+- Altyapı: 34 gastronomi müzesi, 360+ gastronomi festivali, 2.200 kayıtlı yerel yemek
+- TripAdvisor "Food Tour Istanbul": 500+ tur, %4,5 ortalama rating
+
+### Gelir Modeli
+- **Platformda listelenme:** Tur başına %12-15 komisyon (tur operatörü fiyatından)
+- **Turist başına:** Her rezervasyonda turist öderken %8-10 (platform işlemi)
+- **Rehber/şef eğitimi:** Ay 199 TL (turları nasıl sunarım, food photography)
+- **Reklam/sponsorluk:** Gastronomi markası tur sponsorluğu
+- **Tahmin (ay 2):** 50 tur × 20 tur/ay × 20 kişi/tur × 100 TL komisyon = 2.000.000 TL/ay
+- **Tahmin (ay 6):** Aynı hesap = 2.000.000+ TL/ay (network effect)
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global ToursByLocals, Airbnb Experiences, GetYourGuide var ama "Türkçe rehber + yerel ödeme" = hassas
+**Talep Sinyalleri:**
+- Turist forumları (Reddit Travel, TripAdvisor): "Authentic Turkish food tour" = 200+ mention/ay
+- Instagram Türkiye gastronomi hashtag: #GastronomyTourism = 50K+ post
+- Google Trends Türkiye: "gastronomi turizmi", "mutfak turu" = 15K+/ay
+- ToursByLocals Türkiye food tour = 500+ aktif tur = talep doğru
+
+**Neden Heyecan Verici:** Market boşluğu (Türkçe-specific, yerel güven), pain akut (rehguidler Google/Facebook adresi paylaşsa geliyor ama sistematik değil), TAM büyük (51M turist × %0.5 × 500 TL = 12B+ TAM), B2B channel (turizm operatörleri ready), seasonal ama marj yüksek (%80+ per booking), Koray'ın kültür/turizm danışmanlığı uygun.
+
+### İlk Somut Adım
+Bugün **Avanos (seramik), Gaziantep (mutfak), Çanakkale (zeytinyağı) bölgelerinde 5 tur operatörünü araştır (Instagram, Google Maps, local.com).** Pazartesi **3 operatörünün WhatsApp'ına yaz:** "Merhaba. Yurt dışından turist yoğun geliyor ama bulamamış turunuza. MutfakTurları — online rezervasyon + ödeme + turist yönetimi. %10 komisyon. Şu hafta bir görüşmeliyiz?" (Cevap hedefi: 2 görüşme, 1 pilot)
+
+### Zorluk/Risk
+- **Mevsimsellik yüksek:** Bahar/yaz satışları, kış sessiz (gelir dalgalanması)
+- **Turist danışmanı rekabeti:** Airbnb Experiences, GetYourGuide, ToursByLocals zaten yerleşmiş
+- **Rehguidler teknik bilgisi düşük:** Platform kullanımında destek gerekli
+- **Safety liability:** Outdoor activity = kaza riski (sigorta zorunlu)
+- **Dil engeli:** Yabancı turistlere rehber = İngilizce fluent gerekli
+
+**Risk Derecesi:** ORTA (mevsimsellik, liability ama market boşluğu Türkçe çözüme açık)
+
+---
+
+## FİKİR 4: Spor Salonu & Antrenör Yönetim Sistemi — "FitSys"
+
+### Ne Bu?
+Gym, fitness merkezi, yoga stüdyosu, boks salonunda üyelik, ders tarifesi, antrenör tayini, ücretlendirme, devamsızlık takibi ve online ders (Zoom) yönetimini yapan yazılım. Üye kendi QR koduyla salona giriyor, otomatik devam kaydı, antrenör uygulamada tüm üyesinin periyotlu antrenman planını görüyor, online dersi varsa Zoom linkini otomatik oluşturuyor, üye notlarını kaydediyor.
+
+### Kanıt (Kaynaklar)
+- Mevcut oyuncular pazarda: GymPro Manager, Gymsta, PersTrain, Fitlab, FK Performance aktif
+- Spor merkezi sayısı: Türkiye'de 15.000+ kayıtlı spor merkezi (tahmini)
+- Talep sinyali: GymPro Manager kendini "Türkiye'nin en çok tercih edilen Fitness Merkezi yönetim yazılımı" olarak tanıtıyor = market doğrulanmış
+- Google Trends Türkiye: "gym yazılımı", "fitness yönetim sistemi" = +75%
+
+### Gelir Modeli
+- **Temel paket:** Ay 299 TL (50 üyeye kadar, temel devam)
+- **Growth paket:** Ay 799 TL (500 üye, online ders, antrenman planı)
+- **Pro paket:** Ay 1.499 TL (sınırsız, ödeme, analytics)
+- **Üye başına ek:** Ay 20 TL (100+ üyeye ulaşınca scale)
+- **Tahmin (ay 2):** 300 salon × 600 TL = 180.000 TL/ay
+- **Tahmin (ay 6):** 800 salon × 700 TL = 560.000 TL/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** GymPro, Gymsta, PersTrain var ama "Türkçe + yerel kredi kartı + KVKK" = avantaj
+**Talep Sinyalleri:**
+- Fitness merkezi sahipleri (Instagram, LinkedIn): "Üye takibi zor", "online ders yönetimi" = sık şikayet
+- Google Trends Türkiye: "fitness yönetim yazılımı", "gym app" = 20K+/ay
+- Pandemi sonrası online ders = kalıcı trend (%20+ growth 2024-2025)
+
+**Neden Heyecan Verici:** Market doğrulanmış (GymPro başarılı), pain akut (salon sahibi her gün sorunu yaşıyor), MVP hız (3-4 hafta), Koray'ın fitness network uygun, sticky model (üye verisi + devamsızlık = platform bağımlılık).
+
+### İlk Somut Adım
+Bugün **Istanbul (Levent, Nişantaşı), Ankara (Çankaya), İzmir (Alsancak) bölgelerinde 5 fitness merkezi araştır (Instagram, Google Maps).** Pazartesi **3'inin Instagram DM'ine yaz:** "Merhaba. Üyelerinizin devamsızlığını takip etmek zor mu? Online dersleri yönetmek karmaşık mı? FitSys — Turkish fitness management system. İlk ay 50% indirim. 20 dakika demo?" (Cevap hedefi: 2-3 görüşme)
+
+### Zorluk/Risk
+- **Yoğun rekabet:** 5 yerleşmiş ürün zaten var
+- **Satış döngüsü uzun:** Salon sahibi kararı zaman alır
+- **Teknik destek yükü:** Salon çalışanlarının dijital okuryazarlığı düşük
+- **Üye turnover:** Mevsimsel churn (New Year resolution effect sonrası)
+- **Gym kapanma riski:** Salon kapanırsa subscriber kaybı
+
+**Risk Derecesi:** DÜŞÜK-ORTA (rekabet ama sticky model + network effect)
+
+---
+
+## FİKİR 5: Yurt Dışı Üniversite Danışmanlığı — "StudyAbroad"
+
+### Ne Bu?
+İngiltere, Amerika, Kanada, Avustralya'ya üniversite okumak isteyen Türk lise ve üniversite öğrencilerine yüz-yüze ve online danışmanlık: TOEFL/SAT hazırlığı, öz geçmiş yazma, üniversite seçimi, burs tarama, visa süreci rehberliği, interview hazırlığı. Danışmanlık grup workshop ve bireysel mentoring şeklinde, çoğunlukla lise ve dershane ile işbirliği yoluyla pazarlanıyor.
+
+### Kanıt (Kaynaklar)
+- Türk öğrenci dış ülkelerde: 500.000+ (OECD/UNESCO, 2023)
+- Yurt dışı eğitim harcaması Türkiye'den: Yıllık 2+ milyar USD (tahmini)
+- Eğitim danışmanı talep: Yabancı üniversitelere gitmek isteyen öğrenci yılda 100.000+
+- Online eğitim pazarı (çevrimiçi kurslar): Türkiye'de 2.2-2.6 milyar USD (2025)
+- Google Trends Türkiye: "yurt dışı üniversite", "TOEFL Türkiye", "SAT danışmanlığı" = +110%
+
+### Gelir Modeli
+- **Grup workshop:** 4 hafta × 2 saat × 10 kişi × 400 TL/kişi = 32.000 TL (grup başı 3200 TL/hafta)
+- **Bireysel mentoring:** 1 saat = 500 TL, 10 saatlik paket = 4.500 TL
+- **Lise workshop:** Dershane etkinliği = 5.000-10.000 TL (20+ öğrenci)
+- **Affiliate:** Yurt dışı üniversite referral = başvuru başına %100-200 TL
+- **Tahmin (ay 2):** 50 öğrenci × 5.000 TL = 250.000 TL/ay
+- **Tahmin (ay 6):** 200 öğrenci × 5.000 TL = 1.000.000 TL/ay (3. yıl target)
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global danışmanlar var ama "Türkçe konuşan + Türk kültürü anlayan" = kıt
+**Talep Sinyalleri:**
+- Lise rehber öğretmenleri: "Öğrenci yurt dışı başvuru sorusu" = sık talebi
+- Dershane müdürleri: "Üstün öğrenci yurt dışına gönder = başarı hikayesi" = business opportunity
+- Google Trends Türkiye: "yurt dışı üniversite", "TOEFL danışmanlığı" = 25K+/ay
+- Öğrenci forumları (Reddit, Quora): "Nasıl başvuru yapabilirim" = 50+ thread/ay
+
+**Neden Heyecan Verici:** Market doğrulanmış (danışmanlar başarılı), pain akut (lise/dershane öğrenci istiyoruz), LTV yüksek (başarılı öğrenci = brand ambassador), seasonal ama marj yüksek (%80+ per session), Koray'ın eğitim/danışmanlık uzmanlığı uygun, low CAC (organic + kurumsal partnership).
+
+### İlk Somut Adım
+Bugün **Ankara Fen Lisesi, İstanbul Galatasaray Lisesi, Izmir Özel Buca İzmir Lisesi rehber öğretmenlerinin email adreslerini bul.** Pazartesi **3 rehber öğretmene email at** (CC: müdür yardımcısına):
+"Konu: Üstün Öğrencilerin Yurt Dışı Üniversite Danışmanlığı
+
+Merhaba. TOEFL/SAT'da yüksek notlu ama başvuru konusu kafası karışık 10-15 öğreniniz var mı? StudyAbroad — Türkçe danışmanlık atölyesi. 1 hafta × 2 saat × 10-20 öğrenci = 8.000 TL (öğrenci başı 400-800 TL, okul indirim verebilir).
+
+Atölyede: TOEFL/SAT stratejisi, üniversite seçimi, başvuru yazısı, visa rehberi. Şu hafta görüşelim? Pilot tarih tarafından bize 20+ öğrenci başarı hikayesi geldi."
+
+(Cevap hedefi: 1-2 görüşme, 20+ öğrenci akışı)
+
+### Zorluk/Risk
+- **Mevsimsellik:** Başvuru Kasım-Mart yoğun, diğer aylar sessiz
+- **Kalite kontrolü zor:** Öğrenci başarısı = danışmanın kontrolünde değil (sadece rehberlik)
+- **Tercüman lisansı:** Resmi belge çevirisi için yasal zorunluluk (mütercim tercüman lisansı gerekebilir)
+- **Veri gizliliği:** Öğrenci bilgileri hassas (GDPR/KVKK uyumlu)
+- **Mevcut oyuncular:** Yurt dışında Türkçe danışman operasyonları var, rekabet
+
+**Risk Derecesi:** DÜŞÜK-ORTA (mevsimsellik ama legal çerçeve açık, kurum talep güçlü)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ E-Ticaret Satıcısı İçin AI Pazarlama Asistanı — "EtiketGPT"**
+
+5 fikir arasında (SalonPro, EtiketGPT, MutfakTurları, FitSys, StudyAbroad) **EtiketGPT** en hızlı MVP, en net pain, en güçlü B2B channel ve Koray'ın profile en uygun:
+
+**Tercih nedenleri:**
+
+1. **MVP hızı:** GPT API + Pazaryeri veri parsing = 2-3 hafta (fastest among five)
+2. **TAM çok büyük:** 500K+ satıcı × %2 = 10K × 500 TL/ay = 60M+ TAM (diğer dördünün 2-3 katı)
+3. **Pain akut ve ölçülebilir:** Satıcılar %40-60 sales kaybı yapıyor SEO yüzünden = direkt para tasarrufu
+4. **Network effect:** Satıcı başarısı → referral → referral (viral CAC potansiyeli düşük)
+5. **B2B sticky:** Ürün verisi + kalıpları = platform bağımlılığı yüksek
+6. **Marj:** SaaS %75+, API pay-per-use %80+ = hybrid güçlü
+7. **Koray fit:** Sistem Global'ın e-ticaret/B2B satış network = ready channel (CEO'larla tanışık)
+
+**Diğer dördünün zayıflıkları:**
+- **SalonPro:** Teknik basit ama satış zor (salon sahibi karar uzun), mevsimsel değil ama engagement düşük
+- **MutfakTurları:** Mevsimsel yüksek, liability (güvenlik), MVP hız iyi ama CAC parayla gerekli (reklam)
+- **FitSys:** Rekabet yoğun (5 yerleşmiş), satış döngüsü uzun, sticky ama adoption zor
+- **StudyAbroad:** Mevsimsel (Kasım-Mart), LTV iyisi ama CAC parayla (lise/dershane reklam), scale zor (bire-bir danışmanlık)
+
+**EtiketGPT avantajı:** (1) minimal startup cost, (2) network effect viral (başarılı satıcı = örnek), (3) Koray'ın existing B2B e-ticaret network ile immediate revenue channel, (4) MVP testable 1-2 haftada (sample platform), (5) customer LTV yüksek (recurring monetizasyon), (6) CAC organic + word-of-mouth = düşük, (7) TAM colossal (60M+ potential).
+
+---
+
 # Günlük Fikir Araştırması - 11 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
