@@ -3243,6 +3243,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Başvuru eşiğinin yarıya inmesi daha küçük hacimli e-ihracatçılara bu desteğe erişim imkanı açıyor, ama yüzde 50'lik yıllık tavan büyüyen firmalar için 2027'den itibaren bir sınır oluşturuyor. E-ihracat hacmi hızla büyüyen işletmelere, destek başvurularını 2027 öncesinde bu yeni tavanı göz önünde bulundurarak planlamalarını öneririm.",
   },
+  {
+    kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-12",
+    baslik:
+      "Çalışma Bakanlığı kadın, genç ve mesleki yeterlilik belgesi sahiplerine yönelik istihdam teşvikini 2028 sonuna uzattı",
+    ozet:
+      "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'ın 10 Aralık 2026'da yaptığı açıklamaya göre kadın, genç ve mesleki yeterlilik belgesi sahiplerinin istihdamına yönelik teşvikin süresi, Resmi Gazete'de yayımlanan düzenlemeyle 31 Aralık 2028'e uzatıldı; Cumhurbaşkanı kararıyla bu sürenin 2029 sonuna kadar da uzatılabileceği belirtildi. İŞKUR aracılığıyla uygulanan teşvik için 2027-2029 dönemine toplam 220,5 milyar TL kaynak ayrıldığı, bugüne kadar teşvik kapsamında istihdam edilenlerin yaklaşık yüzde 56'sının kadın olduğu açıklandı.",
+    kaynakUrl:
+      "https://www.foreks.com/haber/detay/6b1a651d5623134edb2d9ca4/AA/tr/istihdam-tesviki-icin-220-5-milyar-liralik-kaynak-ayrildi-10-12-26/",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Teşvik süresinin 2028 sonuna uzatılması, kadın ve genç istihdamını planlayan işletmeler için bordro maliyetlerini orta vadeli bütçelemeye dahil etme fırsatı sunuyor. İşe alım planlaması yapan işletmelere, teşvikten yararlanma şartlarını İŞKUR üzerinden güncel haliyle teyit etmelerini öneririm.",
+  },
+  {
+    kurum: "SPK",
+    tarih: "7 Aralık 2026",
+    eklendiTarihi: "2026-12-12",
+    baslik:
+      "SPK halka açık şirketlerde pay bildirim eşiğini düşürdü, fiili dolaşım ve fon değerleme yöntemlerini yeniden belirledi",
+    ozet:
+      "Sermaye Piyasası Kurulu'nun 7 Aralık 2026'da yayımladığı basın duyurusuna göre halka açık şirketlerde doğrudan pay sahipliği bildirim eşiği yüzde 5'ten yüzde 3'e düşürüldü; serbest fonlar, girişim sermayesi yatırım fonları ve halka açık ortaklıklar üzerinden edinilen dolaylı paylarda yüzde 10'u aşan tutarların da kamuya açıklanması zorunlu tutuldu. Aynı duyuruyla fiili dolaşımdaki pay oranının hesaplanmasında daha önceki Kurul kararlarını birleştiren tek bir yöntem benimsendi, gayrimenkul ve girişim sermayesi yatırım fonlarının diğer fonların portföyünde net aktif değer esas alınarak değerlenmesi kuralı getirildi.",
+    kaynakUrl:
+      "https://spk.gov.tr/data/6b1645cf8f95db27a021efba/Bas%C4%B1n%20Duyurusu-07122026.pdf",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Bildirim eşiğinin yüzde 3'e düşmesi, halka açık şirketlerde pay sahipliğini yakından takip eden kurumsal yatırımcılar ve stratejik ortaklar için şeffaflık yükümlülüğünü genişletiyor. Halka açılma veya pay devri planlayan şirketlere, yeni fiili dolaşım ve bildirim kurallarını KAP açıklamalarına yansıtmadan önce danışmanlarıyla birlikte gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
