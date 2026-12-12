@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "pay-defterini-artik-kagida-yazamayan-sirketler",
+    title:
+      "2026'da Kurulan Bir Şirket, Pay Defterini Neden Artık Kağıda Yazamıyor?",
+    excerpt:
+      "Ticaret Bakanlığı düzenlemesine göre 1 Ocak 2026'dan sonra ticaret siciline tescil edilen tüm şirketler, pay defterini ve genel kurul toplantı ve müzakere defterini kağıt yerine Elektronik Ticari Defter Sistemi (ETDS) üzerinden tutmak zorunda; bu yıl kurulan binlerce şirket şimdi ilk genel kurullarına hazırlanırken bu zorunlulukla ilk kez karşılaşıyor.",
+    tag: "Hukuk ve Vergi",
+    date: "12 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "bir-sirket-bagimsiz-denetim-esigini-ikinci-kez-astiginda",
     title: "Bir Şirket Bağımsız Denetim Eşiğini İkinci Kez Aştığında Ne Oluyor?",
     excerpt:
