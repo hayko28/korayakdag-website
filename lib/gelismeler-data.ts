@@ -3271,6 +3271,47 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bildirim eşiğinin yüzde 3'e düşmesi, halka açık şirketlerde pay sahipliğini yakından takip eden kurumsal yatırımcılar ve stratejik ortaklar için şeffaflık yükümlülüğünü genişletiyor. Halka açılma veya pay devri planlayan şirketlere, yeni fiili dolaşım ve bildirim kurallarını KAP açıklamalarına yansıtmadan önce danışmanlarıyla birlikte gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "3 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-13",
+    baslik:
+      "Ticaret Bakanlığı: Kasım 2026 ihracatı yüzde 9,1 artışla 24,6 milyar dolara çıktı, dış ticaret açığı büyüdü",
+    ozet:
+      "Ticaret Bakanı Ömer Bolat'ın 3 Aralık 2026'da açıkladığı geçici dış ticaret verilerine göre kasım 2026 ihracatı bir önceki yılın aynı ayına göre yüzde 9,1 artışla 24,6 milyar dolara çıkarak Cumhuriyet tarihinin en yüksek kasım ihracatına ulaştı; aynı ayda ithalat yüzde 14,7 artışla 35 milyar dolara yükseldi ve dış ticaret açığı yüzde 30,2 genişledi. Ocak-Kasım döneminde toplam ihracat yüzde 5,9 artışla 261,4 milyar dolara ulaşırken, yıllıklandırılmış ihracat 287,7 milyar dolarla tüm zamanların en yüksek seviyesine çıktı.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-kasim-ayi-dis-ticaret-verilerini-acikladi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: İhracattaki artışın ithalattaki artışın gerisinde kalması dış ticaret açığını büyütüyor, bu da yurt dışı pazarlara açılan firmalar için döviz kuru ve girdi maliyeti planlamasının önemini artırıyor. İhracat hacmini büyüten işletmelere yıl sonu bütçelerinde bu açığın etkisini de değerlendirmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "4 Aralık 2026",
+    eklendiTarihi: "2026-12-13",
+    baslik:
+      "Ticaret Bakanlığı, gümrükte risk tespitinde yapay zekâ ve makine öğrenmesi kullanımına mevzuat zemini kazandırdı",
+    ozet:
+      "Ticaret Bakanlığı'nın 4 Aralık 2026 tarihli ve 33450 sayılı Resmî Gazete'de yayımlanan Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına İlişkin Yönetmeliği, 2008 tarihli yönetmeliğe yapay zekâ ve makine öğrenmesi gibi ileri veri analitiği tekniklerine ilk kez atıf yaparak riskli firma ve şüpheli işlemlerin tespitinde bu teknolojilerin kullanılmasına mevzuat dayanağı oluşturdu. Değişiklikle bölge müdürlüklerinin kontrol şubelerince yapılan beyanname incelemeleri 'ikincil kontrol' adıyla ilk kez tanımlandı ve Sonradan Kontrol Komisyonu'nun katılımcı sayısı artırıldı.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakanligi-2008-tarihli-sonradan-kontrol-ve-riskli-islemlerin-kontrolu-yonetmeliginde-yaptigi-degisiklikler-ile-gecmis-gumruk-ve-dis-ticaret-islemlerinin-kontrolunde-bircok-yeniligi-hayata-geciriyor",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yönetmelik değişikliği, gümrük ve dış ticaret işlemlerinde risk tespitinin artık yalnızca örneklem bazlı değil veri analitiğine dayalı yapılabileceğini gösteriyor. Düzenli ithalat veya ihracat yapan işletmelere, geçmiş beyannamelerindeki tutarlılığı ve gümrük kayıtlarını bu değişiklik ışığında önceden gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "İSO",
+    tarih: "1 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-13",
+    baslik: "İSO Türkiye İmalat PMI kasımda 46,8'e geriledi, daralma 32. aya ulaştı",
+    ozet:
+      "İstanbul Sanayi Odası'nın 1 Aralık 2026'da açıkladığı İSO Türkiye İmalat PMI, kasımda ekimdeki 47,3 seviyesinden 46,8'e gerileyerek son yedi ayın en düşük seviyesine indi; 50 eşik değerinin altında seyreden daralma eğilimi 32. aya ulaştı. Ekimde üretimini artırabilen tek sektör olan giyim ve deri ürünleri de kasımda hafif daralmaya girerek takip edilen 10 sektörün tamamında üretim geriledi, düşüş temmuzdan bu yana en hızlı yeni sipariş azalışıyla birlikte yaşandı.",
+    kaynakUrl:
+      "https://www.bloomberght.com/imalat-gostergesi-yedi-ayin-en-dusuk-seviyesinde-3796150",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Endeksin 32 aydır 50 eşiğinin altında kalması, imalat sektöründeki daralmanın artık geçici değil yapısal bir eğilim olarak görüldüğünü gösteriyor. İmalat KOBİ'lerine 2027 üretim ve stok planlarını yalnızca kendi sipariş defterlerine değil bu sektörel eğilime de bakarak gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
