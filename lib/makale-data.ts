@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "due-diligence-surecinde-markanin-gercek-sahibi-sorunu",
+    title:
+      "Bir Şirketi Satın Almadan Önce, Kullandığı Markanın Gerçekten Kime Ait Olduğu Nasıl Anlaşılır?",
+    excerpt:
+      "Satın alma ve birleşme görüşmelerinde due diligence sürecinde sık tekrar eden bir bulgu bilançoda değil, marka tescil sorgusunda çıkıyor: hedef şirket yıllardır aynı isimle çalışsa bile, o markanın Türk Patent ve Marka Kurumu kaydı çoğu zaman şirketin kendisine değil, bir kurucu ortağın şahsına ya da ayrı bir iştirake aittir; bu da işlemin fiyatını ve hatta yapılabilirliğini doğrudan etkileyen bir risktir.",
+    tag: "Kurumsal Gelişim ve Değerleme",
+    date: "13 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "pay-defterini-artik-kagida-yazamayan-sirketler",
     title:
       "2026'da Kurulan Bir Şirket, Pay Defterini Neden Artık Kağıda Yazamıyor?",
