@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-12-12",
+  "sonGuncelleme": "2026-12-13",
   "programlar": [
     {
       "id": "istihdami-koruma-destek-programi-2026",
@@ -2285,7 +2285,7 @@
       "kaynakUrl": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-EIC-2026-ACCELERATOR-01",
       "ilkTespitTarihi": "2026-11-30",
       "yeniIlanBildirildi": false,
-      "ucGunKalaBildirildi": false,
+      "ucGunKalaBildirildi": true,
       "sonBildirilenTarih": "2026-12-17",
       "not": "Son tarih 17 Aralık 2026. Türkiye katılımcısı için uygunluk ve ulusal destek koşulları DOĞRULANAMADI; TÜBİTAK Ufuk Avrupa ofisi / Funding & Tenders Portal ile teyit edilmeli. DOĞRULAMA GEREKLI — e-posta bildirimi yapılmadı."
     }
