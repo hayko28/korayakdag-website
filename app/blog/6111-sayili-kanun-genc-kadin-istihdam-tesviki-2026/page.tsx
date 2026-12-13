@@ -3,18 +3,19 @@ import { Metadata } from "next";
 import BlogLayout from "@/components/blog/BlogLayout";
 
 export const metadata: Metadata = {
-  title: "6111 Sayılı Kanun İstihdam Teşviki 2026 | Koray Akdağ",
-  description: "6111 sayılı istihdam teşvikinde işveren primi tamamen karşılanıyor. Genç, kadın ve mesleki belgeli çalışanlar için şartlar ve 2026 son tarih.",
+  title: "6111 Sayılı Kanun İstihdam Teşviki 2028'e Uzatıldı | Koray Akdağ",
+  description: "6111 sayılı istihdam teşvikinde işveren primi tamamen karşılanıyor. 7599 sayılı Kanun ile kapsama giriş tarihi 31 Aralık 2028'e uzatıldı. Güncel şartlar ve süre tablosu.",
   keywords: [
     "6111 sayılı kanun teşviki",
     "06111 teşvik",
-    "genç kadın istihdam teşviki 2026",
+    "genç kadın istihdam teşviki 2028",
     "4447 sayılı kanun geçici 10 madde",
-    "sgk istihdam teşviki 2026",
+    "sgk istihdam teşviki 2027",
     "işveren sigorta primi teşviki",
     "mesleki belge istihdam teşviki",
     "sgk teşvik kodu 06111",
-    "2026 istihdam teşviki son tarih",
+    "7599 sayılı kanun istihdam teşviki",
+    "2028 istihdam teşviki son tarih",
   ],
   alternates: {
     canonical: "/blog/6111-sayili-kanun-genc-kadin-istihdam-tesviki-2026",
@@ -24,10 +25,10 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <BlogLayout
-      title="6111 Sayılı Kanun İstihdam Teşviki: Genç, Kadın ve Mesleki Belge Sahibi Çalışanlarda 2026 Şartları ve Son Tarih"
-      description="4447 sayılı Kanun Geçici 10. Madde kapsamındaki 06111 teşvik kodlu istihdam desteğinde işveren sigorta primi payının tamamı İşsizlik Sigortası Fonu'ndan karşılanıyor. 10769 sayılı Cumhurbaşkanı Kararı ile 31 Aralık 2026'ya uzatılan kapsama giriş tarihi, şartlar, süre tablosu ve 2026 örnek tutarlarla güncel rehber."
-      category="SGK TEŞVİKLERİ • İSTİHDAM • 2026"
-      date="2026"
+      title="6111 Sayılı Kanun İstihdam Teşviki: Son Başvuru Tarihi 31 Aralık 2028'e Uzatıldı, Güncel Şartlar Neler?"
+      description="4447 sayılı Kanun Geçici 10. Madde kapsamındaki 06111 teşvik kodlu istihdam desteğinde işveren sigorta primi payının tamamı İşsizlik Sigortası Fonu'ndan karşılanıyor. 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımlanan 7599 sayılı Kanun ile kapsama giriş tarihi 31 Aralık 2028'e, Cumhurbaşkanı'nın uzatma yetkisi 31 Aralık 2029'a çekildi. Şartlar, süre tablosu ve güncel örnek tutarlarla rehber."
+      category="SGK TEŞVİKLERİ • İSTİHDAM • 2026/2028"
+      date="Aralık 2026"
       readTime="12 Dakika"
       slug="6111-sayili-kanun-genc-kadin-istihdam-tesviki-2026"
       programDurumu="acik"
@@ -40,11 +41,12 @@ export default function BlogPage() {
         <p className="mb-8 text-lg leading-9 text-gray-700">
           İşverenlerin en az bilinen ama en yüksek tasarruf sağlayan SGK
           teşviklerinden biri olan 6111 sayılı Kanun teşviki (SGK teşvik kodu
-          06111), 25 Aralık 2025 tarihli 10769 sayılı Cumhurbaşkanı Kararı ile
-          31 Aralık 2026&apos;ya kadar uzatıldı. Bu tarihten sonra işe
-          alınacak personel için teşvik hakkı doğmayacağından, uygun personel
-          alımlarını 2026 sonuna kadar tamamlamak işverenler için ciddi bir
-          maliyet avantajı anlamına geliyor.
+          06111), kapsama giriş için daha önce 31 Aralık 2026 son tarihine
+          bağlıydı. 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete&apos;de
+          yayımlanan <strong>7599 sayılı Kanun</strong>&apos;un 3. maddesiyle bu
+          tarih <strong>31 Aralık 2028</strong>&apos;e, Cumhurbaşkanı&apos;nın
+          uzatma yetkisi ise 31 Aralık 2029&apos;a çekildi. Yani teşvik sona
+          ermedi, tam tersine üç yıl daha uzadı.
         </p>
         <ul className="space-y-4 text-lg text-gray-700">
           <li>✔ Teşvikin yasal dayanağı ve kapsamı</li>
@@ -53,8 +55,18 @@ export default function BlogPage() {
           <li>✔ 2026 asgari ücret üzerinden örnek tasarruf hesaplaması</li>
           <li>✔ İşveren için aranan şartlar</li>
           <li>✔ Adım adım uygulama süreci</li>
-          <li>✔ 31 Aralık 2026 tarihinin neden kritik olduğu</li>
+          <li>✔ 7599 sayılı Kanun ile uzatılan son tarihin anlamı</li>
         </ul>
+      </div>
+
+      <div className="mt-8 rounded-xl border-l-4 border-green-500 bg-green-50 p-6">
+        <p className="text-sm font-semibold text-green-800">
+          Güncelleme (13 Aralık 2026): 10 Aralık 2026 tarihli ve 33456 sayılı
+          Resmî Gazete&apos;de yayımlanan 7599 sayılı Kanun ile 4447 sayılı
+          Kanun geçici 10. maddesindeki kapsama giriş tarihi 31 Aralık
+          2026&apos;dan 31 Aralık 2028&apos;e uzatıldı. Yazı bu doğrultuda
+          güncellendi.
+        </p>
       </div>
 
       {/* İÇİNDEKİLER */}
@@ -79,7 +91,7 @@ export default function BlogPage() {
             5. Adım Adım Uygulama Süreci
           </Link>
           <Link href="#neden-simdi" className="rounded-lg border p-4 transition hover:border-orange-500 hover:bg-orange-50">
-            6. 31 Aralık 2026 Neden Kritik?
+            6. Son Tarih Neden 2028&apos;e Uzatıldı?
           </Link>
           <Link href="#dikkat" className="rounded-lg border p-4 transition hover:border-orange-500 hover:bg-orange-50">
             7. Dikkat Edilmesi Gerekenler
@@ -106,22 +118,31 @@ export default function BlogPage() {
         </p>
         <p className="mb-8 leading-8 text-gray-700">
           Teşvik 2011&apos;den bu yana yürürlükte. 4447 sayılı Kanun&apos;un
-          Geçici 10. maddesi uygulama süresini 31 Aralık 2025 olarak
-          belirliyor, Cumhurbaşkanı&apos;na ise bu süreyi en fazla{" "}
-          <strong>31 Aralık 2026</strong>&apos;ya kadar uzatma yetkisi veriyor.
-          Bu yetki, <strong>25 Aralık 2025</strong> tarihli ve{" "}
-          <strong>33118 sayılı Resmî Gazete</strong>&apos;de yayımlanan{" "}
-          <strong>10769 sayılı Cumhurbaşkanı Kararı</strong> ile kullanıldı; bu
-          karar uyarınca <strong>1 Mart 2011 – 31 Aralık 2026</strong> tarihleri
-          arasında işe alınan uygun sigortalılar için teşvikten yararlanılabiliyor.
+          Geçici 10. maddesi, başlangıçta uygulama süresini Cumhurbaşkanı
+          kararıyla en fazla 31 Aralık 2026&apos;ya kadar uzatılabilecek
+          şekilde tanımlıyordu. Ancak <strong>10 Aralık 2026</strong> tarihli
+          ve <strong>33456 sayılı Resmî Gazete</strong>&apos;de yayımlanan{" "}
+          <strong>7599 sayılı Kanun</strong>&apos;un 3. maddesiyle bu süre
+          kanun değişikliğiyle doğrudan uzatıldı: maddedeki{" "}
+          <strong>&quot;31/12/2025&quot;</strong> ibaresi{" "}
+          <strong>&quot;31/12/2028&quot;</strong> olarak, Cumhurbaşkanı&apos;nın
+          uzatma yetkisini sınırlayan <strong>&quot;31/12/2026&quot;</strong>{" "}
+          ibaresi ise <strong>&quot;31/12/2029&quot;</strong> olarak
+          değiştirildi. Bu düzenleme uyarınca artık{" "}
+          <strong>1 Mart 2011 – 31 Aralık 2028</strong> tarihleri arasında işe
+          alınan uygun sigortalılar için teşvikten yararlanılabiliyor; ayrıca
+          Cumhurbaşkanı gerekirse bu tarihi 31 Aralık 2029&apos;a kadar daha da
+          uzatabilir.
         </p>
         <div className="rounded-2xl border-l-4 border-orange-500 bg-orange-50 p-8">
           <p className="leading-8 text-gray-700">
-            Kısaca: teşvik kalıcı değil, süreye bağlı bir uygulama. Şu anki
-            geçerli son tarih <strong>31 Aralık 2026</strong>. Cumhurbaşkanı&apos;nın
-            kanunla tanınan uzatma yetkisi bu tarihle sınırlı olduğundan, bu
-            tarihten sonra işe alınan personel için teşvik hakkının doğması
-            kanunda yeni bir düzenleme yapılmasına bağlı.
+            Kısaca: teşvik kalıcı değil, süreye bağlı bir uygulama. Önceki
+            düzenlemede son tarih 31 Aralık 2026&apos;ydı; 7599 sayılı Kanun
+            ile bu tarih <strong>31 Aralık 2028</strong>&apos;e çekildi. Bu
+            tarihten sonra işe alınacak personel için teşvik hakkının doğması,
+            kanunda yeni bir uzatma yapılmasına veya Cumhurbaşkanı&apos;nın
+            tanınan yetkiyi (en fazla 31 Aralık 2029&apos;a kadar) kullanmasına
+            bağlı.
           </p>
         </div>
       </section>
@@ -221,12 +242,12 @@ export default function BlogPage() {
         </div>
         <div className="mt-10 rounded-2xl border-l-4 border-orange-500 bg-orange-50 p-8">
           <p className="leading-8 text-gray-700">
-            Önemli nokta: teşvik hakkı, işe alım tarihi 31 Aralık 2026&apos;ya
-            kadar gerçekleştiği sürece doğuyor. Yani 2026&apos;nın son
-            aylarında işe alınan ve mesleki yeterlilik belgesi bulunan bir
-            çalışan için işveren, hakkı kazandıktan sonra 2027, 2028, hatta
-            2031&apos;e kadar (54 ay boyunca) bu teşvikten faydalanmaya devam
-            edebilir.
+            Önemli nokta: teşvik hakkı, işe alım tarihi 31 Aralık 2028&apos;e
+            kadar gerçekleştiği sürece doğuyor. Yani 2028 sonuna kadar işe
+            alınan ve mesleki yeterlilik belgesi bulunan bir çalışan için
+            işveren, hakkı kazandıktan sonra işe alım tarihinden itibaren en
+            fazla 54 ay boyunca (yaklaşık 4,5 yıl) bu teşvikten faydalanmaya
+            devam edebilir.
           </p>
         </div>
       </section>
@@ -406,44 +427,49 @@ export default function BlogPage() {
       {/* 6. NEDEN ŞİMDİ */}
       <section id="neden-simdi" className="mt-24 scroll-mt-24">
         <h2 className="mb-8 border-l-4 border-orange-500 pl-5 text-4xl font-extrabold text-[#071A2F]">
-          6. 31 Aralık 2026 Neden Kritik?
+          6. Son Tarih Neden 2028&apos;e Uzatıldı?
         </h2>
         <p className="mb-8 text-lg leading-9 text-gray-700">
           Teşvikin en çok gözden kaçırılan yönü, kalıcı değil{" "}
-          <strong>süreye bağlı bir uygulama</strong> olmasıdır. 10769 sayılı
-          Cumhurbaşkanı Kararı, kapsama yeni işe alım yapılabilecek son
-          tarihi 31 Aralık 2026 olarak belirledi (kanun, Cumhurbaşkanı&apos;na bu
-          tarihten öteye uzatma yetkisi tanımıyor). Bu, iki yönlü bir anlam
-          taşıyor:
+          <strong>süreye bağlı bir uygulama</strong> olmasıdır. Daha önce 25
+          Aralık 2025 tarihli 10769 sayılı Cumhurbaşkanı Kararı, kapsama
+          yeni işe alım yapılabilecek son tarihi 31 Aralık 2026 olarak
+          belirlemişti ve kanun Cumhurbaşkanı&apos;na bu tarihten öteye uzatma
+          yetkisi tanımıyordu. Çalışma Bakanlığı&apos;nın açıklamasına göre bu
+          istihdam teşviki için 2027-2029 döneminde yaklaşık 220,5 milyar TL
+          kaynak ayrılması planlanıyor; bu nedenle süre, 2026&apos;da sona
+          erdirilmek yerine kanun değişikliğiyle uzatıldı. 7599 sayılı
+          Kanun&apos;un yürürlüğe girmesiyle durum şöyle:
         </p>
         <div className="grid gap-8 md:grid-cols-2">
           <div className="rounded-2xl border border-green-200 bg-green-50 p-8">
             <h3 className="mb-4 text-xl font-bold text-green-700">
-              ✅ 2026 sonuna kadar işe alım yapılırsa
+              ✅ 31 Aralık 2028&apos;e kadar işe alım yapılırsa
             </h3>
             <p className="text-gray-700">
-              Teşvik hakkı doğar ve süre tablosuna göre (24-54 ay) hak,
-              işe alım tarihinden itibaren 2027, 2028, hatta 2031&apos;e
-              kadar kullanılmaya devam edebilir.
+              Teşvik hakkı doğar ve süre tablosuna göre (6-54 ay) hak, işe
+              alım tarihinden itibaren işlemeye başlar; hakkı kazanan işveren
+              ilgili ayları sonuna kadar kullanmaya devam edebilir.
             </p>
           </div>
           <div className="rounded-2xl border border-red-200 bg-red-50 p-8">
             <h3 className="mb-4 text-xl font-bold text-red-700">
-              ⚠️ 31 Aralık 2026&apos;dan sonra işe alım yapılırsa
+              ⚠️ 31 Aralık 2028&apos;den sonra işe alım yapılırsa
             </h3>
             <p className="text-gray-700">
-              Kanunda yeni bir düzenleme yapılmadığı sürece, bu tarihten
-              sonra işe alınan personel için 06111 teşvikinden yararlanma
-              imkânı kalmaz.
+              Kanunda yeni bir uzatma yapılmadığı veya Cumhurbaşkanı 31 Aralık
+              2029&apos;a kadar tanınan yetkiyi kullanmadığı sürece, bu
+              tarihten sonra işe alınan personel için 06111 teşvikinden
+              yararlanma imkânı kalmaz.
             </p>
           </div>
         </div>
         <p className="mt-8 leading-8 text-gray-700">
-          Bu nedenle 2026&apos;nın son çeyreğinde personel alımı planlayan
-          işletmelerin, uygun profildeki (18-29 yaş genç, kadın veya mesleki
-          belge/diploma sahibi) adayları öne çekerek işe alımı 2026 sonuna
-          kadar tamamlaması, uzun vadeli ciddi bir prim tasarrufu anlamına
-          gelir.
+          Uzayan süre işverenlere ek bir rahatlık sağlasa da, kalıcı bir hak
+          değildir. Uygun profildeki (18-29 yaş genç, kadın veya mesleki
+          belge/diploma sahibi) personel alımlarını planlarken, güncel son
+          tarihin 31 Aralık 2028 olduğunu ve bu tarihin ilerleyen yıllarda
+          yeniden değişebileceğini göz önünde bulundurmak gerekir.
         </p>
       </section>
 
@@ -546,13 +572,13 @@ export default function BlogPage() {
               31 Aralık 2026&apos;dan sonra teşvik tamamen kalkacak mı?
             </h3>
             <p className="leading-8 text-gray-700">
-              Bugün itibarıyla geçerli son tarih 31 Aralık 2026. Cumhurbaşkanı&apos;nın
-              kanunla tanınan uzatma yetkisi bu tarihle sınırlı olduğundan,
-              2027 ve sonrası için uygulamanın sürmesi kanunda yeni bir
-              düzenleme yapılmasına bağlı. Bunun çıkıp çıkmayacağı yıl
-              sonuna doğru Resmî Gazete&apos;den takip edilmelidir; ancak
-              belirsizliğe güvenmek yerine mevcut kesin son tarihe göre
-              planlama yapmak daha güvenlidir.
+              Hayır. Daha önce geçerli olan 31 Aralık 2026 son tarihi, 10
+              Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete&apos;de
+              yayımlanan 7599 sayılı Kanun&apos;un 3. maddesiyle{" "}
+              <strong>31 Aralık 2028</strong>&apos;e uzatıldı. Cumhurbaşkanı&apos;na
+              da bu tarihi gerekirse 31 Aralık 2029&apos;a kadar uzatma
+              yetkisi tanındı. Yani teşvik 2026&apos;da sona ermedi, 2028
+              sonuna kadar kapsama yeni personel alınabilir.
             </p>
           </div>
           <div className="rounded-2xl border p-8">
@@ -579,14 +605,53 @@ export default function BlogPage() {
           6111 sayılı Kanun teşviki (06111), Türkiye&apos;deki en yüksek
           oranlı SGK istihdam teşviklerinden biri olmasına rağmen, süreye
           bağlı ve teknik şartları olan bir uygulama olduğu için çoğu
-          işletme tarafından tam kapasiteyle kullanılmıyor. 31 Aralık 2026
-          son tarihiyle birlikte, uygun profildeki personel alımlarını bu
-          yılın sonuna kadar planlamak, işletmenizin önümüzdeki yıllarda
-          önemli bir prim tasarrufu elde etmesini sağlayabilir. Doğru
-          hesaplama, doğru bildirim ve her ay takip gerektiren bu süreçte
-          profesyonel destek almak, hem teşvik hakkının kaybedilmesini hem de
-          hatalı bildirimden doğabilecek geri ödeme risklerini önler.
+          işletme tarafından tam kapasiteyle kullanılmıyor. 7599 sayılı
+          Kanun ile kapsama giriş tarihinin 31 Aralık 2028&apos;e uzatılması,
+          uygun profildeki personel alımlarını planlamak için işverenlere
+          ek bir zaman kazandırdı. Doğru hesaplama, doğru bildirim ve her ay
+          takip gerektiren bu süreçte profesyonel destek almak, hem teşvik
+          hakkının kaybedilmesini hem de hatalı bildirimden doğabilecek geri
+          ödeme risklerini önler.
         </p>
+      </section>
+
+      {/* RESMİ KAYNAKLAR */}
+      <section className="mt-16 rounded-2xl border border-gray-200 bg-gray-50 p-8">
+        <h3 className="mb-4 text-xl font-bold text-[#071A2F]">
+          Resmî Kaynaklar
+        </h3>
+        <ul className="ml-6 list-disc space-y-2 text-gray-700">
+          <li>
+            <a
+              href="https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-600 underline"
+            >
+              7599 Sayılı Kanun, 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.resmigazete.gov.tr/eskiler/2025/12/20251225-23.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-600 underline"
+            >
+              10769 Sayılı Cumhurbaşkanı Kararı, 25 Aralık 2025 tarihli ve 33118 sayılı Resmî Gazete
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.sgk.gov.tr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-600 underline"
+            >
+              Sosyal Güvenlik Kurumu (SGK) - 4447 Sayılı Kanun Geçici 10. Madde Teşvik Uygulaması
+            </a>
+          </li>
+        </ul>
       </section>
 
       {/* İLGİLİ YAZILAR */}
@@ -613,7 +678,7 @@ export default function BlogPage() {
       </section>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"6111 sayılı Kanun teşviki ile 06111 teşvik kodu aynı şey mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Halk arasında ve mevzuat yazışmalarında \"6111 sayılı Kanun teşviki\" olarak anılan uygulama, teknik olarak 4447 sayılı Kanun'un Geçici 10. maddesine dayanır ve SGK sisteminde 06111 kanun numarasıyla bildirilir."}},{"@type":"Question","name":"Teşvik süresi doldu, çalışan hâlâ işyerinde çalışıyor. Ne olur?","acceptedAnswer":{"@type":"Answer","text":"Süre tablosunda belirtilen ay sayısı (24-54 ay) dolduğunda teşvik kendiliğinden sona erer; çalışan işyerinde çalışmaya devam etse dahi o tarihten sonraki primler normal oranlar üzerinden bildirilir."}},{"@type":"Question","name":"Şu an çalışan personelim için geriye dönük başvuru yapabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"1 Mayıs 2021 sonrası dönemler için ilk kez geriye dönük yararlanma mümkün değildir. Teşvik, uygunluk şartlarının oluştuğu ayda zamanında beyan edilmelidir; bu nedenle mevcut personelinizin teşvike uygunluğunun önceden kontrol edilmesi önemlidir."}},{"@type":"Question","name":"31 Aralık 2026'dan sonra teşvik tamamen kalkacak mı?","acceptedAnswer":{"@type":"Answer","text":"Bugün itibarıyla geçerli son tarih 31 Aralık 2026. Cumhurbaşkanı'nın kanunla tanınan uzatma yetkisi bu tarihle sınırlı olduğundan, 2027 ve sonrası için uygulamanın sürmesi kanunda yeni bir düzenleme yapılmasına bağlı. Bunun çıkıp çıkmayacağı yıl sonuna doğru Resmî Gazete'den takip edilmelidir; ancak belirsizliğe güvenmek yerine mevcut kesin son tarihe göre planlama yapmak daha güvenlidir."}},{"@type":"Question","name":"Küçük bir işletme için bu teşvik gerçekten anlamlı bir tasarruf sağlar mı?","acceptedAnswer":{"@type":"Answer","text":"Asgari ücretli bir çalışan için aylık yaklaşık 7.000 TL civarında bir işveren primi tasarrufu, 24-54 aylık süre boyunca tek bir personel için dahi yüz binlerce TL'ye ulaşabilir. Birden fazla uygun profilde personel istihdam eden işletmelerde bu tutar katlanarak artar."}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"6111 sayılı Kanun teşviki ile 06111 teşvik kodu aynı şey mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Halk arasında ve mevzuat yazışmalarında \"6111 sayılı Kanun teşviki\" olarak anılan uygulama, teknik olarak 4447 sayılı Kanun'un Geçici 10. maddesine dayanır ve SGK sisteminde 06111 kanun numarasıyla bildirilir."}},{"@type":"Question","name":"Teşvik süresi doldu, çalışan hâlâ işyerinde çalışıyor. Ne olur?","acceptedAnswer":{"@type":"Answer","text":"Süre tablosunda belirtilen ay sayısı (24-54 ay) dolduğunda teşvik kendiliğinden sona erer; çalışan işyerinde çalışmaya devam etse dahi o tarihten sonraki primler normal oranlar üzerinden bildirilir."}},{"@type":"Question","name":"Şu an çalışan personelim için geriye dönük başvuru yapabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"1 Mayıs 2021 sonrası dönemler için ilk kez geriye dönük yararlanma mümkün değildir. Teşvik, uygunluk şartlarının oluştuğu ayda zamanında beyan edilmelidir; bu nedenle mevcut personelinizin teşvike uygunluğunun önceden kontrol edilmesi önemlidir."}},{"@type":"Question","name":"31 Aralık 2026'dan sonra teşvik tamamen kalkacak mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Daha önce geçerli olan 31 Aralık 2026 son tarihi, 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımlanan 7599 sayılı Kanun'un 3. maddesiyle 31 Aralık 2028'e uzatıldı. Cumhurbaşkanı'na da bu tarihi gerekirse 31 Aralık 2029'a kadar uzatma yetkisi tanındı. Yani teşvik 2026'da sona ermedi, 2028 sonuna kadar kapsama yeni personel alınabilir."}},{"@type":"Question","name":"Küçük bir işletme için bu teşvik gerçekten anlamlı bir tasarruf sağlar mı?","acceptedAnswer":{"@type":"Answer","text":"Asgari ücretli bir çalışan için aylık yaklaşık 7.000 TL civarında bir işveren primi tasarrufu, 24-54 aylık süre boyunca tek bir personel için dahi yüz binlerce TL'ye ulaşabilir. Birden fazla uygun profilde personel istihdam eden işletmelerde bu tutar katlanarak artar."}}]}) }}
       />
     </BlogLayout>
   );
