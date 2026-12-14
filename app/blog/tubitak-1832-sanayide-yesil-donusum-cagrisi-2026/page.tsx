@@ -5,7 +5,7 @@ import BlogLayout from "@/components/blog/BlogLayout";
 export const metadata: Metadata = {
   title: "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı 2026-3: Kimler Başvurabilir, Destek Nasıl Hibeye Dönüşür? | Koray Akdağ",
   description:
-    "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın 2026-3 dönemi 9 Kasım 2026'da açıldı, başvurular 4 Ocak 2027'ye kadar sürüyor. KOBİ ve büyük ölçekli şirketler için 55 milyon TL'ye varan bütçe üst sınırı, Yeşil Dönüşüm Göstergeleri, hibeye dönüşme mekanizması ve başvuru sürecine dair güncel rehber.",
+    "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın 2026-3 dönemi 9 Kasım 2026'da açıldı, başvurular 11 Ocak 2027'ye kadar sürüyor. KOBİ ve büyük ölçekli şirketler için 55 milyon TL'ye varan bütçe üst sınırı, Yeşil Dönüşüm Göstergeleri, hibeye dönüşme mekanizması ve başvuru sürecine dair güncel rehber.",
   keywords: [
     "TÜBİTAK 1832",
     "Sanayide Yeşil Dönüşüm Çağrısı",
@@ -34,13 +34,13 @@ export default function Tubitak1832Page() {
       coverImage="https://images.unsplash.com/photo-1786913507799-0ddbb3e7dbb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
       slug="tubitak-1832-sanayide-yesil-donusum-cagrisi-2026"
       programDurumu="acik"
-      sonBasvuruTarihi="4 Ocak 2027"
+      sonBasvuruTarihi="11 Ocak 2027"
       ctaHeading="TÜBİTAK 1832 Başvuru Dosyanızı Birlikte Hazırlayalım"
-      ctaText="Yeşil Dönüşüm Göstergelerinden hangisini hedefleyebileceğinizden proje bütçenizin ölçeğinize göre doğru kalemlere dağıtılmasına kadar, 4 Ocak 2027'ye kadar süren 2026-3 çağrısına yetişecek şekilde dosyanızı birlikte hazırlayabiliriz."
+      ctaText="Yeşil Dönüşüm Göstergelerinden hangisini hedefleyebileceğinizden proje bütçenizin ölçeğinize göre doğru kalemlere dağıtılmasına kadar, 11 Ocak 2027'ye kadar süren 2026-3 çağrısına yetişecek şekilde dosyanızı birlikte hazırlayabiliriz."
     >
       {/* GİRİŞ */}
       <p className="mb-2 text-sm font-semibold text-orange-600">
-        Güncelleme: 21 Kasım 2026. 2026-3 çağrısına göre yenilendi
+        Güncelleme: 14 Aralık 2026. TÜBİTAK&apos;ın revize çağrı duyurusuna göre son başvuru tarihi yenilendi
       </p>
       <p className="mb-8 text-lg leading-9 text-gray-700">
         Enerji, su veya atık maliyetlerini düşürecek bir Ar-Ge projesi
@@ -50,9 +50,10 @@ export default function Tubitak1832Page() {
         kredi olarak kullandırılıyor, proje sonunda ölçülebilir bir çevresel
         kazanım elde edildiğinde bu tutarın önemli bir kısmı hibeye
         dönüşüyor. TÜBİTAK, 9 Kasım 2026&apos;da <strong>2026-3
-        çağrısını</strong> açtı; başvurular 4 Ocak 2027&apos;ye kadar kabul
-        ediliyor. Bu yazıda programın işleyişini, güncel şartlarını ve
-        başvuru sürecini uçtan uca ele alıyoruz.
+        çağrısını</strong> açtı; revize edilen çağrı duyurusuna göre
+        başvurular artık 11 Ocak 2027&apos;ye kadar kabul ediliyor. Bu yazıda
+        programın işleyişini, güncel şartlarını ve başvuru sürecini uçtan uca
+        ele alıyoruz.
       </p>
 
       {/* KISA CEVAP KUTUSU */}
@@ -85,10 +86,10 @@ export default function Tubitak1832Page() {
             <strong>hibeye dönüşüyor.</strong>
           </li>
           <li>
-            ✔ 2026-3 döneminde başvurular <strong>9 Kasım 2026 - 4 Ocak
+            ✔ 2026-3 döneminde başvurular <strong>9 Kasım 2026 - 11 Ocak
             2027</strong> arasında kabul ediliyor; kuruluş bazlı ön kayıt en
-            geç <strong>30 Aralık 2026&apos;ya</strong>, nihai başvuru{" "}
-            <strong>4 Ocak 2027&apos;ye</strong> kadar tamamlanmalı.
+            geç <strong>7 Ocak 2027&apos;ye</strong>, nihai başvuru{" "}
+            <strong>11 Ocak 2027&apos;ye</strong> kadar tamamlanmalı.
           </li>
           <li>
             ✔ Başvurular PRODİS (eteydeb.tubitak.gov.tr) üzerinden elektronik
@@ -507,13 +508,14 @@ export default function Tubitak1832Page() {
         </h2>
         <div className="rounded-2xl border-l-4 border-green-500 bg-green-50 p-8">
           <h3 className="mb-3 text-2xl font-bold text-green-700">
-            🟢 Çağrı Açık: Son Başvuru 4 Ocak 2027
+            🟢 Çağrı Açık: Son Başvuru 11 Ocak 2027
           </h3>
           <p className="leading-8 text-gray-700">
             2026-3 döneminde başvurular 9 Kasım 2026&apos;dan bu yana kabul
-            ediliyor. Kuruluş bazlı ön kaydın en geç 30 Aralık 2026&apos;ya
-            kadar tamamlanmış olması, nihai başvurunun ise 4 Ocak 2027&apos;ye
-            kadar PRODİS üzerinden gönderilmiş olması gerekiyor. Ön kayıt
+            ediliyor. Kuruluş bazlı ön kaydın en geç 7 Ocak 2027&apos;ye
+            kadar tamamlanmış olması, nihai başvurunun ise 11 Ocak
+            2027&apos;ye kadar PRODİS üzerinden gönderilmiş olması gerekiyor.
+            Ön kayıt
             çağrı açılışının beklenmesine gerek olmadan hemen yapılabiliyor;
             TÜBİTAK, zaman kaybetmeden bu işlemin tamamlanmasını öneriyor.
           </p>
@@ -527,7 +529,7 @@ export default function Tubitak1832Page() {
           <div className="rounded-xl border p-6 text-center shadow-sm">
             <div className="mb-4 text-4xl">💻</div>
             <h3 className="text-lg font-bold">2. Kuruluş Bazlı Ön Kayıt</h3>
-            <p className="mt-2 text-sm text-gray-600">En geç 30 Aralık 2026&apos;ya kadar PRODİS üzerinden tamamlanır</p>
+            <p className="mt-2 text-sm text-gray-600">En geç 7 Ocak 2027&apos;ye kadar PRODİS üzerinden tamamlanır</p>
           </div>
           <div className="rounded-xl border p-6 text-center shadow-sm">
             <div className="mb-4 text-4xl">📝</div>
@@ -537,7 +539,7 @@ export default function Tubitak1832Page() {
           <div className="rounded-xl border p-6 text-center shadow-sm">
             <div className="mb-4 text-4xl">📤</div>
             <h3 className="text-lg font-bold">4. Nihai Başvuru</h3>
-            <p className="mt-2 text-sm text-gray-600">4 Ocak 2027&apos;ye kadar PRODİS üzerinden e-imzayla gönderilir</p>
+            <p className="mt-2 text-sm text-gray-600">11 Ocak 2027&apos;ye kadar PRODİS üzerinden e-imzayla gönderilir</p>
           </div>
           <div className="rounded-xl border p-6 text-center shadow-sm">
             <div className="mb-4 text-4xl">🔍</div>
@@ -560,18 +562,18 @@ export default function Tubitak1832Page() {
               </tr>
               <tr className="border-b">
                 <td className="p-4 font-semibold">Kuruluş Bazlı Ön Kayıt Son Tarihi</td>
-                <td className="p-4">30 Aralık 2026</td>
+                <td className="p-4">7 Ocak 2027</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-red-600">Nihai Başvuru (Çağrı Kapanışı)</td>
-                <td className="p-4 font-semibold text-red-600">4 Ocak 2027</td>
+                <td className="p-4 font-semibold text-red-600">11 Ocak 2027</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p className="mt-6 text-sm text-gray-500">
           Not: Sistem hatası nedeniyle çağrı süresi içinde başvuru
-          yapılamaması durumunda, en geç 11 Ocak 2027 mesai bitimine kadar
+          yapılamaması durumunda, en geç 18 Ocak 2027 mesai bitimine kadar
           TÜBİTAK&apos;a dilekçeyle başvurulabiliyor; bu tarihten sonra
           ulaşan dilekçeler değerlendirmeye alınmıyor.
         </p>
@@ -584,7 +586,7 @@ export default function Tubitak1832Page() {
         </h2>
         <div className="grid gap-6 md:grid-cols-2">
           <div className="rounded-xl border p-6 font-semibold shadow-sm text-gray-800">
-            ✅ Ön kayıt (30 Aralık) ile nihai başvuru (4 Ocak) tarihlerini birbirine karıştırmayın
+            ✅ Ön kayıt (7 Ocak) ile nihai başvuru (11 Ocak) tarihlerini birbirine karıştırmayın
           </div>
           <div className="rounded-xl border p-6 font-semibold shadow-sm text-gray-800">
             ✅ THS 8&apos;den başlayan, ticarileşmeye çok yakın projeler kapsam dışında kalıyor
@@ -678,8 +680,8 @@ export default function Tubitak1832Page() {
             </h3>
             <p className="leading-8 text-gray-700">
               Hayır, farklı tarihler. 2026-3 döneminde kuruluş bazlı ön
-              kayıt en geç 30 Aralık 2026&apos;ya kadar tamamlanmalı; asıl
-              proje önerisi ise 4 Ocak 2027&apos;ye kadar PRODİS üzerinden
+              kayıt en geç 7 Ocak 2027&apos;ye kadar tamamlanmalı; asıl
+              proje önerisi ise 11 Ocak 2027&apos;ye kadar PRODİS üzerinden
               nihai olarak gönderilmelidir.
             </p>
           </div>
@@ -737,7 +739,7 @@ export default function Tubitak1832Page() {
       <section className="mt-24 scroll-mt-24">
         <div className="rounded-2xl border-l-4 border-orange-500 bg-orange-50 p-8">
           <h3 className="mb-4 text-2xl font-bold text-[#071A2F]">
-            🤝 4 Ocak 2027&apos;ye Kadar Başvuru Dosyanızı Birlikte Hazırlayalım
+            🤝 11 Ocak 2027&apos;ye Kadar Başvuru Dosyanızı Birlikte Hazırlayalım
           </h3>
           <p className="leading-8 text-gray-700">
             Hangi Yeşil Dönüşüm Göstergesini hedefleyebileceğinizi, proje
@@ -772,7 +774,7 @@ export default function Tubitak1832Page() {
           olduğunda ortaya çıkıyor.
         </p>
         <p className="text-lg leading-9 text-gray-700">
-          2026-3 döneminde son başvuru tarihi olan 4 Ocak 2027&apos;ye
+          2026-3 döneminde son başvuru tarihi olan 11 Ocak 2027&apos;ye
           kadar hâlâ süre bulunsa da, kuruluş bazlı ön kaydın çağrı
           açılışının beklenmeden tamamlanabildiğini unutmadan, fizibilite
           raporunu ve ölçülebilir YDG hedefini netleştirme adımına vakit
@@ -811,7 +813,7 @@ export default function Tubitak1832Page() {
       </section>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"TÜBİTAK 1832 desteği tamamen hibe mi, yoksa geri ödemeli mi?","acceptedAnswer":{"@type":"Answer","text":"İkisinin karışımı. Destek önce faizsiz, geri ödemeli olarak kullandırılıyor. Proje tamamlandığında Yeşil Dönüşüm Göstergelerinden en az birinde hedefe ulaşıldığı doğrulanırsa, kullanılan tutarın bir kısmı hibeye dönüşüyor; kalan kısım faizsiz şekilde geri ödeniyor."}},{"@type":"Question","name":"Büyük ölçekli şirketler de 1832'ye başvurabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Program hem KOBİ hem de büyük ölçekli sermaye şirketlerine açık; ancak destek oranı ve bütçe üst sınırı ölçeğe göre farklılaşıyor. Büyük ölçekli şirketlerde oran %70, bütçe üst sınırı 55 milyon TL'dir."}},{"@type":"Question","name":"Ön kayıt ile nihai başvuru tarihi aynı gün mü?","acceptedAnswer":{"@type":"Answer","text":"Hayır, farklı tarihler. 2026-3 döneminde kuruluş bazlı ön kayıt en geç 30 Aralık 2026'ya kadar tamamlanmalı; asıl proje önerisi ise 4 Ocak 2027'ye kadar PRODİS üzerinden nihai olarak gönderilmelidir."}},{"@type":"Question","name":"Proje sonunda Yeşil Dönüşüm Göstergesi hedefine ulaşılamazsa ne olur?","acceptedAnswer":{"@type":"Answer","text":"Hedefe ulaşılamazsa hibeye dönüşüm gerçekleşmez ve kullanılan destek tutarının tamamı, TÜBİTAK'ın belirlediği geri ödeme takvimine göre faizsiz şekilde iade edilir. Bu nedenle başvuru aşamasında hedefin gerçekçi ve ölçülebilir belirlenmesi önem taşıyor."}},{"@type":"Question","name":"TÜBİTAK 1832 ile KOSGEB Yeşil Sanayi Destek Programı aynı program mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. İkisi de Türkiye Yeşil Sanayi Projesi kapsamında yürütülse de ayrı programlardır. 1832, TÜBİTAK üzerinden Ar-Ge/yenilik projelerini destekler; KOSGEB Yeşil Sanayi Destek Programı ise KOBİ'lerin çatı tipi güneş enerjisi veya döngüsel ekonomi yatırımlarını KBS üzerinden destekler."}},{"@type":"Question","name":"Bir başvuruya kaç kuruluş ortak olabilir?","acceptedAnswer":{"@type":"Answer","text":"Başvuru tek bir kuruluş tarafından yapılabileceği gibi, en fazla 3 kuruluşun bir araya geldiği bir ortaklık şeklinde de yapılabilir."}},{"@type":"Question","name":"Bir kuruluş kaç proje önerisiyle başvurabilir ve kullanılan destek sınırsız mı?","acceptedAnswer":{"@type":"Answer","text":"2026-3 döneminde bir kuruluş en fazla 2 proje önerisiyle başvurabiliyor. Ayrıca bir kuruluşun tüm 1832 çağrılarından toplamda alabileceği geri ödemeli destek, ölçeğine göre 500.000 ile 1.500.000 dolar arasında kümülatif bir üst sınıra tabi; önceki çağrılardan alınan destekler bu limitten düşülerek hesaplanıyor."}}]}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"TÜBİTAK 1832 desteği tamamen hibe mi, yoksa geri ödemeli mi?","acceptedAnswer":{"@type":"Answer","text":"İkisinin karışımı. Destek önce faizsiz, geri ödemeli olarak kullandırılıyor. Proje tamamlandığında Yeşil Dönüşüm Göstergelerinden en az birinde hedefe ulaşıldığı doğrulanırsa, kullanılan tutarın bir kısmı hibeye dönüşüyor; kalan kısım faizsiz şekilde geri ödeniyor."}},{"@type":"Question","name":"Büyük ölçekli şirketler de 1832'ye başvurabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Program hem KOBİ hem de büyük ölçekli sermaye şirketlerine açık; ancak destek oranı ve bütçe üst sınırı ölçeğe göre farklılaşıyor. Büyük ölçekli şirketlerde oran %70, bütçe üst sınırı 55 milyon TL'dir."}},{"@type":"Question","name":"Ön kayıt ile nihai başvuru tarihi aynı gün mü?","acceptedAnswer":{"@type":"Answer","text":"Hayır, farklı tarihler. 2026-3 döneminde kuruluş bazlı ön kayıt en geç 7 Ocak 2027'ye kadar tamamlanmalı; asıl proje önerisi ise 11 Ocak 2027'ye kadar PRODİS üzerinden nihai olarak gönderilmelidir."}},{"@type":"Question","name":"Proje sonunda Yeşil Dönüşüm Göstergesi hedefine ulaşılamazsa ne olur?","acceptedAnswer":{"@type":"Answer","text":"Hedefe ulaşılamazsa hibeye dönüşüm gerçekleşmez ve kullanılan destek tutarının tamamı, TÜBİTAK'ın belirlediği geri ödeme takvimine göre faizsiz şekilde iade edilir. Bu nedenle başvuru aşamasında hedefin gerçekçi ve ölçülebilir belirlenmesi önem taşıyor."}},{"@type":"Question","name":"TÜBİTAK 1832 ile KOSGEB Yeşil Sanayi Destek Programı aynı program mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. İkisi de Türkiye Yeşil Sanayi Projesi kapsamında yürütülse de ayrı programlardır. 1832, TÜBİTAK üzerinden Ar-Ge/yenilik projelerini destekler; KOSGEB Yeşil Sanayi Destek Programı ise KOBİ'lerin çatı tipi güneş enerjisi veya döngüsel ekonomi yatırımlarını KBS üzerinden destekler."}},{"@type":"Question","name":"Bir başvuruya kaç kuruluş ortak olabilir?","acceptedAnswer":{"@type":"Answer","text":"Başvuru tek bir kuruluş tarafından yapılabileceği gibi, en fazla 3 kuruluşun bir araya geldiği bir ortaklık şeklinde de yapılabilir."}},{"@type":"Question","name":"Bir kuruluş kaç proje önerisiyle başvurabilir ve kullanılan destek sınırsız mı?","acceptedAnswer":{"@type":"Answer","text":"2026-3 döneminde bir kuruluş en fazla 2 proje önerisiyle başvurabiliyor. Ayrıca bir kuruluşun tüm 1832 çağrılarından toplamda alabileceği geri ödemeli destek, ölçeğine göre 500.000 ile 1.500.000 dolar arasında kümülatif bir üst sınıra tabi; önceki çağrılardan alınan destekler bu limitten düşülerek hesaplanıyor."}}]}) }}
       />
     </BlogLayout>
   );

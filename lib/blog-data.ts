@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "ttk-idari-para-cezalari-2027-ticari-defter-hamiline-pay-senedi",
+    title: "Ticari Defterinizi Onaylatmayı Unutursanız Ne Olur? TTK'da 2027 İdari Para Cezaları Açıklandı",
+    excerpt: "Ticaret Bakanlığı'nın 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımladığı tebliğle, Türk Ticaret Kanunu'ndaki idari para cezaları 2027 için yüzde 27,83 artırıldı. Ticaret siciline tescil, ticaret unvanı, ticari defter tutma ve hamiline yazılı pay senedi bildirimi ihlallerinde 2027'de uygulanacak güncel tutarlar (en yüksek ceza 222.169 TL), kimlerin risk altında olduğu ve cezadan kaçınmak için yapılması gerekenlerle güncel rehber.",
+    category: "TİCARET HUKUKU • TTK İDARİ PARA CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1780246033063-b058393796a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "ihracatta-goturu-gider-indirimi-nedir-binde-5",
     title: "İhracatta Götürü Gider İndirimi Nedir? Belgesiz Giderlerinizi Hasılatın Binde 5'ine Kadar Nasıl Yazarsınız?",
     excerpt: "193 sayılı Gelir Vergisi Kanunu'nun 40/1 maddesi, ihracat ile yurt dışında inşaat, onarma, montaj, teknik hizmet ve taşımacılık yapan gelir ve kurumlar vergisi mükelleflerine, belgelendiremedikleri döviz giderlerini hasılatlarının binde 5'ine kadar götürü olarak gider yazma hakkı tanıyor. 194, 197 ve 233 Seri No'lu Gelir Vergisi Genel Tebliğlerine dayanan kapsam, hesaplama yöntemi, muhasebe kaydı ve ihraç kayıtlı teslimle sık karıştırılan noktalarla kapsamlı rehber.",
@@ -1281,7 +1290,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: "tubitak-1832-sanayide-yesil-donusum-cagrisi-2026",
     title: "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı 2026-3: Kimler Başvurabilir, Destek Nasıl Hibeye Dönüşür?",
-    excerpt: "Dünya Bankası finansmanlı Türkiye Yeşil Sanayi Projesi kapsamında yürütülen TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın 2026-3 dönemi 9 Kasım 2026'da açıldı, başvurular 4 Ocak 2027'ye kadar sürüyor. KOBİ ve büyük ölçekli şirketler için 55 milyon TL'ye varan bütçe üst sınırı, Yeşil Dönüşüm Göstergeleri ve geri ödemeli desteğin hibeye dönüşme mekanizmasıyla güncel rehber.",
+    excerpt: "Dünya Bankası finansmanlı Türkiye Yeşil Sanayi Projesi kapsamında yürütülen TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın 2026-3 dönemi 9 Kasım 2026'da açıldı, başvurular 11 Ocak 2027'ye kadar sürüyor. KOBİ ve büyük ölçekli şirketler için 55 milyon TL'ye varan bütçe üst sınırı, Yeşil Dönüşüm Göstergeleri ve geri ödemeli desteğin hibeye dönüşme mekanizmasıyla güncel rehber.",
     category: "TÜBİTAK • YEŞİL DÖNÜŞÜM • 2026",
     date: "Kasım 2026",
     readTime: "13 Dakika",
