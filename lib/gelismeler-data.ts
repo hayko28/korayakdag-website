@@ -3312,6 +3312,47 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Endeksin 32 aydır 50 eşiğinin altında kalması, imalat sektöründeki daralmanın artık geçici değil yapısal bir eğilim olarak görüldüğünü gösteriyor. İmalat KOBİ'lerine 2027 üretim ve stok planlarını yalnızca kendi sipariş defterlerine değil bu sektörel eğilime de bakarak gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "3 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-14",
+    baslik:
+      "TÜİK: Kasım 2026'da yurt içi üretici fiyatları yıllık yüzde 28'e çıktı",
+    ozet:
+      "Türkiye İstatistik Kurumu'nun 3 Aralık 2026'da açıkladığı verilere göre Yurt İçi Üretici Fiyat Endeksi (Yİ-ÜFE) kasımda bir önceki aya göre yüzde 1,31, yıllık bazda ise yüzde 28,00 arttı. İmalat sanayinde yıllık artış yüzde 29,14 olarak ölçülürken, madencilik ve taş ocakçılığında yüzde 3,55'lik aylık artışla sektörler arasında en yüksek aylık yükseliş gerçekleşti. Aynı dönemde TÜFE yıllık yüzde 30,08 artmıştı; üretici ve tüketici fiyatları arasındaki fark son aylarda daralmaya devam ediyor.",
+    kaynakUrl:
+      "https://www.sbb.gov.tr/2026-yili-kasim-ayi-tuketici-ve-uretici-fiyat-gelismeleri-aciklandi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Üretici fiyatlarındaki yıllık yüzde 28'lik artışın tüketici enflasyonunun bir miktar altında kalması, maliyet artışlarının henüz satış fiyatlarına tam yansımadığına işaret edebilir. İmalat sanayinde faaliyet gösteren işletmelere, girdi maliyetlerindeki bu artışı 2027 fiyatlandırma ve bütçe planlarına yansıtıp yansıtmadıklarını gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "3 Aralık 2026",
+    eklendiTarihi: "2026-12-14",
+    baslik:
+      "Ticaret Bakanlığı, Ege Üniversitesi ve Ege İhracatçı Birlikleri İzmir'de İhracat Akademisi için protokol imzaladı",
+    ozet:
+      "Ticaret Bakanı Ömer Bolat'ın 3 Aralık 2026'da İzmir İktisat Kongre Merkezi'nde katıldığı törende Ticaret Bakanlığı İhracat Genel Müdürlüğü, Ege Üniversitesi ve Ege İhracatçı Birlikleri arasında İhracat Akademisi'nin Ege Üniversitesi bünyesinde kurulmasına ilişkin protokol imzalandı. Bolat, Ticaret Bakanlığı ile YÖK arasındaki iş birliği protokolü çerçevesinde bugüne kadar 12 ilde ve 15 üniversitede İhracat Akademisi çalışmalarının başladığını, toplam mezun sayısının 1.663'e ulaştığını açıkladı.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-izmirde-ihracat-akademisi-protokol-imza-torenine-katildi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: İhracat Akademisi gibi programlar, ihracata yeni başlayan ya da ihracatını büyütmek isteyen işletmelerin en çok zorlandığı konulardan biri olan nitelikli dış ticaret personeli ihtiyacına kısmen çözüm olabilir. Ege bölgesinde faaliyet gösteren işletmelere, programın başvuru ve eğitim takvimini üniversite ya da ihracatçı birliği üzerinden doğrudan teyit etmelerini öneririm.",
+  },
+  {
+    kurum: "KVKK",
+    tarih: "9 Aralık 2026",
+    eklendiTarihi: "2026-12-14",
+    baslik:
+      "KVKK, aralarında LG Electronics, Deichmann ve Media Markt Türkiye'nin de bulunduğu çok sayıda şirketin veri ihlali bildirimini yayımladı",
+    ozet:
+      "Kişisel Verileri Koruma Kurumu'nun resmi internet sitesinde 9 Aralık 2026 tarihinde LG Electronics, Volt Lines Akıllı Ulaşım Teknolojileri, Deichmann Ayakkabıcılık, Media Markt Turkey Ticaret, Veriban Elektronik Veri İşleme ve B.Braun Medikal gibi farklı sektörlerden çok sayıda veri sorumlusuna ait veri ihlali bildirimi aynı anda kamuoyuna duyuruldu. Bildirimlerde ihlallerin büyük kısmının üçüncü taraf yazılım veya sunucu altyapıları üzerinden gerçekleştiği belirtiliyor, Kurul incelemelerin sürdüğünü açıkladı.",
+    kaynakUrl: "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Aynı gün içinde onu aşkın farklı sektörden şirketin veri ihlali bildiriminin birden yayımlanması, bu tür saldırıların tek bir şirkete özgü olmadığını, çoğu zaman paylaşılan üçüncü taraf yazılım veya altyapı sağlayıcılardan kaynaklanabildiğini gösteriyor. Müşteri verisi işleyen işletmelere, kendi tedarikçi ve entegrasyon zincirlerindeki üçüncü taraf yazılımların güvenlik durumunu da düzenli olarak gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
