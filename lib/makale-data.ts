@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "yapay-zekada-kobi-ile-buyuk-sirket-arasindaki-ucurum",
+    title:
+      "TÜİK'in 2026 Verisi Gösterdi: Yapay Zekâda KOBİ ile Büyük Şirket Arasındaki Fark Neden Büyüyor?",
+    excerpt:
+      "TÜİK'in Aralık 2026 bültenine göre yapay zekâ kullanan girişim oranı beş yılda yüzde 2,7'den yüzde 14'e çıktı; ama küçük işletme (yüzde 12,8) ile büyük şirket (yüzde 37,1) arasındaki fark aynı dönemde 7,3 puandan 24,3 puana yükseldi. Herkes aynı yöne koşuyor, ama aradaki mesafe kapanmak yerine büyüyor.",
+    tag: "Strateji",
+    date: "14 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "due-diligence-surecinde-markanin-gercek-sahibi-sorunu",
     title:
       "Bir Şirketi Satın Almadan Önce, Kullandığı Markanın Gerçekten Kime Ait Olduğu Nasıl Anlaşılır?",
