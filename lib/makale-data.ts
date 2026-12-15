@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "asgari-ucretin-isverene-gercek-maliyeti",
+    title:
+      "2027 Asgari Ücreti Konuşulurken: İşveren İçin Asıl Rakam Net Ücret mi, Toplam Maliyet mi?",
+    excerpt:
+      "Asgari Ücret Tespit Komisyonu'nun 2027 yılı için ikinci toplantısı 15 Aralık 2026'da yapılırken, 2026 verileri işveren için asıl kör noktayı gösteriyor: çalışanın eline geçen net 28.075,50 TL ile işverenin SGK primi dahil fiilen ödediği 40.874,63 TL arasında yüzde 45,6'lık bir fark var; imalatta uygulanan 5 puanlık SGK teşviki bu farkı yüzde 39,7'ye indirebiliyor.",
+    tag: "Hukuk ve Vergi",
+    date: "15 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "yapay-zekada-kobi-ile-buyuk-sirket-arasindaki-ucurum",
     title:
       "TÜİK'in 2026 Verisi Gösterdi: Yapay Zekâda KOBİ ile Büyük Şirket Arasındaki Fark Neden Büyüyor?",
