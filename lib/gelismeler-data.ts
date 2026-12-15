@@ -3353,6 +3353,46 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Aynı gün içinde onu aşkın farklı sektörden şirketin veri ihlali bildiriminin birden yayımlanması, bu tür saldırıların tek bir şirkete özgü olmadığını, çoğu zaman paylaşılan üçüncü taraf yazılım veya altyapı sağlayıcılardan kaynaklanabildiğini gösteriyor. Müşteri verisi işleyen işletmelere, kendi tedarikçi ve entegrasyon zincirlerindeki üçüncü taraf yazılımların güvenlik durumunu da düzenli olarak gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "23 Kasım 2026",
+    eklendiTarihi: "2026-12-15",
+    baslik:
+      "Sanayi ve Teknoloji Bakanlığı, sanayi uygulamaları için insansı robot geliştirme çağrısını başvuruya açtı",
+    ozet:
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın 23 Kasım 2026'da duyurduğu Sanayi Uygulamaları İçin İnsansı Robot Geliştirme Çağrısı'yla, yapay zekâ destekli insansı robot geliştiren firmalara proje bütçesinin yüzde 50'si oranında hibe desteği sağlanacak. Başvurular rip.sanayi.gov.tr üzerinden 31 Aralık 2026'ya kadar alınıyor; çağrı, robot teknolojisindeki kritik bileşenlerde dışa bağımlılığı azaltmayı hedefliyor.",
+    kaynakUrl: "https://www.milliyet.com.tr/haber/7706146/",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Bu çağrı büyük ölçekli bir Ar-Ge yatırımı ve en az iki ortaklı bir proje yapısı gerektiriyor, bu yüzden her ölçekte işletme için uygun değil. Robot teknolojisi veya endüstriyel otomasyon alanında proje geliştiren firmalara, son başvuru tarihi yaklaşırken başvuru portalı üzerinden şartları ve bütçe kalemlerini detaylıca incelemelerini öneririm.",
+  },
+  {
+    kurum: "TOBB",
+    tarih: "20 Kasım 2026 (Ekim 2026 verileri)",
+    eklendiTarihi: "2026-12-15",
+    baslik:
+      "TOBB: Ekimde kurulan şirket sayısı yıllık yüzde 13,8 azaldı, kapanan şirket sayısı aylık yüzde 17 arttı",
+    ozet:
+      "TOBB'un 20 Kasım 2026'da açıkladığı verilere göre ekim ayında 9.056 şirket kuruldu; bu, geçen yılın aynı ayına göre yüzde 13,8'lik bir azalışa işaret ediyor. Kapanan şirket sayısı ise eylüle göre yüzde 17 artarak 2.589'a çıktı. Ocak-Ekim döneminde kümülatif olarak kurulan şirket sayısı yüzde 3,2 artarken kapanan şirket sayısı yüzde 1,8 azaldı; en fazla kuruluş ve kapanış toptan ve perakende ticaret sektöründe yaşandı.",
+    kaynakUrl:
+      "https://www.karar.com/guncel-haberler/tobb-ekimde-kapanan-sirket-sayisi-yuzde-17-artti-2085254",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Kümülatif tabloda kuruluş sayısı artıyor görünse de ekim ayının kendisinde hem kuruluş düşmüş hem kapanış hızlanmış. Yeni kurulan ya da büyüme aşamasındaki şirketlere, kendi sektöründeki bu tür aylık dalgalanmaları tek bir aya bakarak değil birkaç aylık seyri birlikte değerlendirerek yorumlamalarını öneririm.",
+  },
+  {
+    kurum: "TÜİK",
+    tarih: "10 Aralık 2026 (Ekim 2026 verileri)",
+    eklendiTarihi: "2026-12-15",
+    baslik: "TÜİK: Sanayi üretimi Ekim'de yıllık yüzde 2,6 arttı, aylık yüzde 0,5 geriledi",
+    ozet:
+      "TÜİK'in 10 Aralık 2026'da açıkladığı Sanayi Üretim Endeksi'ne göre ekim ayında toplam sanayi üretimi bir önceki yılın aynı ayına göre yüzde 2,6 artarken, eylüle göre yüzde 0,5 geriledi. İmalat sanayi yıllık yüzde 2,9, elektrik-gaz-buhar üretimi yüzde 3,2 artış gösterirken, madencilik ve taş ocakçılığı hem yıllık yüzde 2,7 hem aylık yüzde 3,3 ile geriledi.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/12/10/sanayi-uretimi-ekimde-yillik-artti-aylik-geriledi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yıllık artışın bir önceki aya göre ivme kaybetmesi, imalat sanayi dışındaki madencilik gibi kalemlerdeki zayıflamadan kaynaklanıyor. İmalat ağırlıklı işletmelere, 2027 üretim ve bütçe planlarını hazırlarken bu ayrışmayı alt sektör bazında değerlendirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
