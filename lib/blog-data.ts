@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "teknoloji-hamlesi-programi-elektronik-makine-yapay-zeka-cagrisi-2027",
+    title: "Teknoloji Hamlesi Programı'nda Yeni Çağrı: Elektronik, Makine ve Yapay Zekâda 781 Ürüne Yatırım Desteği Nasıl Alınır?",
+    excerpt: "Sanayi ve Teknoloji Bakanlığı, 10 Aralık 2026'da Teknoloji Hamlesi Programı (eski adıyla Teknoloji Odaklı Sanayi Hamlesi) kapsamında Elektronik, Makine ve Yapay Zeka Teknolojileri Çağrısı'nı açtı. 192 teknoloji alanında 781 ürüne yönelik yatırım projeleri için kimlerin başvurabileceği, TÜBİTAK 1511 Ar-Ge desteği (KOBİ'de %75, büyükte %60), KOSGEB ve Yatırım Teşvik Sistemi bileşenleri, başvuru süreci ve 12 Şubat 2027 takvimiyle güncel rehber.",
+    category: "SANAYİ VE TEKNOLOJİ BAKANLIĞI • TEKNOLOJİ HAMLESİ PROGRAMI • 2027",
+    date: "Aralık 2026",
+    readTime: "13 Dakika",
+    image: "https://images.unsplash.com/photo-1716191299980-a6e8827ba10b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "ttk-idari-para-cezalari-2027-ticari-defter-hamiline-pay-senedi",
     title: "Ticari Defterinizi Onaylatmayı Unutursanız Ne Olur? TTK'da 2027 İdari Para Cezaları Açıklandı",
     excerpt: "Ticaret Bakanlığı'nın 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımladığı tebliğle, Türk Ticaret Kanunu'ndaki idari para cezaları 2027 için yüzde 27,83 artırıldı. Ticaret siciline tescil, ticaret unvanı, ticari defter tutma ve hamiline yazılı pay senedi bildirimi ihlallerinde 2027'de uygulanacak güncel tutarlar (en yüksek ceza 222.169 TL), kimlerin risk altında olduğu ve cezadan kaçınmak için yapılması gerekenlerle güncel rehber.",
