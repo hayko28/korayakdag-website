@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "zararli-vergi-uygulamalari-ulkeler-listesi-bahamalar-curacao-stopaj-2027",
+    title: "Bahamalar veya Curaçao'ya Ödeme Yapıyorsanız Dikkat: 2027'de Stopaj Oranı Neden %30'a Çıkıyor?",
+    excerpt: "9 Aralık 2026 tarihli ve 12107 sayılı Cumhurbaşkanı Kararı, GVK'nın 94/2 ve KVK'nın 30/7 maddeleri kanunda yaklaşık yirmi yıldır dururken ilk kez bir ülke listesi belirledi: Bahamalar ve Curaçao. 1 Ocak 2027'den itibaren bu ülkelerde yerleşik kişi ve kurumlara yapılan ödemelerin büyük bölümü %30 stopaja, emsaline uygun mal ve iştirak hissesi alımı ise %0 orana tabi olacak. Kapsam, istisnalar ve şirketlerin yapması gerekenlerle resmî Karar metnine dayanan güncel rehber.",
+    category: "VERGİ DANIŞMANLIĞI • ZARARLI VERGİ UYGULAMALARI STOPAJI • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1768190691654-09c492f220f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "teknoloji-hamlesi-programi-elektronik-makine-yapay-zeka-cagrisi-2027",
     title: "Teknoloji Hamlesi Programı'nda Yeni Çağrı: Elektronik, Makine ve Yapay Zekâda 781 Ürüne Yatırım Desteği Nasıl Alınır?",
     excerpt: "Sanayi ve Teknoloji Bakanlığı, 10 Aralık 2026'da Teknoloji Hamlesi Programı (eski adıyla Teknoloji Odaklı Sanayi Hamlesi) kapsamında Elektronik, Makine ve Yapay Zeka Teknolojileri Çağrısı'nı açtı. 192 teknoloji alanında 781 ürüne yönelik yatırım projeleri için kimlerin başvurabileceği, TÜBİTAK 1511 Ar-Ge desteği (KOBİ'de %75, büyükte %60), KOSGEB ve Yatırım Teşvik Sistemi bileşenleri, başvuru süreci ve 12 Şubat 2027 takvimiyle güncel rehber.",
