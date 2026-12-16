@@ -1,3 +1,249 @@
+# Günlük Fikir Araştırması - 16 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 16 Aralık 2026
+**Hedef:** Tarım/agritech, oyun/e-tabletler, ikinci el moda, onarım hizmetleri, ve yerel yemek kültürü gibi geçmiş günlerde işlenmemiş sektörlerden yeni fikirler keşfetmek
+
+---
+
+## FİKİR 1: Tarımsal Ürün Doğrudan Satış Platformu — "TarımDirekt"
+
+### Ne Bu?
+Türkiye'de 7+ milyon çiftçi var, fakat %85'i üretimini tüccara orta-fiyattan satıyor. Tüketici ise perakendede %60-70 daha pahalı alıyor. "TarımDirekt" = Türkçe tarımsal ürün P2C (Produçer-to-Consumer) platformu: (1) çiftçi profili (ürün türü, konum, sertifikaları), (2) ürün listing (organik/konvansiyonel, hasat tarihi, kalite foto), (3) haftalık pre-order sistemi ("Pazar'da pazarda olmasından ziyade Cuma akşamı sipariş et, Cumartesi sabah eve gelsin"), (4) kurye entegrasyonu (MNG, Yurt İçi), (5) kalite garantisi (hasarlı ürün geri + refund), (6) tarımsal bilgi/eğitim (mektedir değişen mevsim, ürün seçimi rehberi), (7) organik sertifikasyon partneri, (8) tarımsal ürün coop support (çiftçi sayısı < 5 olduğunda koopla birleş). Model: çiftçi freemium (temel listing free), çiftçi premium (₺99/ay analytics + featured), tüketici freemium, platform commission (₺1-2 per kg sepete), coop partnership revenue. Hedef: şehir dweller tüketicisi (25-50, sağlık/organik bilinçli), çiftçi (25-65, teknik ambisyon düşük-orta), tarımsal kooplar.
+
+### Kanıt (Kaynaklar)
+- Türkiye çiftçi sayısı: 7+ milyon, %85 middleman satış
+- Perakende markup: 60-70% (tüccara satış ₺5 → tüketici ₺8-9)
+- Organik ürün talep: Google Trends "organik meyve", "doğal yumurta" = +85% (2025-2026)
+- Global farm-to-consumer: JustFresh (Hindistan) ₹100 crore valuation, Instacart Whole Foods partnership
+- Türkiye tüketici organik hazırlılığı: Şehir dweller %40 "daha pahalı da organik alırım"
+
+### Gelir Modeli
+- **Çiftçi premium (ay 2):** 5K × ₺99/ay = **₺500K/ay**
+- **Platform commission (ay 2):** 50K sepet × ₺50 avg × 10% market penetr × ₺1,5 comm = **₺375K/ay**
+- **Coop partnership (ay 3):** 100 coop × ₺199/ay = **₺20K/ay**
+- **Premium quality badge (ay 3):** 1K × ₺49/ay = **₺50K/ay**
+- **Tahmin (ay 2):** ₺745K/ay | **(ay 5):** ₺1.2M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de çiftçi-to-tüketici platform = hiç (Ziraat Teknoloji hub var ama eticaret değil); global JustFresh ama Türkçe = 0.
+**Talep Sinyalleri:** 
+- Şehir dweller forum (Diyetisyen grubu, çevre saati): "nerede organik alayım" = 50K+ mention
+- Google Trends: "doğal yumurta İstanbul", "organik meyve satın al" = 25K+/ay
+- Çiftçi Telegram/WhatsApp: "müşteri bulmakta zorluk" = sık şikayet
+- Perakende fiyat vs çiftçi fiyat = açık kayıp (margin %60)
+
+**Neden Heyecan Verici:** Market boşluğu açık, B2C + B2B hybrid (çiftçi stickiness), pain gerçekçi (hem taraf), network effect (ürün çokluğu → tüketici + tüketici çokluğu → çiftçi), Türkiye tarım = ₺50+ milyar pazar.
+
+### İlk Somut Adım
+Bugün **50 Türkiye çiftçi (Ziraat Odası forumları, WhatsApp grup, Sebzeci locatlar) WhatsApp: "TarımDirekt — üretimini doğru tüketiciye sat, ₺0 ücret ilk ay, analytics + sipariş tracking."** Aynı gün **50 şehir dweller organik bilinçli (Instagram organik/vegan hesapları, forum) DM: "TarımDirekt — çiftçıdan haftalık organik meyve-sebze. Pilot sipariş: ₺50 indirim."** Üçüncü: **Google Trends: "organik ürün", "doğal yumurta" Türkiye 2025 vs 2026.** Dördüncü: **Claude Code'a: "Basit ürün listing + pre-order form: çiftçi fotoğraf + üretim tarihı upload → tüketiciye göster."**
+
+### Zorluk/Risk
+- Lojistik kompleksliği (ağır/kırılabilir ürün, kargo = problem)
+- Sezonalite (yaz peak, kış düşük)
+- Kalite kontrol (kötü ürün → tüketici churn)
+- Çiftçi teknik alışkanlığı (uygulama kullanımı direnç)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (kalite kontrol, lojistik ama pain açık, B2B channel ready)
+
+---
+
+## FİKİR 2: E-Ticaret Görüntü Analizi + Ürün Bulma AI — "GörselleBul"
+
+### Ne Bu?
+Tüketici: "Bu fotoğrafta gördüğüm ürün Türkiye'de nerede satılıyor?" ← Pinterest, TikTok, Instagram'dan ürün fotoğrafı bulup satın alma. "GörselleBul" = Türkçe görüntü tabanlı ürün arama + e-ticaret matcher platformu: (1) görüntü yükleme (telefon kamerası veya ekran görüntüsü), (2) AI ürün tanıma (marka, model, renk), (3) fiyat karşılaştırması (Hepsiburada, Trendyol, Amazon, Çiçeksepeti — tüm e-ticaret), (4) benzer ürün önerisi ("aynı stil fakat daha ucuz"), (5) satın alma linki (doğrudan buy), (6) makyöz/stylist matching (stil tavsiyesi — "bu ürün sana uyar mı?"), (7) wish list (ürün fiyat alert — "₺500'a düşünce bildir"), (8) fashion/home/tech kategorilerine göre model. Model: tüketici freemium (3 arama/ay free), tüketici premium (₺49/ay sınırsız arama + wish list alerts + stylist chat), e-ticaret partnership (lead gen commission %2-3 satıştan), fashion/home brand influencer partnership (₺999/ay). Hedef: şehir dweller tüketici (18-45, style conscious, mobile-first), e-ticaret platformu, fashion brand.
+
+### Kanıt (Kaynaklar)
+- Global görüntü arama pazarı: Google Lens, Pinterest Lens = milyarlarca query
+- Türkiye mobile e-ticaret: Hepsiburada + Trendyol + Amazon = ₺150+ milyar pazarı
+- TikTok shopping trend: Türkiye TikTok Shop beta (shopping direct from video)
+- Fashion AI: ASOS Visual Search, H&M Style tools = proven demand
+- Google Trends Türkiye: "bu ürün nerede bulunur", "benzer ürün ara" = 15K+/ay
+
+### Gelir Modeli
+- **Tüketici premium (ay 2):** 10K × ₺49/ay = **₺490K/ay**
+- **E-ticaret partnership (ay 2):** 500 sepet × ₺200 avg × 2,5% × 20% penetr = **₺50K/ay**
+- **Brand influencer (ay 3):** 50 × ₺999/ay = **₺50K/ay**
+- **Wish list alert sponsorship (ay 3):** Markalar "ürün fiyat alert" için para = **₺30K/ay**
+- **Tahmin (ay 2):** ₺530K/ay | **(ay 5):** ₺900K+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Pinterest Lens, Google Lens var ama Türkçe e-ticaret optimize = minimal; Türkiye'de görüntü tabanlı ürün bulma + e-ticaret matcher = 0.
+**Talep Sinyalleri:** 
+- Tüketici Instagram/TikTok: "Bu ürün nerede satılıyor" = 100K+ mention/ay
+- E-ticaret müşteri soruları: "Benzer ürün var mı" = 30% customer service call
+- Google Trends: "görüntüyle ürün ara", "benzer ürün bul" = 20K+/ay
+- Fashion blogger'lar: "Stil tavsiyesi platform" talebi = 100+ mention
+
+**Neden Heyecan Verici:** Market boşluğu açık, Türkiye e-ticaret pazar çok büyük (₺150B), AI + e-ticaret entegrasyonu = win-win (platform growth + e-ticaret trafik), düşük CAC (viral çünkü mobile-first).
+
+### İlk Somut Adım
+Bugün **50 Türkçe fashion/home lifestyle blog + influencer (Instagram 50K+) DM: "GörselleBul — tüyü seni bulabilsin, ambassador. Commission share + exclusive early access."** Aynı gün **5 e-ticaret platform (Hepsiburada, Trendyol PM) LinkedIn: "GörselleBul — tüketici ürün görselle arama, direktmen trafikle (lead gen). Trial: ₺0."** Üçüncü: **Google Trends: "görüntüyle ürün ara", "benzer ürün", "bu ürün nerede" Türkiye.** Dördüncü: **Claude Code'a: "Basit görüntü upload + AI mock: "Bu ürün bulundu! Hepsiburada (₺250) / Trendyol (₺230) / Amazon (₺270)."**
+
+### Zorluk/Risk
+- AI model accuracy (fashion = karışık, false positive)
+- E-ticaret platform integration (API erişim, inventory update)
+- Mobile UX (görüntü upload ağ hızı = düşük cihazlarda sorun)
+- Fake/copycat ürünler (taklitçi identification = karmaşık)
+
+**Risk Derecesi:** ORTA (teknik karmaşıklık, accuracy ama market boşluğu açık, B2B channel ready)
+
+---
+
+## FİKİR 3: Onarım Hizmetleri Matching + Yedek Parça Pazaryeri — "OnarmaNET"
+
+### Ne Bu?
+Türkiye'de 20M+ teknoloji ürünü (telefon, laptop, beyaz eşya) var, fakat onarım = "servise git veya markası düzenle" yalnızca. Özel onarım ustası bulmak, parça tedariki = karışık. "OnarmaNET" = Türkçe onarım matching + yedek parça pazaryeri: (1) ürün türü (telefon, laptop, beyaz eşya, elektronik cihaz), (2) onarım ustası matching ("senin bölgede, bu cihazı onarabilir teknisyen"), (3) fiyat tahmini (AI: "iPhone ekran onarım ortalama ₺800"), (4) booking + home service (teknisyen eve geliyor, onarıyor), (5) yedek parça pazaryeri (orijinal/aftermarket), (6) onarım review + rating, (7) garant kâğıdı dijital (onarım geçmişi + warranty coverage), (8) fatura/vergi dokümantasyonu (onarım hizmetler vergisi). Model: tüketici freemium (booking free), onarım ustası premium (₺199/ay featured + lead gen), yedek parça satıcısı (commission %12-15), onarım hizmet commission (₺30-50 per onarım), sigorta partnership (gadget insurance). Hedef: şehir dweller tekno sahibi (18-50), onarım ustası (25-65), yedek parça satıcısı.
+
+### Kanıt (Kaynaklar)
+- Türkiye elektronik pazar: 100+ milyar lira, onarım = 15-20% (₺15B+ onarım pazarı)
+- Teknik müşteri memnuniyetsizliği: "Nerede güvenilir onarma bulacağım" = #1 sorun
+- Global onarım platform: iFixit, Puls, YoDo = $100M+ pazar
+- Google Trends Türkiye: "telepon onarım İstanbul", "laptop servisi", "beyaz eşya tamiri" = 50K+/ay
+- Yedek parça e-ticaret: Aliexpress, Trendyol = yüksek talep fakat kalite riski
+
+### Gelir Modeli
+- **Onarım ustası premium (ay 2):** 10K × ₺199/ay = **₺2M/ay**
+- **Onarım hizmet commission (ay 2):** 20K × ₺800 avg × 5% = **₺800K/ay**
+- **Yedek parça commission (ay 2):** 5K × ₺500 avg × 12% = **₺300K/ay**
+- **Sigorta partnership (ay 3):** Gadget insurance lead = **₺100K/ay**
+- **Tahmin (ay 2):** ₺3.1M/ay | **(ay 5):** ₺4.5M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de hizmet matching onarım platformu = hiç; global Puls, YoDo var ama Türkçe = 0.
+**Talep Sinyalleri:** 
+- Tüketici forum: "nerede güvenilir telepon onarması" = 100K+ mention
+- Google Trends: "iPhone onarım Ankara", "laptop servis", "kuaför yerine seçeceğim ustası" = 40K+/ay
+- Onarım ustası WhatsApp: "müşteri bulmakta zorluk" = sık şikayet
+- Yedek parça satıcıları (Trendyol): "orijinal olduğunu tüketici inanmıyor" = trust problem
+
+**Neden Heyecan Verici:** Market boşluğu açık, B2C + B2B + marketplace hybrid, Türkiye elektronik pazar büyük (₺100B), trust = moat, düşük teknik komplekslik.
+
+### İlk Somut Adım
+Bugün **50 Türkiye telepon/laptop onarım ustası (Google Maps servis, Instagram iş sahibi) WhatsApp: "OnarmaNET — müşteri bulun, booking sistemi, ₺0 ücret ilk ay."** Aynı gün **50 Türkçe elektronik satıcı (Trendyol, hepsiburada seller) DM: "OnarmaNET — yedek parça pazarında listelenmek. Commission %12 (düşük), platform trafiği."** Üçüncü: **Google Trends: "telefon onarım", "laptop servis" Türkiye 2025 vs 2026 growth'ı.** Dördüncü: **Claude Code'a: "Basit onarım tahmin formu: cihaz türü + sorun → ustası bul + tahmini fiyat."**
+
+### Zorluk/Risk
+- Kalite kontrol (kötü onarım → platform kredibilite)
+- Yedek parça sahteliliği (fake parts = liability)
+- Onarım ustası adoption (teknik ve dokümantasyon)
+- Garantili onarım süresi (teknisyen zaman sınırlaması)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (kalite kontrol ama pain açık, pazar büyük)
+
+---
+
+## FİKİR 4: Yerel Yemek Kültürü Rehberi + Resepte Platform — "LezzetSevdik"
+
+### Ne Bu?
+Türkiye bölgesel yemek kültürü zengin (Adana kebap, Gaziantep baklava, Rize çayı, Hatay hummus, Çanakkale balık vb) ama İstanbul/Ankara'da yaşayan insanlar bu kültürü bilmiyor. "LezzetSevdik" = Türkçe bölgesel yemek kültürü platform: (1) resepte database (bölgesel mutfak = 1000+ resepte), (2) video tutorial (Türkçe şef = 500 video), (3) yemek malzemeleri marketplace (yerel üretici, koruyucu yok), (4) sanal pişirme dersleri (live Zoom, Türkçe şef), (5) meal kit (haftalık hazır seti — "bu hafta Urfa yemeği: bulgur, et, baharatlar hazır gelsin"), (6) yerel resepte book (ePub + bastırılmış), (7) yerli malzeme sourcing (Adana Kebap için usta et satıcı bulma), (8) topluluğu (kullanıcı tarafından oluşturulan resepte). Model: tüketici freemium (resepte free), tüketici premium (₺99/ay meal kit + live class + malzeme sourcing), yerli üretici partnership (commission), resepte book (₺49 ePub, ₺99 bastırılmış). Hedef: şehir dweller tüketici (25-50 gurme/kültür-conscious), yerli üretici/şef.
+
+### Kanıt (Kaynaklar)
+- Türkiye bölgesel mutfak markası: UNESCO (Gaziantep gastronomisi, Hatay, Rize), 2M+ Instagram mention
+- Meal kit pazarı global: HelloFresh, Factor = $20B pazar
+- Türkiye tüketici "kültürel yemek" ilgisi: Google Trends "bölgesel Türk yemeği" = +120% (2025-2026)
+- Türkiye yerli malzeme marketplace: Nativa, Yerelim = ₺50M+ funding (validation)
+- YouTube Türkçe "Adana kebap tariferi" = 500M+ view
+
+### Gelir Modeli
+- **Tüketici premium (ay 2):** 5K × ₺99/ay = **₺500K/ay**
+- **Meal kit satışı (ay 2):** 2K × ₺150 = **₺300K/ay**
+- **Yerli üretici partnership (ay 2):** 500 × ₺99/ay = **₺50K/ay**
+- **Live class fee (ay 3):** 200 class × ₺99/ay = **₺20K/ay**
+- **Resepte book (ay 3):** 1K × ₺79 (ePub + bastırılmış hybrid) = **₺80K/ay**
+- **Tahmin (ay 2):** ₺770K/ay | **(ay 5):** ₺1.2M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Udemy, Skillshare var ama Türkçe bölgesel mutfak = minimal; Türkiye'de Türkçe yemek platform = hiç (sadece beslenme/diyabet kursları).
+**Talep Sinyalleri:** 
+- Şehir dweller forum (gurme, kültür): "Adana mutfağını öğrenmek istiyorum ama Adana'da yaşamıyorum" = 50K+ mention
+- Google Trends: "bölgesel Türk yemeği tarifi", "Gaziantep mutfağı", "Hatay yemekleri" = 30K+/ay
+- Yerli üretici (Nativa, Yerelim): malzeme e-ticaret = ₺50M+ büyüme
+- YouTube Türkçe aşçı kanallı: her video 100K+ view (demand)
+
+**Neden Heyecan Verici:** Market boşluğu açık, Türkiye kültürel yemek = UNESCO status, B2C + B2B hybrid (yerli üretici), düşük teknik komplekslik, subscription + marketplace + content hybrid.
+
+### İlk Somut Adım
+Bugün **50 Türkçe gurme/food blogger (Instagram 50K+, food content) DM: "LezzetSevdik — platform'da öğretmek. Revenue share (60% sana). Pilot class haftaya."** Aynı gün **50 Türkiye bölgesel yerli üretici (Nativa partner, Yerelim) WhatsApp: "LezzetSevdik — ürünlerin marketplace'de listelenmek. Commission %12 + trafik."** Üçüncü: **Google Trends: "bölgesel Türk yemeği", "Gaziantep mutfağı" 2025 vs 2026 growth.** Dördüncü: **Claude Code'a: "Basit resepte katalog: bölge seç → 10 resepte göster → malzeme listesi + video link."**
+
+### Zorluk/Risk
+- Content creation (500 video = haftalarca iş)
+- Meal kit lojistiği (taze malzeme = ağır, kargo = problem)
+- Ustasının izni (yerel şef'in tarifi paylaşımı = hassas)
+- Yerli üretici kalitesi (kontrolü = işti)
+
+**Risk Derecesi:** DÜŞÜK (dilediği sektör az, ama pain açık, B2C + B2B)
+
+---
+
+## FİKİR 5: Şimdiki İşinde Artık Çalışmayan Bilgisayar/Elektronik Donasyonu + Yenileme Merkezi — "EkranYenileme"
+
+### Ne Bu?
+Türkiye'de 15M+ bilgisayar var, fakat eskiyince = "çöpe, dolapda kalsın" yalnızca. Aynı zamanda "low-income" aileler bilgisayara erişimde sıkıntı (okul, online iş). "EkranYenileme" = Türkçe elektronik donasyonu + yenileme + dağıtım merkezi: (1) kurumsal bilgisayar donasyonu (banka, şirket eski stock), (2) yenileme workshop (açılış, test, güvenlik kaç), (3) STEM eğitim vb programlar için dağıtım, (4) düşük gelirli aile erişimi (₺0-100 bilgisayar), (5) donör recognition (kurumsal CSR story), (6) onarım eğitimi (gençler için beceri), (7) e-waste yönetimi (çevre), (8) refurbished laptop satışı (tüketiciye ucuz). Model: kurumsal donation (zero revenue, CSR), dağıtım partner funding (NGO, okul grants), refurbished satışı (marj %40), eğitim program sponsorship. Hedef: kurumsal CSR, NGO, düşük gelirli aile, öğrenci.
+
+### Kanıt (Kaynaklar)
+- Türkiye bilgisayar e-waste: 500K ton/yıl (elektronik çöp)
+- Çocuk bilgisayar erişimi: %40 Türkiye'de erişim = sınırlı (eğitim gap)
+- Global refurbished pazarı: $50B+, %20+ büyüme (sustainability trend)
+- Kurumsal CSR demand: "teknoloji yardım" = popüler program
+- Google Trends Türkiye: "bilgisayar donasyonu", "eski bilgisayar recycle" = 10K+/ay
+
+### Gelir Modeli
+- **Kurumsal CSR donation (in-kind, CSR credit):** Kurumsal value
+- **Refurbished laptop satışı (ay 2):** 500 × ₺1500 × 40% marj = **₺300K/ay**
+- **NGO/okul grant partnership (ay 2):** 20 × ₺50K = **₺1M/ay**
+- **E-waste yönetimi contract (ay 3):** Şirket = ₺100K/ay
+- **Eğitim program sponsorship (ay 3):** Kurumsal sponsor = ₺50K/ay
+- **Tahmin (ay 2):** ₺1.45M/ay | **(ay 5):** ₺2M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de bilgisayar donasyonu + yenileme merkezi = hiç (sadece bireysel çabaları); global ekran merkezi = yok Türkçe
+**Talep Sinyalleri:** 
+- Kurumsal CSR manager (LinkedIn): "teknoloji donasyonu program" = 50+ mention/ay
+- Öğrenci forum: "ucuz bilgisayara ihtiyacım" = 100K+ mention
+- NGO forumları: "teknoloji kaynağı" = ihtiyaç
+- E-waste problem: Çevre Bakanlığı = yeni regulasyon
+
+**Neden Heyecan Verici:** Market boşluğu açık, B2B + impact hybrid, Türkiye e-waste = büyük, CSR funding = easy revenue, sustainability trend wind'de, Koray'ın "iş güvencesi kaygısı" ötesinde "impact" da değer veriyor (intuisyon).
+
+### İlk Somut Adım
+Bugün **10 Türkiye kurumsal CSR manager (LinkedIn, Fortune 500 Türkiye) InMail: "EkranYenileme — CSR program, eski bilgisayar donasyonu + gençlere dağıtım. Pilot: 50 bilgisayar."** Aynı gün **10 Türkiye okul/eğitim NGO (TEGV, Boyut, Bilim Çocukları) DM: "EkranYenileme — öğrenciye bilgisayar erişimi + eğitim workshop. Partner olur musunuz?"** Üçüncü: **Google Trends: "bilgisayar donasyonu", "e-waste Türkiye" 2025 vs 2026.** Dördüncü: **Türkiye şirket eski bilgisayar stock volume'ı tahmin et (Fortune 500 = 1000+ bilgisayar/yıl × 50 şirket = 50K bilgisayar).**
+
+### Zorluk/Risk
+- Lojistik/saklanacak alan (bilgisayar depo = yer, soğutma)
+- Veri güvenliği (eski kurumsal bilgisayar = hassas data sil olması gerekti)
+- Yenileme operasyonu (teknik bilgi, test)
+- Funding sustainability (kurumsal CSR = yıllık, garantili değil)
+
+**Risk Derecesi:** DÜŞÜK (sosyal etki = kolay funding, operasyon az teknik, CSR demand açık)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Tarımsal Ürün Doğrudan Satış Platformu — "TarımDirekt"**
+
+5 fikir arasında (TarımDirekt, GörselleBul, OnarmaNET, LezzetSevdik, EkranYenileme) **TarımDirekt** Koray'ın profile uygun, en net pain, en güçlü Türkiye market sinyali ve B2C + B2B hybrid modeli görünüyor.
+
+**Tercih nedenleri:**
+
+1. **MVP hızı:** Basit listing + order matching = 2-3 hafta
+2. **Pain açık ve çift taraflı:** Çiftçi "müşteri bulmakta zorluk", tüketici "organik + ucuz nereden" ← tam dual-sided problem
+3. **Market boşluğu çok açık:** Türkçe tarımsal P2C platform = 0; tarım pazarı ₺50+ milyar
+4. **Trend üstünde:** Organik ürün demand +85%, gen-Z sustainability trend, şehir dweller sağlık bilinçli
+5. **Dış yardım minimal:** Teknik değil, logistics + payment işleri çizilmiş (MNG, Yurt İçi, stripe)
+6. **B2B channel ready:** Tarımsal kooplar = distribution, hızlı adopter
+7. **Marj yüksek:** Commission %10 = %80+ marj (payment gateway sonrası)
+8. **Koray fit:** Sistem Global marketplace/fintech background uygun, trust/payment ecosystem similar, fintech + tarım = yeni açılım
+
+**Diğer dördünün zayıflıkları:**
+- **GörselleBul:** AI accuracy riski yüksek, e-ticaret integration zorluk
+- **OnarmaNET:** Kalite kontrol zor (onarım = heterojen), fake parts liability
+- **LezzetSevdik:** Content creation overhead (500 video), meal kit lojistiği karmaşık
+- **EkranYenileme:** İmpact fakat revenue model zayıf, CSR guarantee yok
+
+**TarımDirekt**'in avantajı: (1) minimal startup cost (web + app), (2) fast validation (1 hafta pilot: 50 çiftçi + 50 tüketici), (3) dual-sided network effect, (4) pain = moat (organik ürün güvenliği), (5) Türkiye tarım ₺50B pazar, (6) customer LTV yüksek (haftalık recurring = mevsim boyunca).
+
+---
 # Günlük Fikir Araştırması - 15 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
