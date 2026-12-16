@@ -3393,6 +3393,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Yıllık artışın bir önceki aya göre ivme kaybetmesi, imalat sanayi dışındaki madencilik gibi kalemlerdeki zayıflamadan kaynaklanıyor. İmalat ağırlıklı işletmelere, 2027 üretim ve bütçe planlarını hazırlarken bu ayrışmayı alt sektör bazında değerlendirmelerini öneririm.",
   },
+  {
+    kurum: "SPK",
+    tarih: "7 Aralık 2026",
+    eklendiTarihi: "2026-12-16",
+    baslik:
+      "SPK, pay sahipliği bildirim eşiğini yüzde 5'ten yüzde 3'e indirdi, borsada işlem gören şirketlere İngilizce kamuyu aydınlatma zorunluluğu getirdi",
+    ozet:
+      "Sermaye Piyasası Kurulu'nun 7 Aralık 2026 tarihli basın duyurusuna göre, borsada işlem gören şirketlerde doğrudan pay sahipliği açıklama eşiği yüzde 5'ten yüzde 3'e indirildi ve bu şirketler kamuyu aydınlatma açıklamalarını artık İngilizce olarak da yapmak zorunda. Aynı duyuruyla fiili dolaşım oranının hesaplanmasına ilişkin kurallar tek bir yöntemde birleştirildi, halka arz edilen payların asgari piyasa değeri Yıldız Pazar için 4 milyar TL'ye, Ana Pazar için 1 milyar TL'ye yükseltildi ve nitelikli yatırımcı olmak için aranan asgari finansal varlık tutarı 10 milyon TL'den 50 milyon TL'ye çıkarıldı.",
+    kaynakUrl:
+      "https://spk.gov.tr/data/6b1645cf8f95db27a021efba/Bas%C4%B1n%20Duyurusu-07122026.pdf",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Pay sahipliği bildirim eşiğinin düşürülmesi ve İngilizce aydınlatma zorunluluğu, özellikle halka açılmayı planlayan ya da yabancı yatırımcıyla görüşen şirketlerin kurumsal iletişim süreçlerini gözden geçirmesini gerektiriyor. Halka arz veya nitelikli yatırımcı eşiklerine yakın şirketlere, yeni rakamları büyüme planlarına şimdiden yansıtmalarını öneririm.",
+  },
+  {
+    kurum: "KGK",
+    tarih: "4 Kasım 2026 (23 Kasım 2026'dan itibaren yürürlükte)",
+    eklendiTarihi: "2026-12-16",
+    baslik:
+      "KGK, bağımsız denetçilik ve sürdürülebilirlik denetçiliği sınavlarını elektronik ortama taşıdı",
+    ozet:
+      "Kamu Gözetimi Muhasebe ve Denetim Standartları Kurumu'nun 4 Kasım 2026 tarihli duyurusuna göre, bağımsız denetçilik ve sürdürülebilirlik denetçiliği sınavları 23 Kasım 2026'dan itibaren İstanbul, Ankara, İzmir, Gaziantep, Antalya, Samsun ve Erzurum'daki toplam sekiz merkezde elektronik ortamda yapılmaya başlandı; operasyonel süreçleri Sermaye Piyasası Lisanslama Sicil ve Eğitim Kuruluşu (SPL) yürütüyor. İlk aşamada Türkiye Muhasebe Standartları, Türkiye Denetim Standartları ile Kurumsal Yönetim İlkeleri ve Finansal Yönetim konularında e-sınavlara başlanırken, başarı ölçütü değişmedi: her konudan en az 60, konu notları ortalaması en az 70 puan gerekiyor.",
+    kaynakUrl:
+      "https://www.kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/e-Sinav/E-s%C4%B1nav_duyuru.pdf",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Sınav sürecinin elektronik ortama taşınması, başvuru ve seans seçiminin artık SPL'nin kendi sistemi üzerinden yapılacağı anlamına geliyor. Bağımsız denetçilik veya sürdürülebilirlik denetçiliği için başvuru hazırlığında olan mali müşavir ve denetim uzmanlarına, yeni sınav takvimini ve merkez seçeneklerini KGK ve SPL'nin resmi sitelerinden teyit etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
