@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "tcmb-faiz-sabit-ic-talep-zayifligi-itirafi",
+    title:
+      "TCMB Faizi Sabit Tuttu, Ama Asıl Mesaj Metnin İçinde Saklı: İç Talep Zayıflığı",
+    excerpt:
+      "TCMB'nin 10 Aralık 2026'da açıkladığı kararla politika faizi beklendiği gibi yüzde 36'da sabit kaldı; sürpriz kararda değil, gerekçede: enflasyondaki düşüş ilk kez bu kadar açık biçimde iç talepteki zayıf seyire bağlandı. 'Faiz düşerse talep geri gelir' varsayımıyla 2027 bütçesini kuran şirketler için gözden kaçırılmaması gereken bir sinyal.",
+    tag: "Strateji",
+    date: "16 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "asgari-ucretin-isverene-gercek-maliyeti",
     title:
       "2027 Asgari Ücreti Konuşulurken: İşveren İçin Asıl Rakam Net Ücret mi, Toplam Maliyet mi?",
