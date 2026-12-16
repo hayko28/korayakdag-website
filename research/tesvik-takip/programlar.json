@@ -2,6 +2,19 @@
   "sonGuncelleme": "2026-12-16",
   "programlar": [
     {
+      "id": "hamle-elektronik-makine-yapay-zeka-2026-12",
+      "ad": "Teknoloji Hamlesi Programı - Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı",
+      "kurum": "Sanayi ve Teknoloji Bakanlığı",
+      "durum": "acik",
+      "sonBasvuruTarihi": "2027-02-12",
+      "kaynakUrl": "https://hamle.sanayi.gov.tr/Home/CagriPlani",
+      "ilkTespitTarihi": "2026-12-11",
+      "yeniIlanBildirildi": true,
+      "ucGunKalaBildirildi": false,
+      "sonBildirilenTarih": null,
+      "not": "2026-12-16: Bakanlığın resmi Çağrı Planı sayfasından doğrulandı. Ön başvuru 9 Aralık 2026 - 12 Şubat 2027 (23:59); kesin başvuru son günü 9 Nisan 2027; bağımsız değerlendirme raporu son yükleme 2 Temmuz 2027. Toplam yatırım en az 40 milyon TL (salt yazılımda 15 milyon TL), Ar-Ge bileşeni varsa en az 5 milyon TL. Bağımsız değerlendirme ücreti KOBİ 250.000 TL, büyük işletme 350.000 TL + KDV. Destek oranları Destek Kapsamı görselinden (TÜBİTAK KOBİ %75, büyük %50; yatırım teşviki 9903; KOSGEB yalnız KOBİ). Yeni blog yazısı adayı: HAMLE nedir, Ar-Ge şart mı, kim ne veriyor."
+    },
+    {
       "id": "istihdami-koruma-destek-programi-2026",
       "ad": "İstihdamı Koruma Destek Programı (Yeni Esaslar)",
       "kurum": "KOSGEB / Çalışma ve Sosyal Güvenlik Bakanlığı",

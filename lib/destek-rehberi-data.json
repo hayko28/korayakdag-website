@@ -1373,10 +1373,10 @@
       "kapak": "Sürekli açık"
     },
     {
-      "ad": "1511 - Öncelikli Alanlar Ar-Ge Programı (Teknoloji Odaklı Sanayi Hamlesi, HAMLE)",
-      "durum": "kapali",
-      "sonTarih": "Açık çağrı yok. Sanayi ve Teknoloji Bakanlığı Haziran 2026'da iki Teknoloji Hamlesi çağrısı açmış (20 Mayıs 2026 açılış, son başvuru 31 Temmuz 2026, haber kaynağına göre), bu çağrılar kapandı. Yeni çağrılar hamle.gov.tr'de duyurulur",
-      "ozet": "Orta-yüksek ve yüksek teknoloji sektörlerinde üretime dönüşecek Ar-Ge projeleri için Sanayi Bakanlığı çağrısıyla açılan, KOBİ'ye %75, büyüğe %50 hibe sağlayan program.",
+      "ad": "HAMLE - Teknoloji Hamlesi Programı (TÜBİTAK 1511 Ar-Ge, yatırım teşviki ve KOSGEB desteği)",
+      "durum": "acik",
+      "sonTarih": "Elektronik, Makine ve Yapay Zekâ Teknolojileri çağrısı açık: ön başvuru 9 Aralık 2026 - 12 Şubat 2027 (23:59), kesin başvuru son günü 9 Nisan 2027, bağımsız değerlendirme raporu son yükleme 2 Temmuz 2027 (Bakanlık çağrı planı). Haziran 2026'da açılan iki çağrı (İleri Malzeme ve Kritik Hammaddeler, Biyoteknoloji ve Sürdürülebilir Yaşam) kapandı",
+      "ozet": "Çağrı listesindeki orta-yüksek ve yüksek teknolojili ürünlerin Türkiye'de üretimi için tek projeyle başvurulan program: Bakanlık yatırım teşvikleri (KDV, gümrük, vergi indirimi, SGK, faiz veya makine desteği), varsa TÜBİTAK Ar-Ge hibesi (KOBİ'ye %75, büyüğe %50) ve KOBİ'ye KOSGEB desteği. Toplam yatırım en az 40 milyon TL (salt yazılımda 15 milyon TL).",
       "amac": "Türkiye'de katma değerli üretimi artırmak; Bakanlık, TÜBİTAK ve KOSGEB desteklerini tek pencerede toplayarak orta-yüksek ve yüksek teknoloji sektörlerinde yeni üretim kabiliyeti kazandırmak.",
       "kimler": [
         "Türkiye'de yerleşik sermaye şirketleri (KOBİ ve büyük ölçekli)",
@@ -1390,6 +1390,8 @@
         "Komite değerlendirmesinde en az 70 puan gerekir",
         "Yerinde ziyaret zorunludur, Bağımsız Değerlendirme Raporu süresi içinde portala yüklenmeli",
         "Minimum THS şartı yoktur",
+        "Elektronik, Makine ve Yapay Zekâ çağrısında Ar-Ge ve üretim yatırımı toplamı en az 40 milyon TL (salt yazılım projelerinde 15 milyon TL) olmalıdır; Ar-Ge bileşeni varsa en az 5 milyon TL'si Ar-Ge'ye ayrılır. Çağrı metninde Ar-Ge bileşeni 'varsa' diye geçer, yani Ar-Ge'siz üretim yatırımı projesi de sunulabilir",
+        "Bağımsız değerlendirme ücreti çağrı metninde KOBİ için 250.000 TL, büyük işletme için 350.000 TL + KDV olarak belirlenmiştir; bildirimden itibaren 7 gün içinde ödenmezse başvuru reddedilir",
         "Ön kayıt ve yetkilendirme Sanayi Bakanlığı tarafından yürütülür (TÜBİTAK'ta ön kayıt yok)"
       ],
       "destekOrani": [
@@ -1416,6 +1418,9 @@
       "faydalar": [
         "Yüksek hibe oranı ve yüksek tavan",
         "Bakanlık, TÜBİTAK ve KOSGEB desteklerinin tek pencerede yönetilmesi",
+        "Yatırım Teşvik Belgesi (9903 sayılı Karar) kapsamında KDV istisnası, gümrük vergisi muafiyeti, vergi indirimi (yatırıma katkı oranı %50, indirim oranı %60), SGK işveren hissesi desteği ve yatırım yeri tahsisi",
+        "Faiz/kâr payı desteği (politika faizinin %40'ı, yatırımın en fazla %20'si, azami 301 milyon TL) veya makine desteği (%25, yatırımın en fazla %15'i); ikisinden yalnızca biri kullanılır",
+        "KOBİ'lere KOSGEB'den yeni personel gideri desteği (%80, 10 milyon TL'ye kadar, geri ödemeli) ve bağımsız değerlendirme desteği (150.000 TL'ye kadar, geri ödemesiz); büyük işletmeler bu KOSGEB desteğinden yararlanamaz",
         "Transfer ödeme imkanı"
       ],
       "basvuru": "Çağrı duyurusu hamle.gov.tr'de yayımlanır; ön ve kesin başvuru Program Portalı üzerinden, proje öneri formu (AGY111) PRODİS'ten gönderilir. İletişim: hamle@sanayi.gov.tr, 1511@tubitak.gov.tr. Sonuçların 3-4 ayda açıklanması hedeflenir.",
@@ -1423,10 +1428,11 @@
         "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi",
         "https://tubitak.gov.tr/sites/default/files/2026-06/1511_10_YK_BaskanlikOlur_u_07.05.2026_938769_islenmis_0.pdf",
         "https://tubitak.gov.tr/sites/default/files/2024-03/teydeb_destek_programlari_ve_cagrilari_ust_limitleri.xlsx",
-        "https://hamle.gov.tr"
+        "https://hamle.sanayi.gov.tr/Home/CagriPlani",
+        "https://hamle.sanayi.gov.tr/Home/DestekKapsami"
       ],
-      "dogrulama": "2026-11-13: TÜBİTAK 1511 program sayfası ve 1511 Uygulama Esasları (07.05.2026 tarihli Başkanlık Olur'lu işlenmiş metin; m.7 destek oranı, AGY311 süresi, transfer ödemesi) okundu; TÜBİTAK üst limit Excel dosyası (son değişiklik 15 Ocak 2026, 1511 sekmesi) ile karşılaştırıldı. AGY311 süresi ikinci ay olarak doğrulandı, %60/%75 üst sınırı ile çağrıdaki %50/%75 ayrımı açıklığa kavuştu. Teknoloji Hamlesi Programı Uygulama Esasları Tebliği (RG 18.09.2019, son değişiklik 8.5.2026) tarandı. hamle.gov.tr sertifika hatası nedeniyle açılamadı; Haziran 2026 çağrı tarihleri yalnızca haber kaynağından (ikincil) alındı, resmi kaynakta teyit edilemedi.",
-      "kapak": "Açık çağrı yok"
+      "dogrulama": "2026-11-13: TÜBİTAK 1511 program sayfası ve 1511 Uygulama Esasları (07.05.2026 tarihli Başkanlık Olur'lu işlenmiş metin; m.7 destek oranı, AGY311 süresi, transfer ödemesi) okundu; TÜBİTAK üst limit Excel dosyası (son değişiklik 15 Ocak 2026, 1511 sekmesi) ile karşılaştırıldı. AGY311 süresi ikinci ay olarak doğrulandı, %60/%75 üst sınırı ile çağrıdaki %50/%75 ayrımı açıklığa kavuştu. Teknoloji Hamlesi Programı Uygulama Esasları Tebliği (RG 18.09.2019, son değişiklik 8.5.2026) tarandı. hamle.gov.tr sertifika hatası nedeniyle açılamadı; Haziran 2026 çağrı tarihleri yalnızca haber kaynağından (ikincil) alındı, resmi kaynakta teyit edilemedi. 2026-12-16: Aralık 2026 Elektronik, Makine ve Yapay Zekâ çağrısının tarihleri, yatırım alt sınırları, bağımsız değerlendirme ücreti ve süreç adımları hamle.sanayi.gov.tr Çağrı Planı sayfasından; yatırım teşviki, TÜBİTAK ve KOSGEB destek oranları aynı sitenin Destek Kapsamı görselinden alındı. Çağrıya özel destek oranları Genel Başvuru Rehberi'nden ayrıca teyit edilmedi.",
+      "kapak": "Ön başvuru 12 Şubat 2027'ye kadar"
     },
     {
       "ad": "1711 - Yapay Zekâ Ekosistem Çağrısı (2026)",
