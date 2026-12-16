@@ -77,6 +77,8 @@ const PROGRAM_BLOG_SLUGS: Record<string, string> = {
   "kosgeb-kuresel-rekabetcilik-2026-1-donem":
     "kosgeb-kuresel-rekabetciligin-gelistirilmesi-projesi-2026",
   "tubitak-ai-kredi-programi-2026": "kosgeb-yapay-zeka-kredi-programi-2026",
+  "hamle-elektronik-makine-yapay-zeka-2026-12":
+    "teknoloji-hamlesi-programi-elektronik-makine-yapay-zeka-cagrisi-2027",
 };
 
 export function getTesvikProgramlari(): TesvikProgram[] {
