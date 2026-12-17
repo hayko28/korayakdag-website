@@ -11,6 +11,15 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "kullanilmayan-yillik-izin-sirkete-sessiz-borc",
+    title: "Aralık'ın Son Haftasında Ofisler Neden Birden Boşalıyor?",
+    excerpt:
+      "Yıl sonunda toplantı odalarının boşalması sadece yılbaşı tatiline değil, İş Kanunu'nun 59. maddesine bağlı: yıllık izin hakkı iş sözleşmesi sürdüğü sürece zamanaşımına uğramıyor, kullanılmayan her gün birikerek şirketin üstünde sessizce büyüyen bir ücret yüküne dönüşüyor. Aralık ayında İK'dan gelen 'izinlerinizi kullanın' hatırlatmasının arkasında aslında bir bilanço hesabı var.",
+    tag: "Hukuk ve Vergi",
+    date: "17 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "tcmb-faiz-sabit-ic-talep-zayifligi-itirafi",
     title:
       "TCMB Faizi Sabit Tuttu, Ama Asıl Mesaj Metnin İçinde Saklı: İç Talep Zayıflığı",
