@@ -3421,6 +3421,47 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Sınav sürecinin elektronik ortama taşınması, başvuru ve seans seçiminin artık SPL'nin kendi sistemi üzerinden yapılacağı anlamına geliyor. Bağımsız denetçilik veya sürdürülebilirlik denetçiliği için başvuru hazırlığında olan mali müşavir ve denetim uzmanlarına, yeni sınav takvimini ve merkez seçeneklerini KGK ve SPL'nin resmi sitelerinden teyit etmelerini öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-17",
+    baslik:
+      "Türkiye-Kanada Serbest Ticaret Anlaşması müzakerelerinin ilk turu tamamlandı",
+    ozet:
+      "Ticaret Bakanlığı'nın 10 Aralık 2026'da yaptığı açıklamaya göre, Türkiye ile Kanada arasındaki kapsamlı Serbest Ticaret Anlaşması müzakerelerinin ilk turu 30 Kasım-4 Aralık 2026 tarihlerinde Ankara'da tamamlandı. Görüşmelerde mal ticaretinde pazara giriş, sağlık ve bitki sağlığı önlemleri (SPS), finansal hizmetler, hukuki ve kurumsal hükümler ile uyuşmazlık çözümü başlıkları ele alındı; iki ülke arasındaki ticaret hacmi 2025'te 2,8 milyar dolara ulaştı ve müzakerelerin tüm başlıklarda 2027'de sürdürülmesi planlanıyor.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/turkiye-kanada-serbest-ticaret-anlasmasi-muzakerelerinin-ilk-turu-basariyla-tamamlandi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Anlaşma henüz müzakere aşamasında, ama Kanada pazarına açılmayı değerlendiren ihracatçı ve yatırımcı firmaların süreci şimdiden takip etmeye başlamasını öneririm. Pazara giriş ve SPS başlıklarındaki ilerleme, ilerleyen dönemde hangi sektörlerin öncelikli olacağına dair erken bir sinyal olabilir.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "4 Aralık 2026",
+    eklendiTarihi: "2026-12-17",
+    baslik:
+      "Gümrükte sonradan kontrol ve risk analizinde yapay zekâ kullanımına ilk kez mevzuat zemini oluşturuldu",
+    ozet:
+      "Ticaret Bakanlığı'nın 4 Aralık 2026 tarihli, 33450 sayılı Resmî Gazete'de yayımlanan değişikliğiyle Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliği'nde risk kriterleri yeniden tanımlandı. Yeni düzenleme, gümrük işlemlerinde şüpheli kişi ve işlemlerin tespitinde veri madenciliği, yapay zekâ, makine öğrenmesi ve büyük veri analizi gibi ileri veri analitiği tekniklerinin kullanılmasına ilk kez açık bir mevzuat zemini oluşturuyor; değişiklik yayımlandığı gün yürürlüğe girdi.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakanligi-2008-tarihli-sonradan-kontrol-ve-riskli-islemlerin-kontrolu-yonetmeliginde-yaptigi-degisiklikler-ile-gecmis-gumruk-ve-dis-ticaret-islemlerinin-kontrolunde-bircok-yeniligi-hayata-geciriyor",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Geçmiş gümrük ve dış ticaret işlemlerinin artık veri analitiği destekli yöntemlerle daha geniş kapsamda incelenebileceği anlamına geliyor. Düzenli ithalat veya ihracat yapan işletmelere, geçmiş beyannamelerini ve destekleyici belgelerini bu değişiklik ışığında önceden gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-17",
+    baslik:
+      "Teknoloji Hamlesi Programı'nda Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı açıldı",
+    ozet:
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın 10 Aralık 2026'da duyurduğu Teknoloji Hamlesi Programı kapsamındaki Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı'nda, yapay zekâ, yeni nesil bilgi ve iletişim teknolojileri ile ileri üretim teknolojileri dahil 192 teknoloji alanında ve 781 üründe proje başvurusu alınıyor. Başvurular hamle.gov.tr üzerinden 12 Şubat 2027'ye kadar sürecek; Bakan, önceki çağrılarla bugüne kadar 212 projeye toplam 190,9 milyar TL'lik yatırımın harekete geçirildiğini belirtti.",
+    kaynakUrl: "https://www.milliyet.com.tr/7718718",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Çağrının kapsamı yalnızca büyük ölçekli üretim yatırımlarıyla sınırlı değil, yapay zekâ alanında somut bir ürün veya prototipi olan firmaları da ilgilendirebilir. Bu alanda çalışan şirketlere, başvuru koşullarını ve asgari yatırım tutarlarını hamle.gov.tr üzerinden erkenden incelemelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
