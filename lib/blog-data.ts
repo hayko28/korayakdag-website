@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "gumruk-idari-para-cezalari-2027-usulsuzluk-mesai-ucreti",
+    title: "Gümrükte Usulsüzlük Cezası 2027'de Ne Kadar Oldu? İhracatçı ve İthalatçılar İçin Güncel Tarife",
+    excerpt: "Ticaret Bakanlığı'nın 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımladığı Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219 ile 2027'de uygulanacak gümrük ceza ve ücretleri yüzde 27,83 artırıldı. Usulsüzlük cezası 1.909 TL'ye, ihracatta saatlik mesai ücreti 176 TL'ye yükseldi; gümrük vergisi geri verme/kaldırmada yerel onay yetkisi de 6 milyon TL'nin üzerine çıktı. İhracat ve ithalat yapan şirketler için resmî tebliğe dayanan güncel rehber.",
+    category: "GÜMRÜK MEVZUATI • İDARİ PARA CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1700777685830-f501e67260e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "zararli-vergi-uygulamalari-ulkeler-listesi-bahamalar-curacao-stopaj-2027",
     title: "Bahamalar veya Curaçao'ya Ödeme Yapıyorsanız Dikkat: 2027'de Stopaj Oranı Neden %30'a Çıkıyor?",
     excerpt: "9 Aralık 2026 tarihli ve 12107 sayılı Cumhurbaşkanı Kararı, GVK'nın 94/2 ve KVK'nın 30/7 maddeleri kanunda yaklaşık yirmi yıldır dururken ilk kez bir ülke listesi belirledi: Bahamalar ve Curaçao. 1 Ocak 2027'den itibaren bu ülkelerde yerleşik kişi ve kurumlara yapılan ödemelerin büyük bölümü %30 stopaja, emsaline uygun mal ve iştirak hissesi alımı ise %0 orana tabi olacak. Kapsam, istisnalar ve şirketlerin yapması gerekenlerle resmî Karar metnine dayanan güncel rehber.",
