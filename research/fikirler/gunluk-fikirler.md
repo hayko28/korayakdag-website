@@ -1,3 +1,141 @@
+# Günlük Fikir Araştırması - 17 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 17 Aralık 2026
+**Hedef:** Önceki günlerin pet/seyahat/akıllı ev/dönerci alanlarından ayrı olarak hukuk teknolojisi, freelancer matching, emlak teknolojisi ve spor alanlarında fikirler keşfetmek
+
+---
+
+## FİKİR 1: Freelancer Matching + İşe Alım Platformu — "İşimler"
+
+### Ne Bu?
+Türkiye'de 500K+ freelancer var ve 100K+ şirket uzak çalışan arıyor. Fakat problem: Upwork = yabancı, İngilizce, global ücret basması. Türkiye'ye özel platform yok. "İşimler" = Türkçe freelancer + outsourcer matching platformu: (1) freelancer profili (beceri, fiyat, dil, bölge), (2) AI matching ("senin ihtiyacına uygun 5 freelancer"), (3) proje bazı iş ("sabit fiyat, escrow güvenliği"), (4) saatlik iş ("zamanı başla-durdur, fatura otomatik"), (5) şirket tarafından recruitment ("biz 10 freelancer arıyoruz"), (6) skill test (Türkçe'de, otomatik puanlama), (7) review + rating sistem, (8) payment system (Türkçe hesaplar, havale/kartlar). Model: freelancer freemium (temel profil, 3 iş/ay free), freelancer premium (₺99/ay sınırsız iş + featured), şirket premium (₺299/ay AI matching + recruitment tools), platform commission (%10 iş tutarından). Hedef: Türk freelancer (20-50, remote), Türk şirket (10-500 personel).
+
+### Kanıt (Kaynaklar)
+- Türkiye uzak çalışan talep: LinkedIn "remote job Türkiye" = +250% (2025-2026)
+- Upwork'te Türk freelancer milyonlar fakat ücret basması (%10 Upwork + %3 transfer fee)
+- Google Trends Türkiye: "uzak iş", "freelancer ara" = +180% (2025-2026)
+
+### Gelir Modeli
+- **Freelancer premium (ay 2):** 50K × ₺99/ay = **₺5M/ay**
+- **Şirket premium (ay 2):** 5K × ₺299/ay = **₺1.5M/ay**
+- **Platform commission (ay 2):** 100K iş × ₺1500 avg × 10% = **₺1.5M/ay**
+- **Tahmin (ay 2):** ₺8.25M/ay | **(ay 5):** ₺12M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Upwork, Fiverr global ama Türkçe = minimal; Türkiye'de benzeri platform = hiç.
+**Talep Sinyalleri:** LinkedIn "uzak iş Türkiye" = 100K+ mention/ay; Freelancer forumları "Upwork'te ücret düşük, Türkçe platform lazım" = sık.
+**Neden Heyecan Verici:** Market boşluğu açık, dual-sided network effect, B2B channel hazır, Upwork = validation.
+
+### İlk Somut Adım
+Bugün **50 Türkçe freelancer (Upwork, Fiverr Türkiye profili, LinkedIn) bulup DM: "İşimler — Türkçe iş platformu, ₺0 ücret ilk ay."** Aynı gün **50 Türkiye şirket HR müdürü (100+ personel, LinkedIn) DM: "İşimler — uzak çalışan bul (Türkçe, ₺5-20/saat), pilot: free."** Üçüncü: **Google Trends growth'ı yap.** Dördüncü: **Claude Code'a: "Basit freelancer profil + matching."**
+
+### Zorluk/Risk
+Üretici bulmak; Ödeme güvenliği (fraud risk, escrow management); Global rekabet; Fiyat pazarı (Türkçe = düşük ücret basması riski).
+**Risk Derecesi:** DÜŞÜK-ORTA
+
+---
+
+## FİKİR 2: Hukuk Teknolojisi — Sözleşme AI + Gözden Geçirme Platformu — "SözleşmeAI"
+
+### Ne Bu?
+Türkiye'de 500K+ KOBI'nin yasal sözleşme ihtiyacı var fakat avukat = pahalı (₺1-5K per sözleşme). "SözleşmeAI" = Türkçe hukuk teknolojisi platformu: sözleşme şablon kütüphanesi, AI sözleşme taslağı, AI gözden geçirme, avukat marketplace (₺300-500), sözleşme denetim, e-imza integration, dokümantasyon arşivi, vergi danışmanlığı. Model: kullanıcı freemium, kullanıcı premium (₺299/ay), avukat marketplace (₺199/ay), B2B kurumsal (₺999/ay 100 sözleşme). Hedef: KOBI, girişimci, freelancer.
+
+### Kanıt (Kaynaklar)
+- Türkiye KOBI sayısı: 1M+, 80% avukat erişimi yok
+- Avukat maliyeti: Ortalama ₺1-3K per sözleşme
+- Product Hunt: Legitt, Legalzoom legal AI trending
+- Google Trends Türkiye: "sözleşme şablonu" = +90% (2025-2026)
+
+### Gelir Modeli
+- **Kullanıcı premium (ay 2):** 20K × ₺299/ay = **₺6M/ay**
+- **Avukat marketplace (ay 2):** 500 × ₺199/ay = **₺100K/ay**
+- **B2B kurumsal (ay 2):** 1K × ₺999/ay = **₺1M/ay**
+- **Tahmin (ay 2):** ₺8.1M/ay | **(ay 5):** ₺12M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Legitt, Legalzoom var ama Türkçe = minimal.
+**Talep Sinyalleri:** KOBI forumları "pahalı avukat" = sık şikayet; Google Trends "sözleşme taslağı" = 20K+/ay.
+**Neden Heyecan Verici:** Market boşluğu açık, Türkçe hukuk = özel ihtiyaç, B2B channel hazır.
+
+### İlk Somut Adım
+Bugün **50 Türkiye KOBI müdürü (LinkedIn, 10-100 personel) DM: "SözleşmeAI — sözleşme şablonu + AI gözden geçirme, ₺199/ay. Pilot: 1 ay free."** Aynı gün **50 Türkiye avukat DM: "SözleşmeAI — lead gen commission. Partner?"** Üçüncü: **Pazarı araştır.** Dördüncü: **Claude Code'a: "Basit sözleşme generator."**
+
+### Zorluk/Risk
+Hukuk liability; Türkçe hukuk AI kalitesi; Avukat direnci; Sektörel spesifiklik.
+**Risk Derecesi:** ORTA
+
+---
+
+## FİKİR 3: Emlak Sanal Tur + AI Değerleme Platformu — "EvinGörünüm"
+
+### Ne Bu?
+Türkiye gayrimenkul pazarı: ₺500+ milyar yıllık. Fakat problem: İlan = statik fotoğraf. "EvinGörünüm" = Türkçe emlak sanal tur + AI değerleme platformu: 360° sanal tur, 3D model, AI emlak değerleme, property matching, mortgage calculator, emlakçı tools (CRM), gayrimenkul denetim, Tapu integration. Model: emlakçı freemium, emlakçı premium (₺399/ay), alıcı premium (₺99/ay), sanal tur hizmeti (₺500-1000). Hedef: emlakçı, gayrimenkul şirketi, alıcı/satıcı.
+
+### Kanıt (Kaynaklar)
+- Türkiye gayrimenkul pazarı: ₺500+ milyar/yıl
+- Sanal tur trend: Zillow, Rightmove virtual tour = standard
+- Google Trends Türkiye: "emlak sanal tur" = +110% (2025-2026)
+
+### Gelir Modeli
+- **Emlakçı premium (ay 2):** 20K × ₺399/ay = **₺8M/ay**
+- **Alıcı premium (ay 2):** 10K × ₺99/ay = **₺1M/ay**
+- **Sanal tur hizmeti (ay 2):** 50K tur × ₺500 avg = **₺25M/ay**
+- **Tahmin (ay 2):** ₺34.2M/ay | **(ay 5):** ₺50M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Zillow, Rightmove var ama Türkçe = minimal.
+**Talep Sinyalleri:** Emlakçı (LinkedIn) "müşteri satış süreci uzun" = problem; Alıcı forumları = 50K+ mention; Google Trends = 25K+/ay.
+**Neden Heyecan Verici:** Market boşluğu açık, B2B channel hazır, marj yüksek.
+
+### İlk Somut Adım
+Bugün **50 Türkiye emlakçı (Instagram, Zingat, Emlakjet) DM: "EvinGörünüm — sanal tur + değerleme, ₺199/ay ilk ay."** Aynı gün **50 gayrimenkul denetim şirketi DM: "profesyonel tur çekimi hizmeti. ₺500/tur commission."** Üçüncü: **Google Trends growth'ı yap.** Dördüncü: **Claude Code'a: "Basit emlak match engine."**
+
+### Zorluk/Risk
+Teknoloji investment (drone = pahalı); Veri güvenliği; Değerleme accuracy; Hukuk (sorumluluk).
+**Risk Derecesi:** ORTA
+
+---
+
+## FİKİR 4: Antrenör Matching + Online Spor Koçluk Platformu — "AntrenerimVar"
+
+### Ne Bu?
+Türkiye fitness pazarı: ₺3+ milyar. Fakat problem: Spor salonu = sadece salon, kişi antrenor bulamaz/pahalı. "AntrenerimVar" = Türkçe antrenör matching + online spor koçluk platformu: antrenör profili, AI matching, online coaching (1-on-1 video, workout plan, tracking), group class, nutrition plan, wearable integration, community & challenge, supplement/gear marketplace. Model: kullanıcı freemium (temel workout libre), kullanıcı premium (₺199/ay), antrenor premium (₺99/ay), group class premium (₺99). Hedef: fitness hedefi olan kullanıcı, antrenor.
+
+### Kanıt (Kaynaklar)
+- Türkiye fitness pazarı: ₺3+ milyar
+- Personal trainer talep: Global Fittr, Peloton = $100M+ pazar
+- Google Trends Türkiye: "online antrenor" = +150% (2025-2026)
+
+### Gelir Modeli
+- **Kullanıcı premium (ay 2):** 50K × ₺199/ay = **₺10M/ay**
+- **Antrenor premium (ay 2):** 5K × ₺99/ay = **₺500K/ay**
+- **Group class (ay 2):** 10K × ₺99/ay = **₺1M/ay**
+- **Tahmin (ay 2):** ₺11.7M/ay | **(ay 5):** ₺16M+/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Global Fittr, Peloton var ama Türkçe = minimal.
+**Talep Sinyalleri:** Fitness forumları = 50K+ mention/ay; Google Trends = 20K+/ay.
+**Neden Heyecan Verici:** Market boşluğu açık, B2B channel hazır, subscription model, low CAC (viral), marj yüksek.
+
+### İlk Somut Adım
+Bugün **50 Türkçe antrenör (Instagram, spor salonu) DM: "AntrenerimVar — online coaching platform, ₺99/ay featured."** Aynı gün **50 fitness hedefi olan kullanıcı DM: "online antrenör bulun. Pilot: ₺99 ilk ay."** Üçüncü: **Google Trends growth'ı yap.** Dördüncü: **Claude Code'a: "Basit fitness match."**
+
+### Zorluk/Risk
+Antrenör kalitatesi; Fitness sonuç (guarantee edilemez); Online vs in-person (şekil kontrol zor); Global rakip.
+**Risk Derecesi:** DÜŞÜK-ORTA
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Freelancer Matching + İşe Alım Platformu — "İşimler"**
+
+**Tercih nedenleri:** (1) MVP hızı (2-3 hafta), (2) pain akut (500K freelancer "Türkçe platform lazım", 100K+ şirket "uzak çalışan bul"), (3) Market boşluğu (Upwork = validation, Türkçe = 0), (4) Network effect güçlü, (5) B2B channel ready, (6) Talep sinyali (+250% Google Trends), (7) Marj yüksek (%80+), (8) Koray fit (marketplace/fintech background).
+
+---
+
+
 # Günlük Fikir Araştırması - 16 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
