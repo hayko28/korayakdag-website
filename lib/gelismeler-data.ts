@@ -3462,6 +3462,46 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Çağrının kapsamı yalnızca büyük ölçekli üretim yatırımlarıyla sınırlı değil, yapay zekâ alanında somut bir ürün veya prototipi olan firmaları da ilgilendirebilir. Bu alanda çalışan şirketlere, başvuru koşullarını ve asgari yatırım tutarlarını hamle.gov.tr üzerinden erkenden incelemelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "3 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-18",
+    baslik:
+      "TÜİK: Kasım'da yıllık enflasyon yüzde 30,08'e yükseldi, 12 aylık ortalama yüzde 31,13'e çıktı",
+    ozet:
+      "Türkiye İstatistik Kurumu'nun 3 Aralık 2026'da açıkladığı verilere göre tüketici fiyatları kasımda aylık yüzde 1,11, yıllık bazda ise yüzde 30,08 arttı; yıllık oran ekim ayındaki yüzde 29,77 seviyesinin üzerine çıkarak bir miktar yükseldi. Yıllık artışa en çok gıda ve alkolsüz içecekler (7,62 puan), ulaştırma (5,95 puan) ve konut-elektrik-gaz grubu (4,60 puan) katkı yaparken, kira artış tavanında esas alınan 12 aylık ortalama değişim yüzde 31,13'e ulaştı.",
+    kaynakUrl: "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yıllık enflasyonun tekrar yükselmesi, yıl sonuna yaklaşırken fiyatlama ve tedarik sözleşmelerinde kullanılan varsayımların gözden geçirilmesini gerektiriyor. Aralık ayında kira sözleşmesi yenilenecek işyeri kiracılarına, yüzde 31,13'lük 12 aylık ortalamayı sözleşmedeki tavan oranla karşılaştırmalarını öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "3 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-18",
+    baslik:
+      "Kasım 2026 dış ticaret açığı yüzde 30,2 genişledi: ihracat yüzde 9,1, ithalat yüzde 14,7 arttı",
+    ozet:
+      "Ticaret Bakanlığı'nın 3 Aralık 2026'da açıkladığı geçici verilere göre kasım ayında ihracat bir önceki yılın aynı ayına göre yüzde 9,1 artışla 24,56 milyar dolara, ithalat ise yüzde 14,7 artışla 34,99 milyar dolara ulaştı. İthalattaki artışın ihracatın üzerinde seyretmesiyle dış ticaret açığı yüzde 30,2 büyüyerek yaklaşık 10,4 milyar dolara çıktı; Ocak-Kasım döneminde kümülatif ihracat yüzde 5,9 artışla 261,4 milyar dolara, ithalat yüzde 6 artışla 349,5 milyar dolara ulaştı.",
+    kaynakUrl: "https://ticaret.gov.tr/haberler/2026-yili-kasim-ayi-dis-ticaret-verileri",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: İhracattaki artışa rağmen ithalatın çok daha hızlı büyüyüp açığı genişletmesi, ithalat yoğun çalışan ihracatçı KOBİ'lerin döviz pozisyonunu ve girdi maliyetlerini yıl sonu bütçesinde ayrıca değerlendirmesi gerektiğini gösteriyor.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "12 Kasım 2026",
+    eklendiTarihi: "2026-12-18",
+    baslik:
+      "Reklam Kurulu 375. toplantısında indirim ve taksit tanıtımlarına 35,9 milyon TL idari para cezası uyguladı",
+    ozet:
+      "Ticaret Bakanlığı Reklam Kurulu'nun 12 Kasım 2026 tarihli 375. toplantısında görüşülen 141 dosyadan 119'unda mevzuata aykırılık tespit edilerek durdurma cezası verildi, toplam idari para cezası yaklaşık 35,9 milyon TL olarak belirlendi. Toplantıda öne çıkan konular arasında kanıtlanamayan sürekli indirim vaatleri, tarifelerde eksik belirtilen taahhüt süreleri, taksit kısıtlı ürünlerde eksik bilgilendirme ve bir pazar yerinde yurt dışı kaynaklı yorum/puanlara ilişkin bilgilendirme eksikliği yer aldı.",
+    kaynakUrl:
+      "https://uzmanpara.milliyet.com.tr/uzmanpara/reklam-kurulu-aldatici-reklamlar-icin-35-9-milyon-lira-ceza-kesti-7702325",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Kurulun özellikle indirim ve taksit tanıtımlarındaki eksik bilgilendirmeye odaklanması, kampanya metinlerini hazırlayan pazarlama ekiplerinin referans fiyat ve taahhüt süresi gibi ayrıntıları net yazmasının artık rutin bir denetim konusu haline geldiğini gösteriyor. E-ticaret ve kampanya içeriği üreten işletmelere, yayına almadan önce bu tür iddiaları belgeleyebildiklerinden emin olmalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
