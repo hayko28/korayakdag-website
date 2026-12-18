@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-12-16",
+  "sonGuncelleme": "2026-12-18",
   "programlar": [
     {
       "id": "hamle-elektronik-makine-yapay-zeka-2026-12",
@@ -2293,7 +2293,7 @@
       "id": "eic-accelerator-open-2026",
       "ad": "Horizon Europe EIC Accelerator Open 2026 (ve Challenges)",
       "kurum": "Avrupa Komisyonu / Ufuk Avrupa",
-      "durum": "acik",
+      "durum": "kapali",
       "sonBasvuruTarihi": "2026-12-17",
       "kaynakUrl": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-EIC-2026-ACCELERATOR-01",
       "ilkTespitTarihi": "2026-11-30",
