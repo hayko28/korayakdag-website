@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "sermaye-kaybi-hesabinda-kur-farki-muafiyeti",
+    title:
+      "Sermaye Kaybı Hesabında Kur Farkı Muafiyeti: Sağlıklı mı, Yoksa Ertelenmiş mi?",
+    excerpt:
+      "Ticaret Bakanlığı'nın Ekim 2026'da yayımladığı tebliğle, TTK 376. madde kapsamındaki sermaye kaybı ve borca batıklık hesaplamasında, henüz ödenmemiş döviz borçlarının kur farkı zararlarının tamamının dikkate alınmaması uygulaması 1 Ocak 2028'e uzatıldı. Bilançoyu kâğıt üzerinde rahatlatan bu muafiyet, gerçek bir iyileşme mi yoksa sorunun ertelenmesi mi?",
+    tag: "Hukuk ve Vergi",
+    date: "18 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "kullanilmayan-yillik-izin-sirkete-sessiz-borc",
     title: "Aralık'ın Son Haftasında Ofisler Neden Birden Boşalıyor?",
     excerpt:
