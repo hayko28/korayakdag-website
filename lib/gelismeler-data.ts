@@ -3502,6 +3502,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Kurulun özellikle indirim ve taksit tanıtımlarındaki eksik bilgilendirmeye odaklanması, kampanya metinlerini hazırlayan pazarlama ekiplerinin referans fiyat ve taahhüt süresi gibi ayrıntıları net yazmasının artık rutin bir denetim konusu haline geldiğini gösteriyor. E-ticaret ve kampanya içeriği üreten işletmelere, yayına almadan önce bu tür iddiaları belgeleyebildiklerinden emin olmalarını öneririm.",
   },
+  {
+    kurum: "TÜBİTAK",
+    tarih: "11 Aralık 2026",
+    eklendiTarihi: "2026-12-19",
+    baslik:
+      "Yerli büyük dil modeli BİLGE, bilge.gov.tr üzerinden fiilen kullanıma açıldı",
+    ozet:
+      "TÜBİTAK BİLGEM'in geliştirdiği Türkçe büyük dil modeli ailesi BİLGE, Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın duyurusuyla 11 Aralık 2026 Cuma günü saat 12.00'de bilge.gov.tr üzerinden erişime açıldı; bu, modelin önceki aylarda duyurulan 'yakında açılacak' aşamasından fiilen yayına geçtiği an oldu. Model ailesindeki beş modelden üçü ücretsiz indirilebiliyor ve kullanıcının kendi bilgisayarında veya sunucusunda çalışabiliyor; TÜBİTAK, kullanıcıların girdiği komut ve belgelerin kendi sunucularına aktarılmadığını belirtiyor.",
+    kaynakUrl:
+      "https://www.sabah.com.tr/yasam/dijitalde-yerli-imza-bilge-yayinda-7720392",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Modelin yerelde (kendi sunucunuzda) çalışabilmesi, özellikle müşteri verisini dışarı çıkarmak istemeyen işletmeler için dikkate değer bir seçenek olabilir. Türkçe metin işleme veya özetleme ihtiyacı olan şirketlere, önce düşük riskli bir iç süreçte küçük bir pilot denemesini öneririm; kurumsal kullanım için destek ve lisans koşullarının netleşmesini beklemekte fayda var.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "16 Aralık 2026",
+    eklendiTarihi: "2026-12-19",
+    baslik:
+      "2027 yılında uygulanacak elektronik ticaret idari para cezaları Resmî Gazete'de yayımlandı",
+    ozet:
+      "Ticaret Bakanlığı'nın 16 Aralık 2026 tarihli, 33462 sayılı Resmî Gazete'de yayımladığı tebliğle, 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun'un 12. maddesi kapsamındaki idari para cezaları 2027 yılı için yeniden belirlendi. Yeni tutarlar, Vergi Usul Kanunu'nun 2026 yılı için ilan edilen yüzde 27,83'lük yeniden değerleme oranıyla artırıldı ve 1 Ocak-31 Aralık 2027 döneminde uygulanacak; düzenleme 1 Ocak 2027'de yürürlüğe giriyor.",
+    kaynakUrl:
+      "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Her yıl otomatik olarak artan bu ceza kalemleri genelde ocak ayına kadar gündeme gelmiyor, ama e-ticaret sitesi veya pazar yeri üzerinden satış yapan işletmelerin bildirim, etiketleme ve tüketici bilgilendirme yükümlülüklerini yıl başlamadan bir kez gözden geçirmesini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
