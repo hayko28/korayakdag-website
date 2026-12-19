@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "gumruk-sonradan-kontrol-yonetmeligi-yapay-zeka-tespit-sayilma-2026",
+    title: "Gümrükte Sonradan Kontrol Yönetmeliği Değişti: Kontrol Bildirimi Geldikten Sonra Hatanızı Bildirirseniz Ceza İndirimini Kaybeder misiniz?",
+    excerpt: "Ticaret Bakanlığı'nın 4 Aralık 2026 tarihli ve 33450 sayılı Resmî Gazete'de yayımladığı değişiklikle, sonradan kontrole alınacak firmalar artık yapay zekâ ve makine öğrenmesi gibi 'ileri veri analitiği' yöntemleriyle seçiliyor. Kontrol bildirimi ile nihai bilgilendirme arasındaki süre gümrük idaresince 'tespit' sayılıyor; bu da Gümrük Kanunu m.234/3 ve 235/6'daki yüzde 10 ceza indirimini bazı durumlarda devre dışı bırakabiliyor. İthalatçı ve ihracatçılar için resmî yönetmelik metnine dayanan güncel rehber.",
+    category: "GÜMRÜK MEVZUATI • SONRADAN KONTROL YÖNETMELİĞİ • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1747115632855-ae7ae83acec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "transit-ticarette-kurumlar-vergisi-indirimi-yuzde-95-2026",
     title: "Malınızı Türkiye'ye Getirmeden Satarsanız Kurumlar Vergisinde Yüzde 95 İndirim Alabilir misiniz?",
     excerpt: "7582 sayılı Kanun'un Kurumlar Vergisi Kanunu 10/1-ı maddesinde yaptığı değişiklikle, malını Türkiye'ye getirmeden yurt dışında satan veya yurt dışı mal alım satımına aracılık eden şirketler artık kazancının yüzde 95'ini (İstanbul Finans Merkezi ve bazı endüstri bölgelerinde yüzde 100'ünü) kurumlar vergisi matrahından indirebiliyor. 4 Temmuz 2026 tarihli Kurumlar Vergisi Genel Tebliği (Seri No: 26) ile netleşen kapsam, şartlar ve hesaplama örneğiyle güncel rehber.",
