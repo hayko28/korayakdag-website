@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "yapay-zeka-kredisinde-asil-engel-tarih-degil-rozet",
+    title:
+      "KOSGEB Yapay Zekâ Kredisinde Son Başvuru 31 Aralık: Asıl Engel Takvim Değil, Rozet",
+    excerpt:
+      "KOSGEB'in 500 bin - 5 milyon TL faizsiz Yapay Zekâ Kredi Programı'na başvuru 31 Aralık 2026'da kapanıyor. Ama başvuru koşulu olan Teknogirişim Rozeti ayrı bir başvuru ve değerlendirme süreci gerektiriyor; son haftada rozeti olmayan bir işletme için gerçek mühlet takvimde yazanın çok öncesinde dolmuş olabilir.",
+    tag: "Devlet Destekleri",
+    date: "19 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "sermaye-kaybi-hesabinda-kur-farki-muafiyeti",
     title:
       "Sermaye Kaybı Hesabında Kur Farkı Muafiyeti: Sağlıklı mı, Yoksa Ertelenmiş mi?",
