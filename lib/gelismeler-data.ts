@@ -3530,6 +3530,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Her yıl otomatik olarak artan bu ceza kalemleri genelde ocak ayına kadar gündeme gelmiyor, ama e-ticaret sitesi veya pazar yeri üzerinden satış yapan işletmelerin bildirim, etiketleme ve tüketici bilgilendirme yükümlülüklerini yıl başlamadan bir kez gözden geçirmesini öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "16 Aralık 2026",
+    eklendiTarihi: "2026-12-20",
+    baslik:
+      "Dünya Bankası, henüz ihracat yapmayan potansiyel ihracatçılar için 2 milyar avroya kadar finansman projesini onayladı",
+    ozet:
+      "Ticaret Bakanı Ömer Bolat'ın 16 Aralık 2026'da yaptığı açıklamaya göre, Dünya Bankası İcra Kurulu, Ticaret Bakanlığı, Hazine ve Maliye Bakanlığı ve VakıfBank iş birliğiyle yürütülen İmalat ve İstihdam İçin Özel Sermaye Projesi'ni onayladı. Proje kapsamında VakıfBank aracılığıyla, henüz ihracat yapmayan ama ihracat potansiyeli yüksek görülen imalat sanayi firmalarına 10 yıl ve üzeri vadeli, Türk lirası cinsinden toplam 2 milyar avroya kadar finansman sağlanacak; Hazine karşı garanti verirken Dünya Bankası 1 milyar avroya kadar kısmi garanti sunuyor. Firmaların uygunluğu Ticaret Bakanlığı'nın mikro veri ve saha çalışmalarına dayanan bir metodolojiyle belirlenecek ve finansman alan firmalar İhracat Akademisi, hedef pazar tespiti ve ticaret müşavirlikleri gibi destek hizmetlerine de yönlendirilecek.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolatin-potansiyel-ihracatcilarimiz-icin-2-milyar-avroluk-finansman-imkani-olusturulmasina-iliskin-degerlendirmesi-16-12-2026-ankara",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Duyuruda doğrudan bir başvuru kanalı belirtilmiyor, VakıfBank'ın uygun gördüğü firmalara kendisinin ulaşması öngörülüyor. İhracata henüz başlamamış ama kapasitesi ve büyüme potansiyeli olan imalatçı firmalara, bu projeyi takip etmelerini ve VakıfBank ile ilişkilerini bu kapsamda güçlendirmelerini öneririm.",
+  },
+  {
+    kurum: "İhracatı Geliştirme A.Ş.",
+    tarih: "6 Kasım 2026",
+    eklendiTarihi: "2026-12-20",
+    baslik:
+      "İhracatı Geliştirme A.Ş. teminat sıkıntısı yaşayan ihracatçılar için Sürdürülebilirlik Destek Paketi'ni devreye aldı",
+    ozet:
+      "İhracatı Geliştirme A.Ş. (İGE) Genel Müdürü Mehmet Ali Topaç'ın 6 Kasım 2026'da duyurduğu Sürdürülebilirlik Destek Paketi, yeşil dönüşüm ve sürdürülebilirlik amaçlı kredi kullanmak isteyen ama teminatı yetersiz kalan ihracatçılara İGE'nin öz kaynağından kefalet sağlıyor. Paket kapsamında KOBİ ve KOBİ dışı ihracatçılar, GREENTİM raporu, C ve üzeri Greendeks sertifika notu, TSRS kapsamında raporu bulunması veya Ticaret Bakanlığı'ndan 'responsible' statüsü almış olmak gibi kriterlerden en az birini karşılamaları halinde 50 milyon TL'ye kadar, 24 aya kadar vadeli kredi için kefalet başvurusunda bulunabiliyor; toplam kefalet hedefi 5 milyar TL olarak belirlendi ve başvurular bankalar aracılığıyla 31 Aralık 2027'ye kadar alınıyor.",
+    kaynakUrl:
+      "https://www.foreks.com/haber/detay/6aed8c564b1852391445d4a6/AA/tr/ige-surdurulebilirlik-destek-paketini-hayata-gecirdi-06-11-26/",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Bu paketin asıl ayırt edici yanı, teminat yetersizliğini aşmak için İGE'nin kendi öz kaynağını kefalet olarak kullanması. Sürdürülebilirlik raporlaması veya sertifikasyonu olan ama banka teminatı sınırlı kalan ihracatçı KOBİ'lere, hangi kritere uygun olduklarını netleştirip bankalarıyla bu paket üzerinden görüşmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
