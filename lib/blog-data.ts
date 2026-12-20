@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "e-ticaret-pazaryeri-idari-para-cezalari-2027",
+    title: "Kendi Sitenizden veya Pazaryerinden Satış Yapıyorsanız: 2027'de Elektronik Ticaret Cezaları Ne Kadar Oldu?",
+    excerpt: "Ticaret Bakanlığı'nın 16 Aralık 2026 tarihli ve 33462 sayılı Resmî Gazete'de yayımladığı tebliğle, 6563 sayılı Kanun'un 12. maddesindeki idari para cezaları 2027 için yeniden belirlendi. Kendi e-ticaret sitenizi işletiyorsanız ve pazaryerinde satıcıysanız bilmeniz gereken tutarlar, Ek Madde 1'in satıcılara sağladığı koruma ve büyük pazaryerlerine özel yükümlülüklerle güncel rehber.",
+    category: "TİCARET HUKUKU • E-TİCARET CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "11 Dakika",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "gumruk-sonradan-kontrol-yonetmeligi-yapay-zeka-tespit-sayilma-2026",
     title: "Gümrükte Sonradan Kontrol Yönetmeliği Değişti: Kontrol Bildirimi Geldikten Sonra Hatanızı Bildirirseniz Ceza İndirimini Kaybeder misiniz?",
     excerpt: "Ticaret Bakanlığı'nın 4 Aralık 2026 tarihli ve 33450 sayılı Resmî Gazete'de yayımladığı değişiklikle, sonradan kontrole alınacak firmalar artık yapay zekâ ve makine öğrenmesi gibi 'ileri veri analitiği' yöntemleriyle seçiliyor. Kontrol bildirimi ile nihai bilgilendirme arasındaki süre gümrük idaresince 'tespit' sayılıyor; bu da Gümrük Kanunu m.234/3 ve 235/6'daki yüzde 10 ceza indirimini bazı durumlarda devre dışı bırakabiliyor. İthalatçı ve ihracatçılar için resmî yönetmelik metnine dayanan güncel rehber.",
