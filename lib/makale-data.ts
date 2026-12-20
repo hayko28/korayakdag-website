@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "bilge-yerli-yapay-zeka-kobiler-icin-anlami",
+    title:
+      "Yerli Yapay Zeka BİLGE Yayında: KOBİ'ler İçin Asıl Fark Model Yeteneği Değil",
+    excerpt:
+      "TÜBİTAK BİLGEM'in geliştirdiği Türkçe büyük dil modeli BİLGE, 11 Aralık 2026'da bilge.gov.tr üzerinden kullanıma açıldı. Modellerin kendi sunucunuzda çalışabilmesi, müşteri verisini dışarı çıkarmak istemeyen şirketler için KVKK tartışmasını teoriden çıkarıp somut bir seçeneğe dönüştürüyor; ama kurumsal destek ve lisans koşulları henüz netleşmedi.",
+    tag: "Strateji",
+    date: "20 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "yapay-zeka-kredisinde-asil-engel-tarih-degil-rozet",
     title:
       "KOSGEB Yapay Zekâ Kredisinde Son Başvuru 31 Aralık: Asıl Engel Takvim Değil, Rozet",
