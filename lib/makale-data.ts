@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "kidem-tazminati-tavaninin-gercek-maliyeti",
+    title:
+      "Kıdem Tazminatı Tavanı Anayasaya Uygun Bulundu: Yüksek Maaşlı Yöneticiyi Asıl Vuran Fark",
+    excerpt:
+      "Anayasa Mahkemesi, 30 Kasım 2026'da Resmi Gazete'de yayımlanan kararıyla kıdem tazminatı tavanını anayasaya uygun buldu; 2026'nın ikinci yarısında tavan bir hizmet yılı için 73.729,87 TL brüt. Maaşı yüksek bir yönetici için bu, kıdem tazminatının maaşa göre beklenenin neredeyse yarısında kalması demek; asıl soru tavanın kaç lira olduğu değil, bu farkın sözleşmede nasıl telafi edildiği.",
+    tag: "Hukuk ve Vergi",
+    date: "21 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "bilge-yerli-yapay-zeka-kobiler-icin-anlami",
     title:
       "Yerli Yapay Zeka BİLGE Yayında: KOBİ'ler İçin Asıl Fark Model Yeteneği Değil",
