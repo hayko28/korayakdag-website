@@ -3558,6 +3558,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu paketin asıl ayırt edici yanı, teminat yetersizliğini aşmak için İGE'nin kendi öz kaynağını kefalet olarak kullanması. Sürdürülebilirlik raporlaması veya sertifikasyonu olan ama banka teminatı sınırlı kalan ihracatçı KOBİ'lere, hangi kritere uygun olduklarını netleştirip bankalarıyla bu paket üzerinden görüşmelerini öneririm.",
   },
+  {
+    kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-21",
+    baslik:
+      "Kadın, genç ve mesleki yeterlilik belgesi sahiplerine yönelik istihdam teşviki 2028 sonuna kadar uzatıldı",
+    ozet:
+      "10 Aralık 2026 tarihli Resmî Gazete'de yayımlanan 7599 sayılı Kanun'la, 4447 sayılı İşsizlik Sigortası Kanunu'nun geçici 10. maddesinde düzenlenen ve kadın, genç ile mesleki yeterlilik belgesi sahibi çalışanların işe alımında işveren hissesine ait sigorta primini Fon'dan karşılayan teşvikin süresi 31 Aralık 2025'ten 31 Aralık 2028'e uzatıldı; Cumhurbaşkanına süreyi uzatma yetkisi de 2029 sonuna kadar genişletildi. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, teşvik kapsamına 2027-2029 döneminde toplam yaklaşık 220,5 milyar TL kaynak ayrıldığını açıkladı.",
+    kaynakUrl:
+      "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Bu teşvik süresi daha önce de dönem dönem uzatıldığı için bazı işverenler krediyi/teşviki 'nasıl olsa biter' diye planlamıyor; oysa 2028 sonuna kadar netleşen bu süre, özellikle kadın ve genç istihdamını artırmayı düşünen KOBİ'lerin işe alım bütçesini daha uzun vadeli kurmasına imkan tanıyor.",
+  },
+  {
+    kurum: "Gelir İdaresi Başkanlığı",
+    tarih: "24 Kasım 2026",
+    eklendiTarihi: "2026-12-21",
+    baslik:
+      "VUK Genel Tebliği (Sıra No: 598) ile e-Arşiv Fatura, e-Bilet ve e-Serbest Meslek Makbuzu uygulamalarında değişiklik yapıldı",
+    ozet:
+      "24 Kasım 2026 tarihli, 33440 sayılı Resmî Gazete'de yayımlanan 598 Sıra No'lu Vergi Usul Kanunu Genel Tebliği, 509 Sıra No'lu tebliğde e-Belge uygulamalarına ilişkin çeşitli değişiklikler getirdi: 'Bilgi Fişi' tanımı tamamen kaldırıldı, e-Arşiv uygulamasına dahil olmayan mükelleflerin belirli mobil ödeme sistemleri veya izinli yeni nesil ÖKC'ler üzerinden fatura düzenlemesine ilişkin usul netleştirildi ve yeni nesil ÖKC'sini işyerinde bulunduran hekim, diş hekimi ile veteriner hekimler ayrıca POS cihazı bulundurma zorunluluğundan muaf tutuldu. Değişiklikler 1 Ocak 2027'de yürürlüğe girecek.",
+    kaynakUrl:
+      "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-2.htm",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: 'Bilgi Fişi' tanımının tebliğden tamamen çıkarılması, e-Arşiv dışında kalıp güncel yeni nesil ÖKC kullanan küçük işletmelerin belge düzenleme usulünü sadeleştiriyor. 1 Ocak'a kadar süre var, ama POS muafiyeti gibi ayrıntıların muhasebe ekibiyle şimdiden gözden geçirilmesini öneririm.",
+  },
+  {
+    kurum: "SPK",
+    tarih: "7 Aralık 2026",
+    eklendiTarihi: "2026-12-21",
+    baslik:
+      "SPK nitelikli yatırımcı eşiğini 50 milyon TL'ye çıkardı, halka arzda asgari piyasa değeri şartı getirdi",
+    ozet:
+      "SPK'nın 7 Aralık 2026 tarihli 'Sermaye Piyasalarında Hayata Geçirilen Düzenlemeler' başlıklı basın duyurusuna göre nitelikli yatırımcı sayılmak için aranan asgari finansal varlık tutarı 10 milyon TL'den 50 milyon TL'ye yükseltildi; borsada işlem gören şirketlerde doğrudan pay sahipliğinin kamuya açıklanması gereken eşik de yüzde 5'ten yüzde 3'e düşürüldü. Aynı duyuruyla halka arz edilecek payların BIST Yıldız Pazar'da en az 4 milyar TL, BIST Ana Pazar'da en az 1 milyar TL piyasa değerine sahip olması şartı getirildi ve Borsa İstanbul Pay Piyasası'ndaki açığa satış yasağı kaldırıldı.",
+    kaynakUrl:
+      "https://spk.gov.tr/duyurular/basin-duyurulari/2026/sermaye-piyasalarinda-hayata-gecirilen-duzenlemeler-ve-gelecek-donem-calismalarina-iliskin-basin-duyurusu",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Nitelikli yatırımcı eşiğinin beş katına çıkması, halka açılmadan önce özel sermaye veya melek yatırımcı turu planlayan şirketler için potansiyel yatırımcı havuzunu daraltabilir. Halka arz veya büyük tutarlı pay satışı planlayan şirketlere, yeni piyasa değeri eşiklerini ve yatırımcı profillerini bu düzenlemeye göre yeniden değerlendirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
