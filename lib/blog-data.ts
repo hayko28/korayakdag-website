@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "hazine-arazisi-yatirim-on-izin-suresi-4-yila-cikti-2026",
+    title: "Yatırım Amaçlı Hazine Taşınmazında Ön İzin Süresi Dört Yıla Çıktı: 2026 Milli Emlak Tebliği Ne Değiştirdi?",
+    excerpt: "15 Aralık 2026 tarihli ve 33461 sayılı Resmî Gazete'de yayımlanan 427 sıra no'lu Milli Emlak Genel Tebliği değişikliğiyle, yatırım amaçlı Hazine taşınmazı satışında tanınan ön izin süresi toplamda en çok iki yıldan dört yıla çıkarıldı. 4706 sayılı Kanun'a dayanan asgari 50 milyon dolarlık yatırım ve 100 kişilik istihdam şartları, geçiş hükmü, başvuru süreci ve geri alma riskiyle resmî kaynaklara dayanan güncel rehber.",
+    category: "YATIRIM TEŞVİKLERİ • HAZİNE TAŞINMAZI SATIŞI • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1786744026397-32dade526eaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "e-ticaret-pazaryeri-idari-para-cezalari-2027",
     title: "Kendi Sitenizden veya Pazaryerinden Satış Yapıyorsanız: 2027'de Elektronik Ticaret Cezaları Ne Kadar Oldu?",
     excerpt: "Ticaret Bakanlığı'nın 16 Aralık 2026 tarihli ve 33462 sayılı Resmî Gazete'de yayımladığı tebliğle, 6563 sayılı Kanun'un 12. maddesindeki idari para cezaları 2027 için yeniden belirlendi. Kendi e-ticaret sitenizi işletiyorsanız ve pazaryerinde satıcıysanız bilmeniz gereken tutarlar, Ek Madde 1'in satıcılara sağladığı koruma ve büyük pazaryerlerine özel yükümlülüklerle güncel rehber.",
