@@ -3600,6 +3600,47 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Nitelikli yatırımcı eşiğinin beş katına çıkması, halka açılmadan önce özel sermaye veya melek yatırımcı turu planlayan şirketler için potansiyel yatırımcı havuzunu daraltabilir. Halka arz veya büyük tutarlı pay satışı planlayan şirketlere, yeni piyasa değeri eşiklerini ve yatırımcı profillerini bu düzenlemeye göre yeniden değerlendirmelerini öneririm.",
   },
+  {
+    kurum: "KGK",
+    tarih: "4 Kasım 2026 (1 Ocak 2027'de yürürlüğe girecek)",
+    eklendiTarihi: "2026-12-22",
+    baslik:
+      "KGK, TFRS 18'e uyumlu yeni 'Finansal Tablo Örnekleri ve Kullanım Rehberi'ni yayımladı",
+    ozet:
+      "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulu'nun 30 Ekim 2026 tarihli kararı 4 Kasım 2026'da 33420 sayılı Resmî Gazete'de yayımlandı ve 2019'dan beri uygulanan rehberin yerini TFRS 18'in getirdiği yeni sunum yapısına uygun bir rehber aldı. Yeni rehber 1 Ocak 2027 ve sonrasında başlayan hesap dönemlerinde uygulanacak; TFRS 18'i erken uygulamayı tercih eden işletmeler rehberi de erken uygulayabilecek. Kamuyu Aydınlatma Platformu'na finansal tablo bildiren bağımsız denetime tabi işletmeler ana/alt kalem ve ara toplamları bu rehbere ve TFRS Taksonomisi'ne uygun oluşturmak zorunda; denetime tabi olmayan TFRS uygulayıcıları için kullanım isteğe bağlı.",
+    kaynakUrl:
+      "https://www.resmigazete.gov.tr/eskiler/2026/11/20261104-2.pdf",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: TFRS 18 esas olarak kâr/zarar tablosunun sunumunu ve 'esas faaliyet kârı' gibi yeni ara toplamları zorunlu kılıyor, bu da yıllardır aynı formatta rapor hazırlayan şirketler için 2027 bütçe dönemine girerken raporlama şablonlarının gözden geçirilmesini gerektiriyor. Bağımsız denetime tabi şirketlere, finans ekipleriyle bu yeni formatı 2026 yıl sonu kapanışından önce bir kez test etmelerini öneririm.",
+  },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-22",
+    baslik:
+      "Teknoloji Hamlesi Programı kapsamında Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı açıldı",
+    ozet:
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın 10 Aralık 2026'da duyurduğu çağrı, Millî Teknoloji Hamlesi vizyonu kapsamındaki Teknoloji Hamlesi Programı'nın yeni dönemini oluşturuyor; elektronik ve makine kategorileri ile yeni nesil bilgi ve iletişim teknolojilerinde toplam 192 teknoloji alanını ve yüksek/orta-yüksek teknolojili sektörlerden seçilmiş 781 ürünü kapsıyor. Başvurular hamle.gov.tr üzerinden 12 Şubat 2027'ye kadar alınıyor; Bakan Kacır, programın önceki çağrılarının bugüne kadar 212 projeyi desteklediğini, 24,6 milyar TL Ar-Ge harcaması ve 190,9 milyar TL yatırım hareketi yarattığını belirtti.",
+    kaynakUrl: "https://www.milliyet.com.tr/7718718",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Çağrı kapsamındaki 192 teknoloji alanı ve 781 ürünlük liste oldukça geniş; başvuru öncesi firmanın kendi ürün veya teknoloji alanının bu listede yer alıp almadığını hamle.gov.tr üzerinden netleştirmesini öneririm. Son başvuruya kadar süre var, destek oranı ve bütçe üst limitleri gibi ayrıntıları başvuru rehberinde mali müşavirle birlikte şimdiden modellemek, projeyi daha güçlü hazırlamaya yardımcı olur.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "17 Aralık 2026",
+    eklendiTarihi: "2026-12-22",
+    baslik:
+      "Ticaret Bakanlığı: Reklam Kurulu 2026'da indirimli satış reklamlarına ilişkin 159 dosyaya 47 milyon TL'yi aşan ceza uyguladı",
+    ozet:
+      "Ticaret Bakanlığı'nın 17 Aralık 2026'da açıkladığı verilere göre Reklam Kurulu, 2026 yılı boyunca indirimli satış reklamlarına ilişkin 167 dosyayı görüştü; bunlardan 159'unda mevzuata aykırılık tespit edilerek durdurma cezasının yanında toplam 47 milyon TL'yi aşan idari para cezası uygulandı. Bakanlık, 1 Ağustos 2026'da yürürlüğe giren yönetmelik değişikliğiyle koşullu satış ve sadakat programı reklamlarının da indirimli satış denetimi kapsamına alındığını hatırlattı ve Kasım ayı kampanyalarına ilişkin incelemelerin sürdüğünü belirtti.",
+    kaynakUrl:
+      "https://www.dha.com.tr/gundem/aldatici-indirim-reklamlarina-47-milyon-lira-ceza-3002141",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Koşullu satış ve sadakat programı reklamlarının da artık bu kapsamda değerlendirilmesi, kampanya metinlerini hazırlayan pazarlama ekiplerinin sadece 'indirim' ibaresine değil, şart ve istisnaların nasıl sunulduğuna da dikkat etmesi gerektiğini gösteriyor. Yıl sonu ve yeni yıl kampanyası hazırlayan işletmelere, referans fiyat ve koşul metinlerini yayına almadan önce bir kez daha gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
