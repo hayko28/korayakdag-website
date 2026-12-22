@@ -998,7 +998,7 @@ export function tkdkDegerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTaslak {
   const gerekceler: string[] = [];
   const eksikAlanlar: string[] = [];
   const uyarilar = [
-    "TKDK hibeleri yalnızca Kurum tarafından ilan edilen çağrı dönemlerinde açılır. 2026 takvimindeki çağrıların hepsi kapandı (son: 12. çağrı, M1/101, başvuru teslimi 7 Eylül 2026'da bitti); Ekim-Aralık 2026 için yeni bir çağrı tespit edilemedi. Yeni çağrı için tkdk.gov.tr/Duyuru takip edilmelidir.",
+    "TKDK hibeleri yalnızca Kurum tarafından ilan edilen çağrı dönemlerinde açılır. M1/101 ve M3/103 çağrıları kapandı (son M1: 12. çağrı, teslim 7 Eylül 2026). M7/302 için 18 Aralık 2026'da 13. çağrı ilan edildi: başvurular 12 Ocak 2027 09:00'da başlar, online sistem 12 Şubat 2027 18:00'de kapanır, son teslim 19 Şubat 2027 18:00'dir (açık alan bitkisel üretim, arıcılık ve kırsal turizm hariç). Diğer tedbirler için tkdk.gov.tr/Duyuru takip edilmelidir.",
     "2026 çağrıları 81 ilin tamamından başvuru kabul etti (eskiden görülen 42 il sınırı artık geçerli değil); yeni çağrıda il kapsamı ve tedbir bazlı şartlar çağrı ilanından teyit edilmelidir.",
     "Proje bütçesi alt/üst limitleri TEDBİR BAZINDA değişir (örn. M7/302 için görülen üst limit ~500.000 Euro) — bu ön analizde tek bir aralık varsayılmıyor, kesin limit seçtiğiniz tedbirin güncel Başvuru Çağrı Rehberi'nden teyit edilmelidir.",
     "Yaş (gerçek kişi başvurularında) ve mikro ölçek hariç tutma gibi bazı şartlar yalnızca ikincil kaynaklardan görüldü, TKDK'nın tedbir rehberi PDF'leriyle teyit edilemedi — kesinleştirmek için bir TKDK danışmanına danışmanız önerilir.",
@@ -1037,8 +1037,8 @@ export function tkdkDegerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTaslak {
       "Girilen bilgilerle ön koşulların çoğu sağlanıyor, ancak bazı alanlar eksik.",
       gerekceler,
       [...uyarilar, `Eksik bilgiler: ${eksikAlanlar.join(", ")}.`],
-      true,
-      "2026 çağrıları kapandı (son: 7 Eylül 2026). M7 çağrı ilanı ertelendi, henüz açılmadı; TKDK duyurusu takip edilmeli"
+      g.tkdkSektoru !== "m7_cesitlendirme",
+      tkdkCagriDurumu(g.tkdkSektoru)
     );
   }
 
@@ -1046,12 +1046,20 @@ export function tkdkDegerlendir(g: DestekBasvuruGirdisi): ProgramSonucuTaslak {
   // Başvuru Çağrı Rehberi PDF'lerinden okunamadığı için tam doğrulanamıyor; şu an açık çağrı da yok.
   return sonuc(
     meta.programId, meta.programAdi, meta.kurum, "kismen_uygun",
-    "Genel çerçeveye uyuyorsunuz; ancak tedbir bazlı başvuru şartları çağrı rehberiyle teyit edilemediği ve şu an açık çağrı bulunmadığı için net sonuç verilemiyor.",
+    g.tkdkSektoru === "m7_cesitlendirme"
+      ? "Genel çerçeveye uyuyorsunuz; M7/302 için 13. çağrı 12 Ocak 2027'de başlıyor. Tedbir bazlı başvuru şartları Çağrı Rehberi V13.0 ile teyit edilmeden net sonuç verilemiyor."
+      : "Genel çerçeveye uyuyorsunuz; ancak tedbir bazlı başvuru şartları çağrı rehberiyle teyit edilemediği ve seçtiğiniz tedbirde şu an açık çağrı bulunmadığı için net sonuç verilemiyor.",
     gerekceler,
     uyarilar,
-    true,
-    "2026 çağrıları kapandı (son: 7 Eylül 2026). M7 çağrı ilanı ertelendi, henüz açılmadı; TKDK duyurusu takip edilmeli"
+    g.tkdkSektoru !== "m7_cesitlendirme",
+    tkdkCagriDurumu(g.tkdkSektoru)
   );
+}
+
+function tkdkCagriDurumu(sektor?: string): string {
+  return sektor === "m7_cesitlendirme"
+    ? "M7/302 13. çağrı: başvuru 12 Ocak 2027 09:00'da başlar, son teslim 19 Şubat 2027 18:00"
+    : "Bu tedbirde açık çağrı yok (M1 son teslim 7 Eylül 2026, M3 20 Temmuz 2026); TKDK duyurusu takip edilmeli";
 }
 
 // --- 10) Turquality / Marka Destek Programı ---
@@ -1936,7 +1944,7 @@ export function istihdamiKorumaDegerlendir(g: DestekBasvuruGirdisi): ProgramSonu
   const gerekceler: string[] = [];
   const eksikAlanlar: string[] = [];
   const uyarilar = [
-    "2026-2 dönemi başvuruları 1 Eylül - 30 Kasım 2026 tarihleri arasında açık (31 Ekim'den uzatıldı); bu tarihten sonra bu dönem için yeni başvuru alınmaz.",
+    "2026-2 dönemi başvuruları 1 Eylül - 30 Kasım 2026 tarihleri arasındaydı ve kapandı (31 Ekim'den uzatılmıştı); 22 Aralık 2026 itibarıyla KOSGEB sayfasında uzatma veya yeni dönem duyurusu yok.",
     "Program dönemsel yürütülüyor: 2026-2 dönemi kapandıktan sonra KOSGEB yeni bir dönem (2026-3 vb.) açabilir, farklı kurallarla (örn. performans desteğinin geri gelmesi/kaldırılması, farklı referans-koruma dönemi tarihleri) — bu analiz yalnızca 2026-2 dönemi kurallarını yansıtıyor, yeni dönem açıldığında güncel duyuru kontrol edilmelidir.",
     "Bu dönemde yalnızca finansman desteği (kredi faiz/kâr payının 12 puana kadarki kısmı, geri ödemesiz) var — performans desteği (çalışan başına aylık 3.500 TL) bu dönemde uygulanmıyor.",
     "Kredi limiti, Ocak-Haziran 2026 dönemine ait aylık ortalama prime esas kazanç toplamına göre hesaplanır; KOBİ'lerde üst limit 50.000.000 TL, büyük işletmelerde 150.000.000 TL.",
@@ -1998,18 +2006,18 @@ export function istihdamiKorumaDegerlendir(g: DestekBasvuruGirdisi): ProgramSonu
       "Girilen bilgilerle ön koşulların bir kısmı sağlanıyor, ancak bazı alanlar eksik.",
       gerekceler,
       [...uyarilar, `Eksik bilgiler: ${eksikAlanlar.join(", ")}.`],
-      undefined,
-      "30 Kasım 2026 (2026-2 dönemi, 31 Ekim'den uzatıldı)"
+      true,
+      "30 Kasım 2026 (2026-2 dönemi kapandı)"
     );
   }
 
   return sonuc(
     meta.programId, meta.programAdi, meta.kurum, "uygun",
-    "Girilen bilgilere göre başvuru şartlarının tamamı sağlanıyor. Kredi limiti hesabı ve protokollü banka kredi değerlendirmesi başvuru sonrası aşamalardır.",
+    "Girilen bilgilere göre başvuru şartlarının tamamı sağlanıyor. Ancak 2026-2 dönemi başvuruları kapandı; yeni dönem açılırsa başvurulabilir.",
     gerekceler,
     uyarilar,
-    undefined,
-    "30 Kasım 2026 (2026-2 dönemi, 31 Ekim'den uzatıldı)"
+    true,
+    "30 Kasım 2026 (2026-2 dönemi kapandı)"
   );
 }
 

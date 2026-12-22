@@ -1,5 +1,5 @@
 {
-  "sonKontrol": "2026-12-19",
+  "sonKontrol": "2026-12-22",
   "kosgeb": [
     {
       "ad": "Girişimci Destek Programı (İş Kurma Desteği, İş Geliştirme Desteği, İş Geliştirme Faiz/Kâr Payı Desteği)",
@@ -81,8 +81,8 @@
     },
     {
       "ad": "İstihdamı Koruma Destek Programı (2026-2 dönemi, finansman desteği)",
-      "durum": "acik",
-      "sonTarih": "30 Kasım 2026 (başvuru penceresi 1 Eylül - 30 Kasım 2026; 30 Ekim 2026 güncellemesiyle 31 Ekim'den uzatıldı)",
+      "durum": "kapali",
+      "sonTarih": "2026-2 dönemi başvuruları 30 Kasım 2026'da kapandı (başvuru penceresi 1 Eylül - 30 Kasım 2026; 30 Ekim 2026 güncellemesiyle 31 Ekim'den uzatılmıştı). 22 Aralık 2026 itibarıyla KOSGEB sayfasında yeni uzatma veya yeni dönem (2027) duyurusu yok.",
       "ozet": "İmalat sanayinde çalışan sayısını korumak için 12 puan geri ödemesiz faiz desteğiyle banka kredisi sağlayan, KOBİ ve büyük işletmelere açık program.",
       "amac": "İmalat sektöründe 5510 sayılı Kanun 4/1-(a) kapsamında sigortalı çalışanların istihdamını korumak ve artırmak.",
       "kimler": [
@@ -126,8 +126,8 @@
         "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2026/2026.09.01/00_I%CC%87stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Yo%CC%88nergesi_01.09.26-763613.pdf",
         "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0stihdam%C4%B1%20Koruma/2026/2026.09.01/07_I%CC%87stihdam%C4%B1_Koruma_Destek_Program%C4%B1_Destek_Hesaplama_Tablosu_01.09.26.xlsx"
       ],
-      "dogrulama": "2026-11-13: program sayfası, 2026-2 dönemi Yönergesi (01.09.2026) ve Destek Hesaplama Tablosu (01.09.26) okundu; dönem 1 Eylül-30 Kasım 2026 hâlâ geçerli, 30 Ekim 2026 güncellemesiyle 31 Ekim'den uzatıldı (önceki 2026-1 dönemi 3 Mart-30 Nisan 2026). Doğrulananlar: kredi limiti formülü ve bir kat artırım (md. 8/3), kredi şartlarının bankalarla protokolde belirlenmesi, faiz desteğinin yalnızca vergi ve SGK prim borcunda kullanılması (md. ödeme hükmü), faiz desteği hesap yöntemi (tablo). Doğrulanamayan: artırımlı tutara 50/150 milyon TL üst limitinin uygulanıp uygulanmadığı. Çalışan başına 3.500 TL performans desteği yalnızca 2026-1 döneminde uygulanmıştı, 2026-2'de yoktur. Örnek senaryolar yönerge ve çağrı metinleri esas alınarak hazırlandı.",
-      "kapak": "30 Kasım 2026",
+      "dogrulama": "2026-12-22: KOSGEB program sayfası (destekdetay/9224) ve 28.08.2026 tarihli genişletme duyurusu (detay/9471, güncelleme 30.10.2026) yeniden okundu; başvuru tarihleri 1 Eylül-30 Kasım 2026 olarak duruyor, süre geçti, uzatma ve yeni dönem duyurusu yok. Önceki doğrulama, 2026-11-13: program sayfası, 2026-2 dönemi Yönergesi (01.09.2026) ve Destek Hesaplama Tablosu (01.09.26) okundu; dönem 1 Eylül-30 Kasım 2026 hâlâ geçerli, 30 Ekim 2026 güncellemesiyle 31 Ekim'den uzatıldı (önceki 2026-1 dönemi 3 Mart-30 Nisan 2026). Doğrulananlar: kredi limiti formülü ve bir kat artırım (md. 8/3), kredi şartlarının bankalarla protokolde belirlenmesi, faiz desteğinin yalnızca vergi ve SGK prim borcunda kullanılması (md. ödeme hükmü), faiz desteği hesap yöntemi (tablo). Doğrulanamayan: artırımlı tutara 50/150 milyon TL üst limitinin uygulanıp uygulanmadığı. Çalışan başına 3.500 TL performans desteği yalnızca 2026-1 döneminde uygulanmıştı, 2026-2'de yoktur. Örnek senaryolar yönerge ve çağrı metinleri esas alınarak hazırlandı.",
+      "kapak": "Kapandı (30 Kasım 2026)",
       "ornekler": [
         "Temsili kredi limiti hesabı (yeterlilik yok): Plastik ürünleri imalatı yapan (NACE Kısım C, 31.12.2025 itibarıyla idari kayıtlarda imalat kodu var), 5510 sayılı Kanun 4/1-(a) kapsamında 120 sigortalı çalıştıran bir KOBİ. Ocak-Haziran 2026 muhtasar ve prim hizmet beyannamelerinde destek kapsamındaki iş yerleri için beyan edilen aylık ortalama prime esas kazanç (PEK) toplamı temsili olarak 14.000.000 TL olsun. Resmi formül: kredi limiti = aylık ortalama PEK x koruma dönemindeki ay sayısının altıda biri; koruma dönemi Temmuz-Aralık 2026 (6 ay) olduğundan çarpan 1'dir, yani kredi limiti 14.000.000 TL'dir ve KOBİ üst limiti olan 50.000.000 TL'nin altındadır. (Karşıladığı şartlar: NACE Kısım C, KOBİ, güncel İşletme Beyanı, referans döneminde sıfırdan büyük ortalama prim günü, protokol bankası kredisi. Rakamlar temsilidir.)",
         "Mali yeterlilikle iki katına çıkarma (temsili): Aylık ortalama PEK temsili olarak 18.000.000 TL olan bir imalat KOBİ'sinin 2025 faaliyet kârı sıfırın üzerinde ve toplam borç / faaliyet kârı oranı 3 veya altındadır. Mali yeterliliği sağladığı için kredi tutarı bir kat artırımlı uygulanır: 18.000.000 TL x 2 = 36.000.000 TL, KOBİ üst limiti olan 50.000.000 TL'nin altında olduğundan tamamı kullanılabilir. (Karşıladığı şartlar: mali yeterlilik ölçütleri, KOBİ, imalat NACE kodu. Rakamlar temsilidir.)",
@@ -628,7 +628,7 @@
       "ad": "Acil Durumlar Desteği: Sel ve Taşkından Etkilenen İşletmelere Faiz/Kâr Payı Desteği",
       "durum": "acik",
       "kapak": "31 Aralık 2026",
-      "sonTarih": "Başvurular 30 Kasım 2026'da başladı, son başvuru 31 Aralık 2026.",
+      "sonTarih": "Başvurular 7 Aralık 2026'da başladı, son başvuru 31 Aralık 2026.",
       "ozet": "Sel, taşkın ve benzeri afetlerden etkilenen mikro ve küçük işletmelere, faiz veya kâr payı KOSGEB tarafından karşılanan işletme sermayesi kredisi: küçüklere 1 milyon TL, mikrolara 500 bin TL'ye kadar.",
       "amac": "Afetlerden etkilenen işletmelerin finansman yükünü hafifletmek, faaliyetlerini sürdürmelerini ve afet sonrası toparlanmayı desteklemek.",
       "kimler": [
@@ -948,8 +948,8 @@
     },
     {
       "ad": "Innowwide 5. Çağrı (Yenilikçi KOBİ'ler için Avrupa Ortaklığı, Avrupa dışı pazar fizibilitesi)",
-      "durum": "acik",
-      "sonTarih": "1 Aralık 2026, 14:00 (CET)",
+      "durum": "kapali",
+      "sonTarih": "Çağrı 1 Aralık 2026, 14:00'te (CET) kapandı.",
       "ozet": "Yenilikçi KOBİ'lerin Avrupa dışındaki hedef pazarda yapacağı 6 aya kadar fizibilite projesine %70 oranında, en fazla 60.000 avro hibe verir.",
       "amac": "Yenilikçi KOBİ'lerin ürün, süreç veya hizmetlerinin Avrupa dışındaki hedef pazarlarda teknik ve ticari uygulanabilirliğini değerlendiren piyasa fizibilite projelerini desteklemek.",
       "kimler": [
@@ -1539,7 +1539,7 @@
     {
       "ad": "1832 - Sanayide Yeşil Dönüşüm Çağrısı (2026-3)",
       "durum": "acik",
-      "sonTarih": "4 Ocak 2027 (1832 Sanayide Yeşil Dönüşüm 2026-3 çağrısı 9 Kasım 2026'da açıldı; kuruluş bazlı ön kayıt onayı için son tarih 30 Aralık 2026; önceki 2026-2 çağrısı 12 Ekim 2026'da kapanmıştı)",
+      "sonTarih": "11 Ocak 2027, 23:59 (TÜBİTAK çağrı sayfasında 22 Aralık 2026 itibarıyla başvuru aralığı 9 Kasım 2026 - 11 Ocak 2027 yazıyor; önceki doğrulamada 4 Ocak 2027 görülmüştü, güncel resmi sayfa esas alındı). 1832 Sanayide Yeşil Dönüşüm 2026-3 çağrısı 9 Kasım 2026'da açıldı; kuruluş bazlı ön kayıt onayı için son tarih 30 Aralık 2026; önceki 2026-2 çağrısı 12 Ekim 2026'da kapanmıştı)",
       "ozet": "Yeşil dönüşüm Ar-Ge projelerine KOBİ'ye %80, büyüğe %70 oranında geri ödemeli destek veren, proje sonunda KOBİ'de %60, büyük ölçekte %50'si hibeye dönüşen çağrı; 2026-3 çağrısı 9 Kasım 2026'da açıldı.",
       "amac": "Dünya Bankası destekli Türkiye Yeşil Sanayi Projesi kapsamında firmaların THS 3-9 aralığındaki yeşil dönüşüm Ar-Ge çalışmalarını desteklemek.",
       "kimler": [
@@ -1592,8 +1592,8 @@
         "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf",
         "https://tubitak.gov.tr/sites/default/files/2026-05/1801_Uygulama_Esaslari_80_YK_islenmis_hali_0.pdf"
       ],
-      "dogrulama": "2026-11-13: TÜBİTAK 1832 program sayfası ve 1832 Sanayide Yeşil Dönüşüm 2026-3 Çağrı Duyurusu PDF'i (m.8 bütçe ve limitler, m.9 süre, m.10 ödemeler, m.11 giderler, m.12 destek oranı, m.13 hibeye dönüşüm, m.16 takvim, m.17 koşullar, m.25 izleme) okundu. 2026-3 çağrısı 9 Kasım 2026'da açıldı ve 4 Ocak 2027'de kapanıyor; bütçe üst sınırları 16/26/55 milyon TL'ye güncellenmiş, hibeye dönüşüm oranları (büyük %50, KOBİ %60) ve ödeme akışı çağrı metninden doğrulandı.",
-      "kapak": "4 Ocak 2027",
+      "dogrulama": "2026-11-13: TÜBİTAK 1832 program sayfası ve 1832 Sanayide Yeşil Dönüşüm 2026-3 Çağrı Duyurusu PDF'i (m.8 bütçe ve limitler, m.9 süre, m.10 ödemeler, m.11 giderler, m.12 destek oranı, m.13 hibeye dönüşüm, m.16 takvim, m.17 koşullar, m.25 izleme) okundu. 2026-3 çağrısı 9 Kasım 2026'da açıldı ve 11 Ocak 2027'de kapanıyor; bütçe üst sınırları 16/26/55 milyon TL'ye güncellenmiş, hibeye dönüşüm oranları (büyük %50, KOBİ %60) ve ödeme akışı çağrı metninden doğrulandı.",
+      "kapak": "11 Ocak 2027",
       "ornekler": [
         "Sermaye şirketi niteliğinde, tescilli 2 yıldan eski, KOBİ ölçeğinde bir endüstriyel pompa üreticisi, THS 4 seviyesinden başlayarak proje sonunda THS 7 seviyesine ulaşmayı hedefleyen, üretim biriminde elektrik tüketimini %10'dan fazla azaltan yeni bir yüksek verimli pompa ve sürücü sistemi geliştiriyor. Personel, malzeme, test ve CE belgelendirmesi destek kapsamında, ölçek büyütme çalışması projede yer alıyor. (Karşıladığı şartlar: THS 3-9 aralığı, bitiş en az THS 7, ölçek büyütme çalışması, YDG 1, Temiz enerji veya iklim konu başlığı, KOBİ için %80 oran.)",
         "Orta ölçekli bir plastik geri dönüşüm firması, karışık plastik atıklardan yüksek kaliteli hammadde elde eden yenilikçi bir ayrıştırma ve yeniden işleme sürecinin pilot ölçekli prototipini geliştiriyor. (Karşıladığı şartlar: Döngüsel ekonomi konu başlığı, geri dönüştürülemeyen atık miktarında azalma (YDG 3) veya yenilikçi yeşil teknoloji (YDG 4), THS 3-9 aralığında Ar-Ge, ölçek büyütme.)",
@@ -1607,7 +1607,7 @@
         "Tescil tarihi 1 yıl olan ve spin-off ya da 1512/1812 kökenli olmayan bir şirketin başvurusu: tescil tarihi en az 2 yıl olmalıdır."
       ],
       "ornekNotlari": [
-        "Bu örnekler 2026-3 çağrısının şartlarına göre geçerlidir (çağrı 9 Kasım 2026'da açıldı, 4 Ocak 2027'de kapanıyor); önceki 2026-2 çağrısı 12 Ekim 2026'da kapanmıştı. 2026-3'te bütçe üst sınırları mikro/küçük 16, orta 26, büyük 55 milyon TL'dir",
+        "Bu örnekler 2026-3 çağrısının şartlarına göre geçerlidir (çağrı 9 Kasım 2026'da açıldı, 11 Ocak 2027'de kapanıyor); önceki 2026-2 çağrısı 12 Ekim 2026'da kapanmıştı. 2026-3'te bütçe üst sınırları mikro/küçük 16, orta 26, büyük 55 milyon TL'dir",
         "Desteğin tamamı geri ödemelidir; proje sonunda büyük ölçekli için %50'si, KOBİ için %60'ı hibeye dönüştürülür, kalanı TÜBİTAK'a geri ödenir. Örneklerde bu ayrım belirtilmemiştir",
         "Bankadan teminat referans mektubu ve finansal yeterlilik (deflate edilmiş son iki hesap dönemi ortalama aktif toplamı veya net satışlar geri ödemeli tutardan büyük olmalı) örneklerde ayrıca varsayılmıştır.",
         "Bu senaryolar temsilidir ve resmî bir kalem listesi değildir; programın yönerge veya çağrı şartlarından hareketle hazırlanmıştır. Başvuru öncesinde güncel çağrı veya yönerge metni ile işletmenin kendi durumu kontrol edilmelidir."
@@ -3259,10 +3259,10 @@
       ]
     },
     {
-      "ad": "IPARD III M7 (302): Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme (yenilenebilir enerji ve kırsal turizm dahil), yeni çağrı",
-      "durum": "kapali",
-      "sonTarih": "Yeni çağrı henüz yayımlanmadı. Eylül 2026'da ilan edilmesi planlanan M7 çağrısı, TKDK'nın 30 Eylül 2026 tarihli resmi duyurusuyla ileri bir tarihe ertelendi; yeni tarih açıklanmadı. TKDK, başvuruların 2026 yılı içinde İl Koordinatörlükleri ve İl İrtibat Ofislerince alınmasını planladığını bildirdi. 13 Kasım 2026 itibarıyla çağrı arşivinde 8. ilan yok. Son tamamlanan M7 çağrısı (7. Çağrı): 14 Temmuz 2025 - 1 Eylül 2025.",
-      "ozet": "M7 için Eylül 2026'da planlanan çağrı ilanı TKDK'nın 30 Eylül 2026 duyurusuyla ertelendi ve yeni tarih açıklanmadı; 7. çağrı (42 milyon Avro) Eylül 2025'te kapanmıştı. TKDK duyurusu yeni çağrıyı 'Açık Alanda Bitkisel Üretim, Arıcılık ve Kırsal Turizm hariç' tedbir olarak anıyor.",
+      "ad": "IPARD III M7 (302): Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme, 13. Başvuru Çağrısı",
+      "durum": "acik",
+      "sonTarih": "13. Çağrı ilanı 18 Aralık 2026'da yayımlandı. Başvurular 12 Ocak 2027 saat 09:00'dan itibaren İl Koordinatörlüklerinde ve İl İrtibat Ofislerinde kabul edilmeye başlanır; online proje başvuru sistemi 12 Şubat 2027 saat 18:00'de kapanır; fiziki evrakın son teslim tarihi 19 Şubat 2027 saat 18:00'dir. Başvuru dönemi henüz başlamadı.",
+      "ozet": "TKDK, 18 Aralık 2026'da IPARD III 13. Başvuru Çağrı İlanı'nı yayımladı: M7 tedbirinde 52 milyon Avro bütçe, %60-70 hibe, 81 ilden başvuru. Açık alanda bitkisel üretim, arıcılık ve kırsal turizm bu çağrıda kapsam dışıdır. Başvurular 12 Ocak 2027'de başlar.",
       "amac": "Çiftçi ve çiftlik hanehalklarının tarım dışı gelir kaynağı yaratması, kırsalda istihdam ve ekonomik çeşitlenme.",
       "kimler": [
         "Tarım dışı faaliyetlerini çeşitlendirmek isteyen çiftçiler veya çiftlik hanehalkı üyeleri, mikro ve küçük ölçekli işletmeler (ikincil kaynak)",
@@ -3277,13 +3277,14 @@
         "Mesleki yeterlilik uygunluk şartıdır: ilgili alanda diploma, MEB onaylı mesleki sertifika veya MYK Mesleki Yeterlilik Belgesi ya da en az 1 yıl mesleki deneyim (Çağrı Rehberi V7.0)",
         "Yerel gıda işlemede 5996 sayılı Kanun'a uygun tescil ve sertifikalar",
         "Yatırım süresi: yapım işi içermeyenlerde en fazla 9 ay, içerenlerde 18 ay",
-        "TKDK'nın 30 Eylül 2026 tarihli duyurusu, ertelenen tedbiri 'Açık Alanda Bitkisel Üretim, Arıcılık ve Kırsal Turizm hariç' olarak tanımlıyor; hariç tutulan alanların ayrıntılı kapsamı çağrı ilanı ve yeni rehberle netleşecek"
+        "13. Çağrı İlanı (18.12.2026): açık alanda bitkisel üretim, arıcılık ve kırsal turizm ve rekreasyon faaliyetlerinden bu çağrıda başvuru yapılamaz; 81 ilden başvuru alınır",
+        "Çağrı Rehberi Versiyon 13.0 TKDK sitesinden temin edilmelidir; çağrı ilanındaki sıralama kriterine, kadın başvuru sahibinin yanında ortopedik engellilik oranı %40-59 olan kişiler eklenmiştir (en az %50 ortaklık payı şartıyla)"
       ],
       "destekOrani": [
         "7. Çağrı İlanı'nda destek oranı %60-70 olarak verilmişti. Çağrı Rehberi V7.0: baz kamu katkısı %60; genç başvuru sahibi (40 yaş altı) veya organik sertifikalı çiftçi yatırımlarında %70; atık su, atık yönetimi, yenilenebilir enerji ve döngüsel ekonomi kalemlerinde ilave %10; toplam oran en çok %75",
         "7. çağrı bütçesi 42.000.000 Avro",
         "Her yatırım için uygun harcama alt ve üst limiti 5.000-500.000 Avro (7. Çağrı, Çağrı Rehberi V7.0, 1 Avro = 43,7159 TL)",
-        "Yeni çağrının oranı, bütçesi ve limitleri çağrı ilanı yayımlanana kadar açıklanmadı (13 Kasım 2026 itibarıyla resmi kaynaklarda yok)",
+        "13. Çağrı İlanı (18.12.2026): destek oranı %60-70, çağrı bütçesi 52.000.000 Avro; tedbir için IPARD I, II ve III boyunca her yararlanıcının toplam azami uygun harcaması 500.000 Avro ile sınırlıdır",
         "Uygun harcama her yatırım için 5.000-500.000 Avro; kamu katkısı baz %60, 40 yaşın altında veya organik sertifikalı çiftçide %70, atık su, döngüsel ekonomi ve yenilenebilir enerji kalemlerinde +10, toplam en çok %75 (7. çağrıya göre, yeni çağrıda değişebilir)"
       ],
       "odemeSekli": [
@@ -3291,9 +3292,9 @@
       ],
       "kalemler": [
         "302-1 Bitkisel üretimin çeşitlendirilmesi, bitkisel ürünlerin işlenmesi ve paketlenmesi",
-        "302-2 Arıcılık ve arı ürünleri (7. çağrıda yalnızca işleme ve paketleme alındı; TKDK'nın 30.09.2026 duyurusu yeni çağrıyı arıcılık hariç tedbir olarak anıyor)",
+        "302-2-2 Bal ve diğer arıcılık ürünlerinin işlenmesi ve paketlenmesi (13. çağrıda yalnızca bu alt sektör; arıcılık faaliyeti kapsam dışı)",
         "302-3 Zanaatkarlık ve yerel ürün işletmeleri",
-        "302-4 Kırsal turizm ve rekreasyon (7. çağrıda vardı; TKDK'nın 30.09.2026 duyurusu yeni çağrıyı kırsal turizm hariç tedbir olarak anıyor)",
+        "302-4 Kırsal turizm ve rekreasyon: 13. çağrıda başvuru alınmaz (7. çağrıda vardı)",
         "302-5 Su ürünleri yetiştiriciliği",
         "302-6 Makine parkları",
         "302-7 Yenilenebilir enerji yatırımları",
@@ -3304,9 +3305,11 @@
         "Enerji maliyetini azaltan yenilenebilir enerji yatırımları (302-7)",
         "Yeni çağrı için önceden iş planı ve mesleki yeterlilik belgesi hazırlığı avantaj sağlar"
       ],
-      "basvuru": "Çağrı açıldığında onlinebasvuru.tkdk.gov.tr (TKDK online başvuru) ve İl Koordinatörlüğü/İl İrtibat Ofisine fiziki evrak. TKDK, başvuruların 2026 yılı içinde alınmasını planladığını 30 Eylül 2026 duyurusunda belirtti; tarih yok.",
+      "basvuru": "onlinebasvuru.tkdk.gov.tr üzerinden online proje başvurusu (12 Şubat 2027 18:00'e kadar) ve fiziki evrakın yatırım yerindeki İl Koordinatörlüğü veya İl İrtibat Ofisine tesliminin son günü 19 Şubat 2027 saat 18:00. Başvuru kabulü 12 Ocak 2027 saat 09:00'da başlar.",
       "kaynaklar": [
-        "https://prozon.net/sirkuler/ipard-iii-m7-cagri-ilani-ertelendi-yeni-tarih-henuz-aciklanmadi/",
+        "https://www.tkdk.gov.tr/Duyuru/ipard-iii-programi-on-ucuncu-basvuru-cagri-ilani-yayimlandi-13232",
+        "https://www.tkdk.gov.tr/Content/File/Duyuru/files/13__%c3%87agri_Ilani.pdf",
+        "https://www.ekonomigazetesi.com/ekonomi/ipardda-13-basvuru-donemi-basladi-52-milyon-euro-hibe-saglanacak-94865",
         "https://www.tkdk.gov.tr/Ipard/BasvuruCagriRehberleri",
         "https://www.tkdk.gov.tr/Duyuru",
         "https://www.tkdk.gov.tr/Content/File/Duyuru/files/302_Bilgilendirme%20Notu.pdf",
@@ -3316,23 +3319,23 @@
         "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruPaketiHazirlamaDokumanlari/BasvuruCagriRehberi/IPARDIII/7.0/302.pdf",
         "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv"
       ],
-      "dogrulama": "2026-11-13. Resmi kaynaklar okundu: TKDK ana sayfa duyuru akışı ve 30.09.2026 tarihli 'M7 çağrı ilanı tarihinde değişiklik yapılmasına ilişkin duyuru' (erteleme resmen doğrulandı), çağrı arşivi (13 Kasım 2026'da 8. ilan yok), 7. Başvuru Çağrı İlanı PDF'i (30.06.2025; 14.07.2025-01.09.2025, 42 milyon Avro, %60-70), Başvuru Çağrı Rehberi V7.0 (302.pdf). Oran, limit, avans ve şart bilgileri 7. çağrıya aittir; yeni çağrının oranı, bütçesi ve limitleri henüz resmen yayımlanmadığından bu kalemler kesinleşmemiştir.",
-      "kapak": "Ertelendi, yeni tarih yok",
+      "dogrulama": "2026-12-22. Resmi kaynaklar okundu: TKDK duyurusu 'IPARD III Programı On Üçüncü Başvuru Çağrı İlanı Yayımlandı' (18.12.2026) ve 13. Çağrı İlanı PDF'inin metni (başvuru tarihleri, 52 milyon Avro bütçe, %60-70 oran, 500.000 Avro limit, kapsam dışı alanlar, yatırım süreleri). İkincil kaynak: Ekonomi Gazetesi (19.12.2026), bakanın 52 milyon Avro açıklamasını aktarıyor. Çağrı Rehberi V13.0 henüz okunmadı. Gerçek kişi/tüzel kişi şartları, avans ve taksit koşulları, mesleki yeterlilik ve alt limit gibi ayrıntılar 7. Çağrı Rehberi V7.0'a dayanır; 13. çağrıda değişmiş olabilir, başvuru öncesi V13.0 ile teyit edilmelidir.",
+      "kapak": "12 Ocak 2027'de başlıyor",
       "ornekler": [
         "Kırsal bir köyde ikamet eden, ÇKS'ye kayıtlı 35 yaşında bir çiftçi, tarım dışı gelir için 0,5 hektar kapalı ortamda tıbbi ve aromatik bitki (lavanta fidesi ve kurutma-paketleme ünitesi) üretim tesisi kuruyor. (Karşıladığı şartlar: 302-1 bitkisel üretimin çeşitlendirilmesi, bitkisel ürünlerin işlenmesi ve paketlenmesi; tıbbi ve aromatik bitkiler desteklenen konular arasında; kapalı ortamda bitkisel üretim alanı en çok 2 hektar ve yatırım istisnasız kırsal alanda; gerçek kişi olarak kırsal alanda ikamet; en az 1 yıl mesleki deneyim (ÇKS belgesi veya benzeri); genç başvuru sahibi (40 yaş altı) olduğundan kamu katkısı %70; uygun harcama 5.000-500.000 Avro.)",
         "Kırsal alanda yaşayan bir kadın girişimci, mikro ölçekli bir limited şirket kurarak ev yapımı salça, reçel ve turşu üretip paketleyen küçük bir işleme atölyesi açıyor. (Karşıladığı şartlar: 302-3 zanaatkarlık ve katma değerli ürünler; meyve-sebze işleme (salça, reçel, turşu) katma değerli ürün listesinde yer alır; tüzel kişi mikro işletme (10 kişiden az çalışan, yıllık net satış hasılatı veya bilanço 10 milyon TL altında); yatırım kırsal alanda (satış noktası aynı ilin kırsal olmayan alanında olabilir); 5996 sayılı Kanun'a uygun üretim ve kayıt sertifikaları (yeni işletmede nihai ödemeye kadar); MEB onaylı mesleki sertifika veya MYK belgesi; baz kamu katkısı %60.)",
-        "Kırsal bir bölgede arazi sahibi çiftçi hanesi, mevcut çiftlik evini 8 odalı, 18 yataklı bir kırsal konaklama tesisine dönüştürüp yöresel kahvaltı verecek bir mutfak ve doğa yürüyüşü rotası ile birleştiriyor. (Karşıladığı şartlar: 302-4 kırsal turizm ve rekreasyon; yatırım kırsal alanda; kapasite en çok 20 oda ve 40 yatak; Basit Konaklama veya Turizm İşletme Belgesi (yeni işletmede nihai ödeme talebine kadar); yeme-içme için 5996 sayılı Kanun'a uygun kayıt; trekking rekreasyonel faaliyetler listesinde; ödeme talebi tek taksitte.)",
         "Kırsal alanda aynı ilde en az 1 yıldır elektrik tüketen aktif bir süt soğutma-işleme tesisi olan çiftçi, tesis tüketimini karşılamak için 250 kW'lık şebekeye bağlı arazi tipi GES kuruyor. (Karşıladığı şartlar: 302-7 yenilenebilir enerji; fotovoltaik için 600 kW'a kadar sınır içinde; yatırım kırsal alanda ve şebekeye bağlı (off-grid desteklenmez); aynı ilde en az 1 yıldır elektrik tüketimi olan aktif işletme; ortalama yıllık tüketimin en az %100'ünü üretme ve %120'sini aşmama şartı; Lisanssız Elektrik Üreticileri için Bağlantı Anlaşması; yapı kayıt belgeli binaların çatısı kullanılmıyor; yenilenebilir enerji harcamalarında +%10 ek destek, toplam oran en çok %75.)",
         "Kırsal alanda yaşayan, tarım dışı faaliyeti olmayan bir çiftçi, kendi arazisinde tatlı suda yıllık 80 ton alabalık yetiştiriciliği için havuz ve su ürünleri yetiştirme tesisi kuruyor. (Karşıladığı şartlar: 302-5 su ürünleri yetiştiriciliği; alabalık tatlı sularda desteklenen türler arasında; tatlı suda 10-300 ton/yıl kapasite aralığı; çiftçi olduğu için ÇKS kaydı ve kırsal alanda ikamet; 1380 sayılı Su Ürünleri Kanunu uyarınca belgelendirme (yeni işletmede nihai ödemeye kadar); baz kamu katkısı %60, organik sertifikalı veya genç ise %70.)"
       ],
       "uygunOlmayanlar": [
         "Kentsel alanda (TÜİK Kent-Kır sınıflamasında 'kır' dışı yerleşimde) kurulacak bir reçel veya salça işleme atölyesi. Zanaatkarlık ve katma değerli ürünler faaliyetinde yatırımın kırsal alanda olması zorunludur; yalnızca tanıtım standı veya satış noktası aynı ilin kırsal olmayan alanında olabilir.",
         "1 MW kurulu güçte bir güneş enerjisi santrali veya hidroelektrik santral. 302-7 kapsamında fotovoltaik yatırımlar 600 kW'a kadar desteklenir (biyokütle, rüzgar, biyogaz ve jeotermal 5 MW'a kadar) ve hidroelektrik hariç tutulmuştur; bu sınırdan yüksek güç için alınmış bağlantı anlaşmalı başvurular uygun kabul edilmez.",
-        "30 odalı ve 70 yataklı bir kırsal otel yatırımı. Kırsal turizm ve rekreasyon faaliyetinde işletme kapasitesi en çok 20 oda ve 40 yatak olmalıdır; bu sınırı aşan tesis uygun değildir."
+        "Kırsal konaklama tesisi, kırsal turizm veya doğa yürüyüşü gibi rekreasyon yatırımı. 18 Aralık 2026 tarihli 13. çağrıda kırsal turizm ve rekreasyon faaliyetlerinden başvuru alınmaz; bu alan ancak sonraki bir çağrıda açılırsa başvuruya konu olabilir.",
+        "Arıcılık faaliyeti (kovan, ana arı üretimi vb.) ve açık alanda bitkisel üretim. 13. çağrıda bu alanlardan başvuru yapılamaz; bal ve arıcılık ürünlerinin işlenmesi ve paketlenmesi (302-2-2) kapsamdadır."
       ],
       "ornekNotlari": [
-        "TKDK'nın 30 Eylül 2026 tarihli resmi duyurusu, yeni çağrıdaki tedbiri 'Açık Alanda Bitkisel Üretim, Arıcılık ve Kırsal Turizm hariç' olarak tanımlıyor; bu nedenle kırsal turizm örneği yeni çağrıda geçersiz olacaktır. Rehber V7.0'da da açık alanda bitkisel üretim için makine-ekipman desteği verilmediği, 302-2-1 bal üretiminin ise bu çağrıda alınmadığı yazılıdır. Hariç tutulan alanların ayrıntısı yeni ilan ve rehberle netleşecek.",
-        "Uygun harcama her yatırım için 5.000-500.000 Avro (7. çağrıda 1 Avro = 43,7159 TL). Hibe baz %60, genç (40 yaş altı) veya organik sertifikalı çiftçide %70, atık su/döngüsel ekonomi/yenilenebilir enerji kalemlerinde +%10, tavan %75 (Rehber V7.0). Bu oranlar 7. çağrıya aittir; yeni çağrı ilanı yayımlanana kadar kesin değildir.",
+        "13. Çağrı İlanı (18.12.2026) açık alanda bitkisel üretim, arıcılık ve kırsal turizm ve rekreasyon faaliyetlerini bu çağrıda kapsam dışı bırakmıştır; bu nedenle kırsal turizm örneği bu çağrıda geçerli değildir, örnekler listesinden çıkarılmış ve uygun olmayanlara eklenmiştir.",
+        "Çağrı ilanı destek oranını %60-70, azami toplam uygun harcamayı 500.000 Avro olarak veriyor. Baz %60, genç (40 yaş altı) veya organik sertifikalı çiftçide %70, atık su/döngüsel ekonomi/yenilenebilir enerji kalemlerinde +%10 ve %75 tavan ayrıntıları 7. Çağrı Rehberi V7.0'a dayanır; 13. çağrının Rehberi V13.0 ile teyit edilmelidir.",
         "Bu senaryolar temsilidir ve resmî bir kalem listesi değildir; programın yönerge veya çağrı şartlarından hareketle hazırlanmıştır. Başvuru öncesinde güncel çağrı veya yönerge metni ile işletmenin kendi durumu kontrol edilmelidir."
       ]
     },
