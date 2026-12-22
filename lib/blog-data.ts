@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "insansi-robot-gelistirme-cagrisi-destek-2026",
+    title: "İnsansı Robot Geliştiren Şirketlere Yüzde 50 Hibe: Rekabet Öncesi İşbirliği Çağrısına Kimler, Nasıl Başvurabilir?",
+    excerpt: "Sanayi ve Teknoloji Bakanlığı'nın 23 Kasım 2026'da açtığı Sanayi Uygulamaları İçin İnsansı Robot Geliştirme Çağrısı, 5746 sayılı Kanun'un rekabet öncesi işbirliği projesi mekanizmasıyla fabrika üretim hatlarında çalışacak yerli insansı robotları destekliyor. En az iki ortaklı başvuru şartı, TRL 3-5'ten TRL 8'e çıkış zorunluluğu, uygun gider kaleminin %50'si hibe oranı, somut asgari teknik kriterler ve 31 Aralık 2026 son başvuru tarihiyle güncel rehber.",
+    category: "SANAYİ VE TEKNOLOJİ BAKANLIĞI • İNSANSI ROBOT ÇAĞRISI • 2026",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1786033154018-d99bcbf2959c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "hazine-arazisi-yatirim-on-izin-suresi-4-yila-cikti-2026",
     title: "Yatırım Amaçlı Hazine Taşınmazında Ön İzin Süresi Dört Yıla Çıktı: 2026 Milli Emlak Tebliği Ne Değiştirdi?",
     excerpt: "15 Aralık 2026 tarihli ve 33461 sayılı Resmî Gazete'de yayımlanan 427 sıra no'lu Milli Emlak Genel Tebliği değişikliğiyle, yatırım amaçlı Hazine taşınmazı satışında tanınan ön izin süresi toplamda en çok iki yıldan dört yıla çıkarıldı. 4706 sayılı Kanun'a dayanan asgari 50 milyon dolarlık yatırım ve 100 kişilik istihdam şartları, geçiş hükmü, başvuru süreci ve geri alma riskiyle resmî kaynaklara dayanan güncel rehber.",
