@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "imalat-indiriminde-fason-kapasite-siniri",
+    title:
+      "İmalatta Yüzde 12,5 Vergi İndirimi: Fason Üretim ve Kapasite Raporu Neden Kritik",
+    excerpt:
+      "7582 sayılı Kanun'la 2027'den itibaren imalat kazancına uygulanacak yüzde 12,5'lik indirimli kurumlar vergisi, sanıldığı gibi her üretim şirketine otomatik yansımıyor. Uygulama tebliği, indirimi sanayi sicil belgesindeki kapasite ve fiilen kendi üretilen miktarla sınırlıyor; siparişin bir kısmını fasona veren şirketler o kısım için eski oranda kalabiliyor.",
+    tag: "Hukuk ve Vergi",
+    date: "22 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "kidem-tazminati-tavaninin-gercek-maliyeti",
     title:
       "Kıdem Tazminatı Tavanı Anayasaya Uygun Bulundu: Yüksek Maaşlı Yöneticiyi Asıl Vuran Fark",
