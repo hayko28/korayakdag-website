@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "2027-butcesi-faiz-yuku-yatirim-plani",
+    title:
+      "2027 Bütçesinde Vergi Gelirinin Yüzde 20'si Faize Gidiyor: Yatırım Planı İçin Anlamı",
+    excerpt:
+      "TBMM, 2027 bütçesini 20-21 Aralık gecesi kabul etti: 23,4 trilyon TL gelir, 27,3 trilyon TL gider, 3,9 trilyon TL açık. Bütçenin faiz ödemesine ayırdığı 3,975 trilyon TL, hedeflenen vergi gelirinin yaklaşık yüzde 20'sine denk geliyor. Kamunun borçlanma ihtiyacı bu kadar yüksekken, 2027'de kredi maliyetlerinin hızla gevşeyeceğini varsaymak şirketler için riskli bir plan.",
+    tag: "Strateji",
+    date: "23 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "imalat-indiriminde-fason-kapasite-siniri",
     title:
       "İmalatta Yüzde 12,5 Vergi İndirimi: Fason Üretim ve Kapasite Raporu Neden Kritik",
