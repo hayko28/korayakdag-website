@@ -3641,6 +3641,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Koşullu satış ve sadakat programı reklamlarının da artık bu kapsamda değerlendirilmesi, kampanya metinlerini hazırlayan pazarlama ekiplerinin sadece 'indirim' ibaresine değil, şart ve istisnaların nasıl sunulduğuna da dikkat etmesi gerektiğini gösteriyor. Yıl sonu ve yeni yıl kampanyası hazırlayan işletmelere, referans fiyat ve koşul metinlerini yayına almadan önce bir kez daha gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "TÜBİTAK",
+    tarih: "9 Kasım 2026 (başvurular 11 Ocak 2027'ye kadar açık)",
+    eklendiTarihi: "2026-12-23",
+    baslik:
+      "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın üçüncü dönemi 11 Ocak 2027'ye kadar başvuruya açık",
+    ozet:
+      "TÜBİTAK'ın 9 Kasım 2026'da başvuruya açtığı 1832 Sanayide Yeşil Dönüşüm Çağrısı'nın 2026 yılı üçüncü döneminde, iklim değişikliği, temiz ve döngüsel ekonomi, temiz enerji, sürdürülebilir tarım ve akıllı ulaşım başlıklarından birine giren ve teknoloji olgunluk seviyesi (TRL) 3-9 aralığında kalıp TRL 7 ve üzerinde tamamlanması öngörülen Ar-Ge projelerine faizsiz, geri ödemeli destek sağlanıyor. Destek oranı büyük ölçekli kuruluşlarda yüzde 70'e, KOBİ'lerde yüzde 80'e, deprem bölgesindeki KOBİ'lerde yüzde 90'a kadar çıkabiliyor; başvurular PRODİS sistemi üzerinden 11 Ocak 2027 saat 23.59'a kadar elektronik olarak alınıyor.",
+    kaynakUrl:
+      "https://tubitak.gov.tr/sites/default/files/2026-12/1832_2026_3_Cagri_Duyurusu_v2.pdf",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Destek oranının yüksekliği kadar önemli olan nokta, projenin TRL 7 ve üzerinde bir çıktıyla tamamlanması taahhüdü; enerji, su veya atık verimliliği odaklı bir Ar-Ge çalışması olan imalatçı KOBİ'lere başvuru öncesi proje kapsamını bu hedefe göre netleştirmelerini öneririm.",
+  },
+  {
+    kurum: "KGK",
+    tarih: "18 Aralık 2026",
+    eklendiTarihi: "2026-12-23",
+    baslik:
+      "KGK bağımsız denetçilik e-sınavına Sermaye Piyasası Mevzuatı ve Sürdürülebilirlik modüllerini ekledi",
+    ozet:
+      "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu'nun 18 Aralık 2026 tarihli ve 2026-52 sayılı duyurusuna göre, bağımsız denetçilik elektronik sınavına Sermaye Piyasası Mevzuatı ve Sürdürülebilirlik olmak üzere iki yeni modül eklendi. Başvurular aynı gün açıldı ve yeni modüllerin sınavları 21 Aralık 2026'da başladı; adaylar SPL Başvuru Sistemi üzerinden modülü seçip uygun sınav merkezi ve seansını belirleyerek başvuruda bulunabiliyor.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/12/18/kgk-bagimsiz-denetcilik-e-sinavi-yeni-moduller-ve-basvuru/",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Sürdürülebilirlik modülünün eklenmesi, önümüzdeki dönemde TSRS kapsamında rapor hazırlaması gereken şirketler için yetkili sürdürülebilirlik denetçisi bulma seçeneğinin genişleyeceğine işaret ediyor. TSRS eşiğine yaklaşan şirketlere, denetim firmalarıyla bu yeni yetkinliği şimdiden konuşmalarını öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "30 Kasım - 4 Aralık 2026 (10 Aralık 2026'da duyuruldu)",
+    eklendiTarihi: "2026-12-23",
+    baslik:
+      "Türkiye-Kanada Serbest Ticaret Anlaşması müzakerelerinin ilk turu tamamlandı",
+    ozet:
+      "Ticaret Bakanlığı'nın 10 Aralık 2026'da duyurduğuna göre, Türkiye ile Kanada arasında kapsamlı bir serbest ticaret anlaşması için 30 Kasım - 4 Aralık 2026 tarihlerinde Ankara'da yapılan ilk müzakere turu tamamlandı. Görüşmelerde mal ticareti ve pazara giriş, bitki ve hayvan sağlığı (SPS) önlemleri, finansal hizmetler, iş insanlarının geçici giriş-çıkışı ile çevre ve sürdürülebilir kalkınma başlıkları ele alındı; 2025'te yaklaşık 2,8 milyar dolara ulaşan ikili ticaret hacmini büyütmek hedefleniyor ve müzakerelere 2027'de devam edilecek.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/turkiye-kanada-serbest-ticaret-anlasmasi-muzakerelerinin-ilk-turu-basariyla-tamamlandi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Anlaşma henüz müzakere aşamasında ve yürürlüğe girmesi muhtemelen yıllar alacak bir süreç, ama Kanada pazarına ihracat veya yatırım planlayan şirketlere finansal hizmetler ve iş insanı hareketliliği gibi başlıkları şimdiden takip etmelerini öneririm; bu başlıklar genellikle bir serbest ticaret anlaşmasının şirketlere en somut etkisinin olduğu alanlar.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
