@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "cevre-kanunu-idari-para-cezalari-2027",
+    title: "Çevre İzni Olmadan Tesis İşletirseniz 2027'de Ne Kadar Ceza Ödersiniz? Çevre Kanunu Cezaları Yüzde 27,83 Arttı",
+    excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 23 Aralık 2026 tarihli ve 33469 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, 2872 sayılı Çevre Kanunu'nun 20. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Çevre izni olmadan tesis kurma/işletme, atık yönetimi, gürültü, acil durum planı ve çevre yönetimi hizmeti (çevre danışmanlık firması) ihlallerinde 2027'de uygulanacak güncel tutarlar ve üretim şirketleri için risk kontrol listesiyle güncel rehber.",
+    category: "SÜRDÜRÜLEBİLİRLİK • ÇEVRE KANUNU İDARİ PARA CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1759311854002-5f2777967af9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "insansi-robot-gelistirme-cagrisi-destek-2026",
     title: "İnsansı Robot Geliştiren Şirketlere Yüzde 50 Hibe: Rekabet Öncesi İşbirliği Çağrısına Kimler, Nasıl Başvurabilir?",
     excerpt: "Sanayi ve Teknoloji Bakanlığı'nın 23 Kasım 2026'da açtığı Sanayi Uygulamaları İçin İnsansı Robot Geliştirme Çağrısı, 5746 sayılı Kanun'un rekabet öncesi işbirliği projesi mekanizmasıyla fabrika üretim hatlarında çalışacak yerli insansı robotları destekliyor. En az iki ortaklı başvuru şartı, TRL 3-5'ten TRL 8'e çıkış zorunluluğu, uygun gider kaleminin %50'si hibe oranı, somut asgari teknik kriterler ve 31 Aralık 2026 son başvuru tarihiyle güncel rehber.",
