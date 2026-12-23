@@ -179,28 +179,6 @@ export default function GuncelGelismelerFeed() {
 
         {/* CENTER: FEED */}
         <div>
-          {/* WEB SİTESİ PAKETİ BANNER (mobile-first placement inside feed too keeps it visible) */}
-          <div className="mb-8 grid gap-6 rounded-2xl bg-gradient-to-br from-[#071A2F] to-[#0F2A47] p-7 text-white sm:grid-cols-[1fr_auto] sm:items-center">
-            <div>
-              <span className="mb-2 inline-block text-xs font-bold uppercase tracking-wide text-orange-400">
-                ◆ Web Sitesi Paketi
-              </span>
-              <h3 className="text-lg font-bold">
-                Bu sayfa gibi bir kurumsal siteye mi ihtiyacınız var?
-              </h3>
-              <p className="mt-2 max-w-md text-sm leading-relaxed text-gray-300">
-                Mobil uyumlu, hızlı, kendi yönetici panelinizden
-                yönetebileceğiniz anahtar teslim kurumsal web sitesi.
-              </p>
-            </div>
-            <Link
-              href="/web-sitesi-paketi"
-              className="whitespace-nowrap rounded-xl bg-orange-500 px-6 py-3 text-center text-sm font-bold text-white transition hover:bg-orange-600"
-            >
-              Paket Detayını Gör →
-            </Link>
-          </div>
-
           <div ref={feedHeadingRef} className="mb-5 flex scroll-mt-24 items-baseline justify-between">
             <h2 className="text-xl font-bold text-[#071A2F]">
               Son Gelişmeler
@@ -332,25 +310,6 @@ export default function GuncelGelismelerFeed() {
                 Bir hata oluştu, tekrar deneyin.
               </p>
             )}
-          </div>
-
-          <div className="rounded-2xl border border-gray-200 bg-white p-6">
-            <span className="text-xs font-bold uppercase tracking-wide text-orange-600">
-              ◆ Web Sitesi Paketi
-            </span>
-            <h4 className="mt-2 text-base font-bold text-[#071A2F]">
-              Kurumsal web siteniz mi yok?
-            </h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-gray-500">
-              30.000 ₺ +KDV&apos;den başlayan fiyatlarla, anahtar teslim
-              kurumsal web sitesi.
-            </p>
-            <Link
-              href="/web-sitesi-paketi"
-              className="mt-4 block rounded-lg bg-[#071A2F] px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-[#0F2A47]"
-            >
-              Paket Detayını Gör
-            </Link>
           </div>
 
           <div className="rounded-2xl border border-gray-200 bg-white p-6">

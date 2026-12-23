@@ -29,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/guncel-gelismeler`, changeFrequency: "daily", priority: 0.8 },
     { url: `${BASE_URL}/kdv-iadesi-hesaplama`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/kidem-tazminati-hesaplama`, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/web-sitesi-paketi`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/ornek-senaryolar`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/kosgeb-danismanlik`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/yurt-disinda-sirket-kurulusu`, changeFrequency: "monthly", priority: 0.8 },
