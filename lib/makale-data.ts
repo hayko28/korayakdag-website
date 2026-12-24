@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "yil-sonu-kullan-kaybet-butce-mantiginin-bedeli",
+    title:
+      "Yıl Sonunda Tükenen Bütçe: \"Kullan ya da Kaybet\" Mantığının Gerçek Bedeli",
+    excerpt:
+      "Aralık ayının son haftasında pek çok departman, kullanılmamış bütçeyi yeni yıla devretmemek için ihtiyaç olmayan harcamalar yapar. Bu davranış tek bir yöneticinin hatası değil, \"geçen yılın bütçesi artı enflasyon zammı\" mantığının ürettiği bir sonuç; tasarruf eden yöneticiyi cezalandırıp israf edeni ödüllendiren bir sistem.",
+    tag: "Strateji",
+    date: "24 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "2027-butcesi-faiz-yuku-yatirim-plani",
     title:
       "2027 Bütçesinde Vergi Gelirinin Yüzde 20'si Faize Gidiyor: Yatırım Planı İçin Anlamı",
