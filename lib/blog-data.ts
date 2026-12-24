@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "gekap-2027-tutarlari-plastik-poset-ambalaj-kimler-odeyecek",
+    title: "Plastik Poşet 1,30 TL'ye Çıktı: GEKAP 2027 Tutarları Açıklandı, Ambalaj Kullanan Şirketler Ne Ödeyecek?",
+    excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 18 Aralık 2026 tarihli ve 33464 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, Geri Kazanım Katılım Payı (GEKAP) tutarları 2027 için yüzde 27,83 artırıldı. Plastik poşet, lastik, pil/akü, elektrikli-elektronik eşya ve ambalaj türlerine göre resmî tutarlar, kimlerin mükellef olduğu, beyan dönemi ve Çevre Kanunu idari para cezalarıyla karıştırılmaması gereken noktalarla güncel rehber.",
+    category: "SÜRDÜRÜLEBİLİRLİK • GEKAP (GERİ KAZANIM KATILIM PAYI) • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1721622248651-6189e9663ab1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "cevre-kanunu-idari-para-cezalari-2027",
     title: "Çevre İzni Olmadan Tesis İşletirseniz 2027'de Ne Kadar Ceza Ödersiniz? Çevre Kanunu Cezaları Yüzde 27,83 Arttı",
     excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 23 Aralık 2026 tarihli ve 33469 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, 2872 sayılı Çevre Kanunu'nun 20. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Çevre izni olmadan tesis kurma/işletme, atık yönetimi, gürültü, acil durum planı ve çevre yönetimi hizmeti (çevre danışmanlık firması) ihlallerinde 2027'de uygulanacak güncel tutarlar ve üretim şirketleri için risk kontrol listesiyle güncel rehber.",
