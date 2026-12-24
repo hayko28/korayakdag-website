@@ -3683,6 +3683,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Anlaşma henüz müzakere aşamasında ve yürürlüğe girmesi muhtemelen yıllar alacak bir süreç, ama Kanada pazarına ihracat veya yatırım planlayan şirketlere finansal hizmetler ve iş insanı hareketliliği gibi başlıkları şimdiden takip etmelerini öneririm; bu başlıklar genellikle bir serbest ticaret anlaşmasının şirketlere en somut etkisinin olduğu alanlar.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "21 Aralık 2026 (22 Aralık 2026'da duyuruldu)",
+    eklendiTarihi: "2026-12-24",
+    baslik:
+      "Türkiye-Birleşik Krallık STA'sında elektrikli araç ve batarya menşe kuralları esnetildi",
+    ozet:
+      "Ticaret Bakanlığı'nın 22 Aralık 2026 tarihli basın açıklamasına göre, Türkiye-Birleşik Krallık Serbest Ticaret Anlaşması kapsamındaki Menşe Kuralları Protokolü'nü değiştiren 1/2026 sayılı Ortak Komite Kararı 21 Aralık 2026'da Ankara'da imzalandı. Karar, elektrikli araç ve batarya hücre/modül/paketlerinde muhasebesel ayrım yöntemiyle menşe tespitine tanınan esnekliği 31 Aralık 2029'a kadar uzatıyor; 2026-2028 döneminde geçici kurallara göre düzenlenen tedarikçi beyanları 31 Aralık 2028'e kadar geçerliliğini koruyor ve aynı eşyanın 12 aylık sevkiyatları için tek bir toplu menşe beyanı hazırlanabiliyor. Kararın iç hukuka aktarılması için yönetmelik çalışması sürüyor.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/turkiye-birlesik-krallik-serbest-ticaret-anlasmasinin-1-2026-sayili-ortak-komite-kararina-iliskin-basin-aciklamasi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Esnekliğin 2029'a kadar uzaması, İngiltere'ye elektrikli araç parçası veya batarya bileşeni ihraç eden ya da bu pazara girmeyi planlayan üreticiler için menşe ispatı sürecini kısa vadede rahatlatıyor. İç hukuka aktarım yönetmeliği henüz yayımlanmadığı için, bu kapsamda sevkiyat yapan firmalara gümrük müşavirleriyle birlikte güncel tedarikçi beyanı belgelerini şimdiden gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "TBMM",
+    tarih: "20 Aralık 2026 (gece yarısını aşan oturumda kabul edildi)",
+    eklendiTarihi: "2026-12-24",
+    baslik:
+      "2027 Yılı Merkezi Yönetim Bütçe Kanunu TBMM Genel Kurulu'nda kabul edildi",
+    ozet:
+      "TBMM Genel Kurulu, 20 Aralık 2026 Pazar günü başlayıp gece yarısını aşan oturumun ardından 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi'ni 327 kabul, 224 ret oyuyla kabul etti. Kabul edilen bütçede giderler yaklaşık 27,3 trilyon TL, gelirler yaklaşık 23,4 trilyon TL olarak öngörülüyor; buna göre bütçe açığının yaklaşık 3,9 trilyon TL'ye ulaşması bekleniyor. Aynı oturumda 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi de 329 kabul, 222 ret oyuyla kabul edildi.",
+    kaynakUrl:
+      "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Kabul edilen bütçedeki açık büyüklüğü, kamunun 2027'de de yüksek bir borçlanma ihtiyacı içinde olacağına işaret ediyor; bu da kredi faizlerinin yıl içinde hızla gerileyeceği varsayımıyla kurulan yatırım planları için bir risk taşıyor. İşletmelere 2027 bütçe ve finansman planlarını tek bir faiz senaryosuna değil, birkaç farklı senaryoya göre hazırlamalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
