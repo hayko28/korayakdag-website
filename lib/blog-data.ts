@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "imalat-sektorunde-5-puanlik-sgk-prim-indirimi-2027-sonuna-uzatildi",
+    title: "İmalat Sektöründe 5 Puanlık SGK Prim İndirimi 2027'de Devam Ediyor mu? Yeni Uzatma Kararı Ne Diyor?",
+    excerpt: "23 Aralık 2026 tarihli ve 12145 sayılı Cumhurbaşkanı Kararı, 5510 sayılı Kanun'un geçici 108. maddesinin uygulanma süresini 31/12/2027 tarihine kadar uzattı. İmalat sektöründe (NACE Rev.2.1 C bölümü) faaliyet gösteren işverenlerin yararlandığı 5 puanlık SGK prim indiriminin kapsamı, şartları ve 2027 tavanına göre hesaplanan güncel tutarlarla 24 Aralık 2026 tarihli ve 33470 sayılı Resmî Gazete'ye dayanan rehber.",
+    category: "SGK TEŞVİKLERİ • İMALAT SEKTÖRÜ PRİM İNDİRİMİ • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "gekap-2027-tutarlari-plastik-poset-ambalaj-kimler-odeyecek",
     title: "Plastik Poşet 1,30 TL'ye Çıktı: GEKAP 2027 Tutarları Açıklandı, Ambalaj Kullanan Şirketler Ne Ödeyecek?",
     excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 18 Aralık 2026 tarihli ve 33464 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, Geri Kazanım Katılım Payı (GEKAP) tutarları 2027 için yüzde 27,83 artırıldı. Plastik poşet, lastik, pil/akü, elektrikli-elektronik eşya ve ambalaj türlerine göre resmî tutarlar, kimlerin mükellef olduğu, beyan dönemi ve Çevre Kanunu idari para cezalarıyla karıştırılmaması gereken noktalarla güncel rehber.",
