@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "asgari-ucret-destegi-genelge-cikmadan-butce-riski",
+    title:
+      "2027 Asgari Ücret Desteği Aylık 2.270 TL Oldu: Genelge Çıkmadan Bütçeye Yazmanın Riski",
+    excerpt:
+      "Çalışma ve Sosyal Güvenlik Bakanlığı, 22 Aralık 2026'da 2027 asgari ücretini net 36.521,10 TL olarak açıklarken işverene yönelik asgari ücret desteğinin aylık 2.270 TL olacağını da duyurdu. Ancak bu desteğin hangi işverene, hangi koşullarla verileceğini belirleyen SGK genelgesi henüz yayımlanmadı; geçmiş yıllarda destek hiçbir zaman koşulsuz gelmedi.",
+    tag: "Devlet Destekleri",
+    date: "25 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "yil-sonu-kullan-kaybet-butce-mantiginin-bedeli",
     title:
       "Yıl Sonunda Tükenen Bütçe: \"Kullan ya da Kaybet\" Mantığının Gerçek Bedeli",
