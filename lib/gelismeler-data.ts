@@ -3711,6 +3711,31 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Kabul edilen bütçedeki açık büyüklüğü, kamunun 2027'de de yüksek bir borçlanma ihtiyacı içinde olacağına işaret ediyor; bu da kredi faizlerinin yıl içinde hızla gerileyeceği varsayımıyla kurulan yatırım planları için bir risk taşıyor. İşletmelere 2027 bütçe ve finansman planlarını tek bir faiz senaryosuna değil, birkaç farklı senaryoya göre hazırlamalarını öneririm.",
   },
+  {
+    kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı",
+    tarih: "22 Aralık 2026",
+    eklendiTarihi: "2026-12-25",
+    baslik: "2027 yılı asgari ücreti net 36.521,10 TL olarak açıklandı",
+    ozet:
+      "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından 22 Aralık 2026'da yeni asgari ücreti duyurdu: 1 Ocak 2027'den itibaren geçerli olacak net tutar 36.521,10 TL'ye yükseldi, bu da 2026'daki 28.075,50 TL'lik net ücrete göre yaklaşık yüzde 30'luk bir artışa denk geliyor. Bakanlık, 2027'de işverenlere uygulanacak aylık asgari ücret desteğinin de 2.270 TL olarak belirlendiğini açıkladı.",
+    kaynakUrl: "https://csgb.gov.tr/cgm/haberler/22122026/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Yüzde 30'a yakın bir artış, personel maliyeti asgari ücrete yakın seyreden işletmelerde sadece bordroyu değil fiyatlandırma ve nakit akışı planlarını da etkiliyor. İşverenlere, asgari ücret desteğindeki 2.270 TL'lik tutarı da hesaba katarak 2027 personel bütçesini Ocak ayı bordrosundan önce netleştirmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "10 Aralık 2026",
+    eklendiTarihi: "2026-12-25",
+    baslik:
+      "Türk Ticaret Kanunu kapsamında 2027 yılında uygulanacak idari para cezaları yüzde 27,83 artırıldı",
+    ozet:
+      "Ticaret Bakanlığı'nın 10 Aralık 2026 tarihli, 33456 sayılı Resmî Gazete'de yayımlanan tebliğiyle, 6102 sayılı Türk Ticaret Kanunu'nun 33, 38, 51 ve 562. maddelerindeki idari para cezaları 2026 yeniden değerleme oranı olan yüzde 27,83 oranında artırıldı. Yeni tutarlar 1 Ocak 2027'den 31 Aralık 2027'ye kadar uygulanacak; örneğin tescile davet yükümlülüğüne uyulmaması 28.370 TL, ticaret unvanı ihlali 56.811 TL, defter ve finansal tablo yükümlülüklerine aykırılık 113.764 TL, hamiline yazılı pay senetlerinin Merkezi Kayıt Kuruluşu'na bildirilmemesi ise 222.169 TL idari para cezasına bağlandı.",
+    kaynakUrl: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Bu cezaların çoğu, şirketlerin çoğu zaman rutin saydığı tescil, bildirim ve defter yükümlülüklerinden doğuyor. Hamiline pay senedi bulunan şirketlere özellikle MKK bildirimini, limited ve anonim şirketlere de ticaret sicili ve defter süreçlerini 2027'ye girmeden bir kez gözden geçirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
