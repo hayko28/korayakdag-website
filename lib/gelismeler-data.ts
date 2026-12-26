@@ -3736,6 +3736,46 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu cezaların çoğu, şirketlerin çoğu zaman rutin saydığı tescil, bildirim ve defter yükümlülüklerinden doğuyor. Hamiline pay senedi bulunan şirketlere özellikle MKK bildirimini, limited ve anonim şirketlere de ticaret sicili ve defter süreçlerini 2027'ye girmeden bir kez gözden geçirmelerini öneririm.",
   },
+  {
+    kurum: "TCMB",
+    tarih: "21 Aralık 2026",
+    eklendiTarihi: "2026-12-26",
+    baslik: "TCMB: Reel Kesim Güven Endeksi Aralık'ta yeniden 100'ün altına indi",
+    ozet:
+      "TCMB'nin 21 Aralık 2026'da açıkladığı İktisadi Yönelim Anketi'ne göre mevsimsellikten arındırılmış Reel Kesim Güven Endeksi kasımdaki 101,3 seviyesinden 3,8 puan gerileyerek 97,5'e indi ve yeniden 100 eşiğinin altına düştü. Aynı dönemde imalat sanayinde kapasite kullanım oranı kasımdaki yüzde 74,1'den aralıkta yüzde 73,3'e geriledi; anket, 1-14 Aralık 2026 tarihleri arasında 1.960 imalat işyerinin yanıtlarına dayanıyor.",
+    kaynakUrl:
+      "https://www.bloomberght.com/reel-sektor-guveni-salgindan-bu-yana-en-dusuk-seviyede-3798355",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Endeksin yeniden 100'ün altına inmesi ve kapasite kullanımındaki gerileme, imalat tarafının 2027 yatırım ve istihdam kararlarını temkinli kurguladığına işaret ediyor. Üretim planlaması yapan işletmelere, 2027 bütçelerini tek bir iyimser senaryoya değil, kapasite kullanımındaki bu zayıf seyri de hesaba katan bir aralığa göre hazırlamalarını öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "21 Aralık 2026",
+    eklendiTarihi: "2026-12-26",
+    baslik: "Serbest bölgelerin ihracatı 11 ayda 12,08 milyar dolara ulaştı",
+    ozet:
+      "Ticaret Bakanlığı'nın 21 Aralık 2026'da açıkladığı verilere göre, bakanlığa bağlı 19 serbest bölgenin ocak-kasım 2026 dönemindeki toplam ihracatı bir önceki yılın aynı dönemine göre yüzde 6,9 artışla 12,08 milyar dolara çıktı; kasım ayı ihracatı ise yüzde 22 artışla 1,12 milyar dolar oldu. Aynı dönemde serbest bölgelerden yapılan ihracatın ithalatı karşılama oranı yüzde 159,1'e, ihracatın toplam satışlar içindeki payı ise yüzde 75,5'ten yüzde 76,3'e yükseldi.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakanligina-bagli-19-serbest-bolgeden-ihracatimiz-2026-yilinin-ilk-on-bir-ayinda-yillik-bazda-6-9-artisla-12-08-milyar-dolara-yukseldi",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Serbest bölgelerin ihracat karşılama oranının yüzde 159'un üzerinde kalması, bu bölgelerin sadece üretim değil, ithal girdiyi işleyip yeniden ihraç eden bir model için de hâlâ avantajlı olduğunu gösteriyor. Üretim veya ticaret faaliyetini serbest bölgeye taşımayı düşünen ihracatçı firmalara, bölge bazındaki vergi ve gümrük avantajlarını güncel rakamlarla birlikte yeniden değerlendirmelerini öneririm.",
+  },
+  {
+    kurum: "SPK",
+    tarih: "3 Aralık 2026 (4 Aralık 2026'da yürürlüğe girdi)",
+    eklendiTarihi: "2026-12-26",
+    baslik:
+      "SPK, Metro Menkul Değerler'in faaliyetlerini şirketin kendi talebiyle 2 yıl süreyle durdurdu",
+    ozet:
+      "Sermaye Piyasası Kurulu'nun 3 Aralık 2026 tarihli haftalık bülteninde, Metro Menkul Değerler A.Ş.'nin kendi başvurusu üzerine faaliyetlerinin 4 Aralık 2026 saat 00.01'den itibaren 2 yıl süreyle geçici olarak durdurulmasına karar verildiği duyuruldu. Aynı bültende Kurul, pay piyasasındaki işlemleri nedeniyle 3 kişi ve 1 şirkete 6 ay süreyle işlem yasağı getirdi.",
+    kaynakUrl:
+      "https://www.karar.com/ekonomi-haberleri/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sureyle-durdurma-2087921",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Faaliyet durdurmanın kendi talebiyle alınmış olması, bu kararı re'sen alınan denetim kararlarından ayırıyor; ama bir aracı kurumla çalışan yatırımcı veya şirketlere, hesap ve portföy durumlarını SPK'nın güncel bültenleri üzerinden düzenli aralıklarla takip etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
