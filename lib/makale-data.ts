@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "serbest-bolgede-ithalati-asan-ihracat-orani",
+    title:
+      "Serbest Bölgelerde İhracat İthalatın Yüzde 159'unu Karşılıyor: Asıl Fark Nerede?",
+    excerpt:
+      "Ticaret Bakanlığı'nın verilerine göre 19 serbest bölgenin Ocak-Kasım 2026 ihracatı 12,08 milyar dolara ulaştı; daha çarpıcı olanı ihracatın ithalatı yüzde 159,1 oranında karşılaması. Bu rakam, serbest bölgenin birçok işletme sahibinin sandığı gibi sadece gümrük ertelemesi değil, ithal girdiyi katma değerli ürüne çevirip yeniden ihraç eden bir model olduğunu gösteriyor.",
+    tag: "Strateji",
+    date: "26 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "asgari-ucret-destegi-genelge-cikmadan-butce-riski",
     title:
       "2027 Asgari Ücret Desteği Aylık 2.270 TL Oldu: Genelge Çıkmadan Bütçeye Yazmanın Riski",
