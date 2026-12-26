@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "2027-asgari-ucret-isverene-maliyeti-ve-sgk-prim-tavani",
+    title: "2027 Asgari Ücret Belli Oldu: İşverene Aylık Maliyet ve SGK Prim Tavanına Etkisi Ne Oldu?",
+    excerpt: "Asgari Ücret Tespit Komisyonu'nun 22 Aralık 2026 tarihli ve 2026/1 sayılı kararı, 25 Aralık 2026 tarihli ve 33471 sayılı Resmî Gazete'de yayımlandı: 2027'de brüt asgari ücret 42.966 TL, net asgari ücret 36.521,10 TL oldu. SGK primine esas kazanç tavanının 386.694 TL'ye çıkması, işverene toplam maliyet senaryoları ve şirketlerin yıl başı öncesi kontrol etmesi gerekenlerle resmî kaynaklara dayanan güncel rehber.",
+    category: "SGK VE BORDRO • 2027 ASGARİ ÜCRET • İŞVEREN MALİYETİ",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1631511258193-252ab3da6b8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "imalat-sektorunde-5-puanlik-sgk-prim-indirimi-2027-sonuna-uzatildi",
     title: "İmalat Sektöründe 5 Puanlık SGK Prim İndirimi 2027'de Devam Ediyor mu? Yeni Uzatma Kararı Ne Diyor?",
     excerpt: "23 Aralık 2026 tarihli ve 12145 sayılı Cumhurbaşkanı Kararı, 5510 sayılı Kanun'un geçici 108. maddesinin uygulanma süresini 31/12/2027 tarihine kadar uzattı. İmalat sektöründe (NACE Rev.2.1 C bölümü) faaliyet gösteren işverenlerin yararlandığı 5 puanlık SGK prim indiriminin kapsamı, şartları ve 2027 tavanına göre hesaplanan güncel tutarlarla 24 Aralık 2026 tarihli ve 33470 sayılı Resmî Gazete'ye dayanan rehber.",
