@@ -3776,6 +3776,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Faaliyet durdurmanın kendi talebiyle alınmış olması, bu kararı re'sen alınan denetim kararlarından ayırıyor; ama bir aracı kurumla çalışan yatırımcı veya şirketlere, hesap ve portföy durumlarını SPK'nın güncel bültenleri üzerinden düzenli aralıklarla takip etmelerini öneririm.",
   },
+  {
+    kurum: "TÜİK",
+    tarih: "21 Aralık 2026 (Aralık 2026 verileri)",
+    eklendiTarihi: "2026-12-27",
+    baslik:
+      "TÜİK: Tüketici Güven Endeksi Aralık'ta yüzde 1,4 gerileyerek 85,6'ya indi",
+    ozet:
+      "Türkiye İstatistik Kurumu ile TCMB'nin birlikte yürüttüğü Tüketici Eğilim Anketi'ne göre, mevsimsellikten arındırılmış Tüketici Güven Endeksi kasımdaki 86,8 seviyesinden aralıkta yüzde 1,4 azalarak 85,6'ya geriledi. Endeksi oluşturan göstergelerin tamamında düşüş görüldü: hanenin mevcut maddi durumu yüzde 2,1 azalışla 66,9'a, gelecek 12 aya ilişkin genel ekonomik durum beklentisi ise 84,1'den 82,4'e indi. Endeksin 100 referans değerinin oldukça altında kalması, tüketicilerin yıl sonunda hâlâ temkinli olduğuna işaret ediyor.",
+    kaynakUrl:
+      "https://www.bloomberght.com/tuketici-guveni-aralikta-geriledi-3798350",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Tüketici güveninin yeniden gerilemesi, iç talebe dayalı satış yapan perakende ve hizmet işletmelerinin yılbaşı ve ocak ayı kampanyalarını hazırlarken temkinli bir talep senaryosunu da hesaba katmasını gerektiriyor. Fiyatlama ve stok planlarını tek bir iyimser senaryoya göre kurmamalarını öneririm.",
+  },
+  {
+    kurum: "TOBB",
+    tarih: "18 Aralık 2026 (Kasım 2026 verileri)",
+    eklendiTarihi: "2026-12-27",
+    baslik:
+      "TOBB: Kasım'da kurulan şirket sayısı yıllık yüzde 6,5 azaldı, kapanan şirket sayısı yüzde 15,9 arttı",
+    ozet:
+      "Türkiye Odalar ve Borsalar Birliği'nin 18 Aralık 2026'da açıkladığı verilere göre kasım ayında 8.880 şirket kuruldu; bu, geçen yılın aynı ayına göre yüzde 6,5'lik bir azalışa işaret ediyor. Kapanan şirket sayısı yıllık bazda yüzde 15,9 artışla 2.875'e, tasfiye kaydı alan şirket sayısı ise yüzde 17 artışla 2.563'e yükseldi. Ocak-Kasım döneminde kümülatif olarak kurulan şirket sayısı yüzde 2,2 artışla 103.256'ya çıkarken, kapanan şirket sayısı yüzde 0,1 azalışla 25.960'ta kaldı.",
+    kaynakUrl:
+      "https://www.ekonomist.com.tr/ekonomi-haberleri/tobb-acikladi-2026-yilinin-11-ayinda-kurulan-ve-kapanan-sirket-sayisi-belli-oldu-82072",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Kuruluş sayısındaki yıllık gerileme ile kapanış ve tasfiye sayısındaki belirgin artışın aynı ayda görülmesi, kümülatif tabloya bakarken aylık eğilimi de ayrıca takip etmek gerektiğini gösteriyor. Yeni kurulan veya büyüme aşamasındaki şirketlere, nakit akışı ve sermaye yeterliliği planlarını yalnızca yıllık ortalamaya değil son birkaç ayın seyrine göre de gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "25 Aralık 2026 (Ekim 2026 verileri)",
+    eklendiTarihi: "2026-12-27",
+    baslik:
+      "Ekim 2026'da 373 yatırım teşvik belgesi düzenlendi, imalat sanayi 35 milyar TL'lik yatırımla ilk sırada",
+    ozet:
+      "Sanayi ve Teknoloji Bakanlığı'nın Yatırım Teşvik Belgesi Bülteni'ne göre ekim ayında 9903 sayılı Karar kapsamında 373 belge düzenlendi; bu belgelerde toplam 49 milyar 192 milyon TL sabit yatırım ve 11.814 kişilik istihdam öngörüldü. İmalat sanayi 290 belge ve 35 milyar 64 milyon TL'lik yatırımla ilk sırada yer alırken, belgelerin 356'sı yerli, 17'si yabancı sermayeli firmalara düzenlendi. Kararın yürürlüğe girdiği tarihten ekim sonuna kadar kümülatif olarak 6.844 belgeyle 1 trilyon 535 milyar TL sabit yatırım ve 169.020 kişilik istihdam öngörülmüş oldu.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/12/25/49-2-milyar-liralik-yatirima-tesvik-belgesi/",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Belge sayısının büyük ölçüde yerli sermayeli firmalarda yoğunlaşması, teşvik sisteminin hâlâ ağırlıklı olarak yurt içi yatırımcı tarafından kullanıldığını gösteriyor. Yatırım teşvik belgesi başvurusunu değerlendiren imalatçı işletmelere, bölge ve destek sınıfı eşiklerini güncel bültenle birlikte yeniden kontrol etmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
