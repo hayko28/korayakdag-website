@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "turkiyeye-yerlesenlerde-20-yillik-vergi-istisnasi-son-tarih",
+    title:
+      "Türkiye'ye Yerleşenlerde 20 Yıllık Vergi İstisnasında Takvim Neden Şartların Kendisi Kadar Kritik?",
+    excerpt:
+      "7582 sayılı Kanun'la Gelir Vergisi Kanunu'na eklenen mükerrer 20/D maddesi, son üç yıl Türkiye'de ikamet ve mükellefiyeti olmayıp Türkiye'ye yerleşen kişilere yurt dışı kazançları için 20 yıllık gelir vergisi istisnası tanıyor. Ama 333 seri no'lu tebliğe göre bu haktan yararlanmak isteyenin, yerleşmiş sayıldığı takvim yılının sonuna kadar vergi dairesine başvurup istisna belgesi alması şart; 2026'da yerleşenler için bu tarih 31 Aralık.",
+    tag: "Hukuk ve Vergi",
+    date: "27 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "serbest-bolgede-ithalati-asan-ihracat-orani",
     title:
       "Serbest Bölgelerde İhracat İthalatın Yüzde 159'unu Karşılıyor: Asıl Fark Nerede?",
