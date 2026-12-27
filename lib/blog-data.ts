@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "tuketici-kanunu-idari-para-cezalari-2027",
+    title: "Müşterinize Mesafeli Satış Sözleşmesi Göndermezseniz Ne Olur? Tüketici Kanunu'nda 2027 İdari Para Cezaları Açıklandı",
+    excerpt: "Ticaret Bakanlığı'nın 25 Aralık 2026 tarihli ve 33471 sayılı Resmî Gazete'de yayımladığı tebliğle, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 77. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Mesafeli satış sözleşmesi, haksız şart, reklam ve doğrudan satış sistemi ihlallerinde uygulanacak güncel tutarlar, aynı Resmî Gazete sayısında 237.000 TL'ye yükselen tüketici hakem heyeti sınırı ve tüketiciye satış yapan her şirket için risk rehberi.",
+    category: "TİCARET HUKUKU • TÜKETİCİ KANUNU İDARİ PARA CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "13 Dakika",
+    image: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "2027-asgari-ucret-isverene-maliyeti-ve-sgk-prim-tavani",
     title: "2027 Asgari Ücret Belli Oldu: İşverene Aylık Maliyet ve SGK Prim Tavanına Etkisi Ne Oldu?",
     excerpt: "Asgari Ücret Tespit Komisyonu'nun 22 Aralık 2026 tarihli ve 2026/1 sayılı kararı, 25 Aralık 2026 tarihli ve 33471 sayılı Resmî Gazete'de yayımlandı: 2027'de brüt asgari ücret 42.966 TL, net asgari ücret 36.521,10 TL oldu. SGK primine esas kazanç tavanının 386.694 TL'ye çıkması, işverene toplam maliyet senaryoları ve şirketlerin yıl başı öncesi kontrol etmesi gerekenlerle resmî kaynaklara dayanan güncel rehber.",
