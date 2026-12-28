@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "ttk-376-kur-farki-zarari-sermaye-kaybi-kolayligi-2028",
+    title: "Döviz Borcunuz Şirketinizi Sermaye Kaybına mı Soktu? TTK 376 Kur Farkı Kolaylığı 1 Ocak 2028'e Uzatıldı",
+    excerpt: "10 Ekim 2026 tarihli ve 33396 sayılı Resmî Gazete'de yayımlanan tebliğle, Türk Ticaret Kanunu'nun 376. maddesi kapsamındaki sermaye kaybı ve borca batıklık hesaplamasında yabancı para kur farkı zararlarını hariç tutma kolaylığı bir yıl daha uzatılarak 1 Ocak 2028'e taşındı. Kapsam, şartlar, 2026 yıl sonu bilançosunda yapılması gerekenler ve sık karıştırılan noktalarla güncel rehber.",
+    category: "ŞİRKETLER HUKUKU • TTK 376 KUR FARKI KOLAYLIĞI • 2026/2028",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1789104402603-e9e31684b7be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "tuketici-kanunu-idari-para-cezalari-2027",
     title: "Müşterinize Mesafeli Satış Sözleşmesi Göndermezseniz Ne Olur? Tüketici Kanunu'nda 2027 İdari Para Cezaları Açıklandı",
     excerpt: "Ticaret Bakanlığı'nın 25 Aralık 2026 tarihli ve 33471 sayılı Resmî Gazete'de yayımladığı tebliğle, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 77. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Mesafeli satış sözleşmesi, haksız şart, reklam ve doğrudan satış sistemi ihlallerinde uygulanacak güncel tutarlar, aynı Resmî Gazete sayısında 237.000 TL'ye yükselen tüketici hakem heyeti sınırı ve tüketiciye satış yapan her şirket için risk rehberi.",
