@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "konkordato-tasdik-orani",
+    title:
+      "Konkordato İlan Eden Her 100 Şirketten Sadece 3,6'sı Projesini Tasdik Ettirebiliyor",
+    excerpt:
+      "Konkordatotakip verilerine göre 2026'nın ilk on ayında mahkemelerin karara bağladığı 4.936 konkordato dosyasından yalnızca 178'i, yani yüzde 3,6'sı, tasdik edilip yoluna devam edebildi; 1.597 başvuru reddedildi, 249 şirket ise koruma sürecinin içinde iflasla sonuçlandı. Rakamlar, mühlet kararının kendisinin bir çözüm değil, sadece bir süre olduğunu gösteriyor.",
+    tag: "Kurumsal Gelişim ve Değerleme",
+    date: "28 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "turkiyeye-yerlesenlerde-20-yillik-vergi-istisnasi-son-tarih",
     title:
       "Türkiye'ye Yerleşenlerde 20 Yıllık Vergi İstisnasında Takvim Neden Şartların Kendisi Kadar Kritik?",
