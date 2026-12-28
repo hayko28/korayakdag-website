@@ -3818,6 +3818,48 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Belge sayısının büyük ölçüde yerli sermayeli firmalarda yoğunlaşması, teşvik sisteminin hâlâ ağırlıklı olarak yurt içi yatırımcı tarafından kullanıldığını gösteriyor. Yatırım teşvik belgesi başvurusunu değerlendiren imalatçı işletmelere, bölge ve destek sınıfı eşiklerini güncel bültenle birlikte yeniden kontrol etmelerini öneririm.",
   },
+  {
+    kurum: "TCMB",
+    tarih: "7-9 Aralık 2026 (anket dönemi)",
+    eklendiTarihi: "2026-12-28",
+    baslik:
+      "TCMB Aralık 2026 Piyasa Katılımcıları Anketi: 2027 yıl sonu enflasyon beklentisi yüzde 24,11'e çıktı",
+    ozet:
+      "Türkiye Cumhuriyet Merkez Bankası'nın 7-9 Aralık 2026 tarihleri arasında 67 katılımcıyla (51 finans, 16 reel sektör) yaptığı Piyasa Katılımcıları Anketi'ne göre 2026 yıl sonu TÜFE beklentisi kasım ayındaki yüzde 30,04'ten yüzde 29,93'e gerilerken, 2027 yıl sonu enflasyon beklentisi yüzde 24,11 olarak kaydedildi. Aynı ankette 2026 yıl sonu dolar/TL beklentisi 51,68 TL'ye, 12 ay sonrası kur beklentisi 61,89 TL'ye yükselirken, 2026 cari işlemler açığı beklentisi 44,4 milyar dolar olarak açıklandı; katılımcılar aralık PPK toplantısında politika faizinin yüzde 36'da kalmasını bekliyor.",
+    kaynakUrl:
+      "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: 2027 yıl sonu enflasyon beklentisinin yüzde 24'ün üzerinde kalması, 2027 bütçesini tek haneli veya çok düşük bir enflasyon senaryosuyla kuran işletmeler için bir uyarı niteliğinde. Fiyatlandırma ve finansman planlarını bu anketteki aralığı da hesaba katarak gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "Hazine ve Maliye Bakanlığı",
+    tarih: "30 Kasım 2026",
+    eklendiTarihi: "2026-12-28",
+    baslik:
+      "Hazine, Aralık 2026-Şubat 2027 döneminde 1,46 trilyon TL iç borçlanma planladığını açıkladı",
+    ozet:
+      "Hazine ve Maliye Bakanlığı'nın 30 Kasım 2026'da açıkladığı üç aylık iç borçlanma stratejisine göre Aralık 2026-Şubat 2027 döneminde 1 trilyon 543,5 milyar TL'lik iç borç servisine karşılık 1 trilyon 459,2 milyar TL iç borçlanma yapılması planlanıyor. Aylık dağılımda Aralık için 117,5 milyar TL borçlanma öngörülürken, Ocak 2027'de 671,5 milyar TL (bunun 456,5 milyar TL'si piyasadan, 165 milyar TL'si doğrudan satışlardan, 50 milyar TL'si kamuya satışlardan), Şubat 2027'de ise 681,8 milyar TL borçlanma bekleniyor; Bakanlık aralık ve ocak ihraç takvimlerinin piyasa koşullarına göre güncellenebileceğini belirtti.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/11/02/kasim-2026-ocak-2027-ic-borclanma-stratejisi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Ocak ve şubat aylarındaki borçlanma yoğunluğunun önceki üç aylık döneme göre de yüksek seyretmesi, yıl başında kamu kağıtlarına olan talebin ve kredi faizlerinin hızla gevşemeyebileceğinin bir işareti olabilir. Yıl başında tahvil veya kredi bazlı finansman planlayan işletmelere, bu takvimi banka ve danışmanlarıyla birlikte değerlendirmelerini öneririm.",
+  },
+  {
+    kurum: "Rekabet Kurumu",
+    tarih: "17 Aralık 2026",
+    eklendiTarihi: "2026-12-28",
+    baslik:
+      "Rekabet Kurulu, Biotrend'in ITC'yi devralma işlemine izin verdi",
+    ozet:
+      "Rekabet Kurulu, 17 Aralık 2026 tarihli kararıyla, Biotrend Çevre ve Enerji Yatırımları A.Ş.'nin Kantur-Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş.'yi (ITC) devralması işlemine izin verdi; bildirim Biotrend tarafından 4 Aralık 2026'da yapılmıştı. Kamuyu Aydınlatma Platformu'na yapılan açıklamaya göre işlem kapsamında Biotrend'in sermayesi 500 milyon TL'den yaklaşık 989,5 milyon TL'ye çıkarılacak ve payları borsada işlem görmeyen ITC ortaklarına belirlenen pay değişim oranı üzerinden Biotrend payı verilecek; işlem ayrıca SPK'nın değerlendirmesine tabi.",
+    kaynakUrl:
+      "https://www.borsagundem.com.tr/rekabet-kurulu-biotrendin-itcyi-devralmasina-izin-verdi",
+    konu: "Kurumsal Gelişim ve Değerleme",
+    expertNote:
+      "Koray'ın notu: Bu işlemde dikkat çeken nokta, Rekabet Kurulu onayının SPK sürecinden bağımsız ayrı bir aşama olarak ilerlemesi. Hisse devri veya birleşme yoluyla bir şirketi devralmayı planlayan işletmelere, işlem büyüklüğüne göre hangi kurumlardan hangi sırayla onay alınması gerektiğini süreç başında netleştirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
