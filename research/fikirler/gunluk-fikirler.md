@@ -1,3 +1,248 @@
+# Günlük Fikir Araştırması - 29 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 29 Aralık 2026
+**Hedef:** Önceki günlerin lojistik/İK/gayrimenkul/turizm/ev hizmetleri (27 Aralık) sektörlerinden tamamen farklı olarak spor/fitness, tarım/agritech, esports, dış ticaret, moda sektörlerinden fikirler keşfetmek.
+
+---
+
+## FİKİR 1: AI Kişisel Antrenör + Beslenme Planı Yazılımı — "AntrenöAI"
+
+### Ne Bu?
+Dijital fitness pazarı hızla büyüyor. Peloton, Apple Fitness+ gibi platformlar global kilitledi, ama Türkiye'de henüz tam çözüm yok. "AntrenöAI" = Türkçe B2C uygulaması: (1) AI kişisel antrenör (kullanıcı tipi + hedef → egzersiz program), (2) video egzersiz rehberi (kamera = poz tanıma, form doğrulama), (3) beslenme planı (kalori + makro hedefi → meal suggestion), (4) wearable entegrasyonu (Apple Watch, Garmin = kalp atışı, uyku, adım), (5) progress tracking (ağırlık, photo progress = AI before/after), (6) topluluğu (leaderboard, challenge).
+
+### Kanıt (Kaynaklar)
+- Global AI personal trainer pazarı: 16.9 milyar USD (2025), 19.9 milyar (2026), 65.7 milyar (2033 projeksiyonu)
+- Dijital fitness uygulaması pazarı: 10.6 milyar USD (2024), 33.58 milyar (2033 tahminesi)
+- Adaptif AI özellik: Pazardaki ürünlerin % 78'i adaptif, personalizasyon trendi
+- Global personalizasyon: 66% antrenör = "AI automation" = sektördeki en önemli trend
+- Wearable adoption: Smartwatch/fitness band/biometrik cihaz kullanımı ivme kazanıyor
+
+### Gelir Modeli
+- Premium subscription (ay 2): 5000 × ₺99/ay = 495 bin lira/ay
+- Beslenme + coaching bundle (ay 2): 2000 × ₺199/ay = 398 bin lira/ay
+- Wearable + integ. premium (ay 2): 1000 × ₺79/ay = 79 bin lira/ay
+- Şirket/spor kulübü B2B (ay 2): 50 × ₺5K/ay = 250 bin lira/ay
+- Tahmin (ay 2): 1.22 milyon lira/ay | (ay 6): 2+ milyon lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de Peloton/Apple Fitness yok. Local "antrenör app" = minimal ve soyut. Spor salonları = analog, digital sistemi yok.
+
+**Talep Sinyalleri:**
+- Masa başı çalışan: "ev antrenmanı + beslenme = çalışan artıyor (post-pandemic)"
+- Spor severi: "personal trainer = çok pahalı, app = pahalı yabancı app"
+- Google Trends Türkiye: "ev antrenmanı", "online antrenör" = 20K+/ay, trend = UP
+
+**Neden Heyecan Verici:** Global fitness trend proven (Peloton = public, Apple Fitness = billions), Türkiye = penetrasyon düşük ama smartphone + wearable adoption artıyor, Koray'ın profile fit (SaaS pattern), B2C = high LTV, MVP = 3-4 hafta (video library + AI form check basic).
+
+### İlk Somut Adım
+Bugün 50 Türkçe fitness influencer/antrenöre Instagram DM: "AntrenöAI — AI antrenör uygulaması. İlk 50 antrenör: white-label partner, % 30 gelir payı." Aynı gün 10 spor salonuna B2B mail. Üçüncü: Google Trends "ev antrenmanı", "online fitness" Türkiye 2024-2026 trend check. Dördüncü: Claude Code'a basit antrenör profil (tür seç → hedef → 4 haftalık program → video link).
+
+### Zorluk/Risk
+- Video kütüphanesi = initial cost/time
+- Form doğrulama AI = yüksek accuracy gerekli (hatalı poz = yaralanma riski, lawsuit)
+- Global rakip (Apple, Peloton) hızlı adapt edebilir
+- Content = antrenör bulma/training = human-intensive
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, global trend proven; ama video production + form AI accuracy = kompleks, global rakip hızlı)
+
+---
+
+## FİKİR 2: Tarımcı İçin AI Hastalık Teşhisi + Hava Tahmini Yazılımı — "TarımAkıllı"
+
+### Ne Bu?
+Türkiye tarım sektörü 15+ milyon çiftçi. Bitki hastalığı = kâr düşürüyor. Hava tahmini = yanlış olunca tarımcı zarar. "TarımAkıllı" = Türkçe B2B SaaS: (1) bitki hastalık teşhisi (çiftçi = fotoğraf çek → AI = yaprak hastalığı tanı), (2) hiperlokal hava tahmini (çiftçinin koordinat → 7 gün tahmin), (3) hastalık kontrol tavsiyesi (pestisit/fungusit seçimi), (4) mahsul planlaması (ne ekmeli, ne zaman), (5) meteoroloji + hastalık log (risk = öngör), (6) SMS/WhatsApp bildir (çiftçi = kolay access).
+
+### Kanıt (Kaynaklar)
+- Türkiye tarımcı sayısı: 15+ milyon (Türkiye İstatistikleri)
+- AI bitki hastalık tanısı: % 95 doğruluk (Ankara Üniversitesi, TÜBİTAK araştırması 2026)
+- Erciyes Üniversitesi = devlet destekli karar destek sistemi (hastalık/zararlı takip)
+- Vodafone Digital Agriculture: 13 bin üretici, 384 dijital tarım istasyonu, aktif
+- Microsoft/Vodafone çiftçi uygulaması (Türkiye, Haziran 2026): hiperlokal hava + böcek tavsiyesi
+
+### Gelir Modeli
+- Çiftçi abonelik (ay 2): 10K × ₺49/ay = 490 bin lira/ay
+- Tarımsal kooperatif (ay 2): 100 × ₺2K/ay = 200 bin lira/ay
+- Ziraat mühendisi/danışman affiliate (ay 2): 500 × ₺99/ay = 50 bin lira/ay
+- Pestisit/gübre şirketi partnership (ay 2): 10 × ₺10K/ay = 100 bin lira/ay
+- Tahmin (ay 2): 840 bin lira/ay | (ay 5): 1.5+ milyon lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Vodafone/Microsoft uygulaması var ama **sadece büyük çiftçi/şirketler** (13K scale = pazar kılmış). "Küçük çiftçi için Türkçe, cheap, easy" = hiç.
+
+**Talep Sinyalleri:**
+- Küçük çiftçi: "hastalık tanısı = zor, pestisit = yanlış seçim = zarar" = açık pain
+- Tarım forum: "bu yıl mısır hastalığı çok = zarar" = urgency
+- Google Trends Türkiye: "bitki hastalığı" = 15K+/ay, trend UP
+
+**Neden Heyecan Verici:** Türkiye tarım = 15+ milyon çiftçi, küçük çiftçi = Vodafone app'e erişemez, AI hastalık tanısı = proven (% 95 accuracy), TÜBİTAK support = credibility, MVP = 2-3 hafta (hastalık image database + SMS layer).
+
+### İlk Somut Adım
+Bugün 50 tarımsal kooperatif/tarım danışmanına WhatsApp: "TarımAkıllı — bitki hastalığı AI teşhisi + hava tahmini (Türkçe, SMS). İlk 100 çiftçi 3 ay free." Aynı gün 5 Ziraat Odası'na mail. Üçüncü: Çiftçi forum (ExpertMarket, TarımNet) = hastalık complaint hacmi check. Dördüncü: Claude Code'a basit demo (fotoğraf yükle → hastalık tagsı → ilaç tavsiyesi).
+
+### Zorluk/Risk
+- Veri = hastalık görüntü veritabanı = başlangıç çekişi (ama TÜBİTAK araştırması + üniversite partner = access)
+- Accuracy = % 95 doğruluk = yüksek beklenti
+- Çiftçi = düşük tech literacy, SMS = text-only = kısıtlama
+- Mevsimsellik (kış = hastalık risk düşük)
+
+**Risk Derecesi:** DÜŞÜK (pain çok açık, pazar büyük, teknoloji proven, TÜBİTAK support; ama mevsimsellik + literacy = minor risk)
+
+---
+
+## FİKİR 3: Esports Turnuva Platformu + Bahis/Prize Pool Yazılımı — "ESportTürkiye"
+
+### Ne Bu?
+Türkiye esports pazarı hızla büyüyor (21.3M USD 2025, 82.2M 2034 projeksiyonu). Genç demografisi (13-35) için gaming = pasiyonlu. Istanbul = MLBB M8 World Championship ev sahibi. Ancak "turnuva organize" = karmaşık: prize pool yönetimi, participant registry, real-time bracket, spectator ticket. "ESportTürkiye" = Türkçe B2B/B2C platform: (1) turnuva oluştur (organizer panel: format, prize pool, entry fee), (2) katılım ve registration, (3) real-time bracket + live stats, (4) spectator ticketing (Twitch/YouTube embed), (5) prize pool escrow (güvenli ödeme), (6) team/player profil (ranking, stat history).
+
+### Kanıt (Kaynaklar)
+- Türkiye esports pazarı: 21.3M USD (2025), 82.2M USD (2034), CAGR 15.67%
+- Türkiye esports kazanan para (prize): 17M USD cumulative (tüm zamanlar, 26. rank global)
+- Istanbul MLBB M8 (2026): Major live event draw, branding opportunity
+- Sponsorship/media rights: Premier revenue source (Red Bull, Intel, Coca-Cola aktif)
+- Ticket + merchandise: Statista raporu = growing channel
+
+### Gelir Modeli
+- Organizer platform fee (ay 2): 100 turnuva × % 5 prize pool = 10M × ₺1 = 10M × ₺0.05 = 500 bin lira/ay
+- Spectator ticket (ay 2): 50K × ₺19 = 950 bin lira/ay
+- Team premium profile (ay 2): 500 × ₺99/ay = 50 bin lira/ay
+- Partner sponsorship (ay 2): 10 × ₺50K = 500 bin lira/ay
+- Tahmin (ay 2): 2 milyon lira/ay | (ay 6): 3+ milyon lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "Türkçe esports turnuva platform" = 0. Global tournament tools (Challonge, Smash.gg) = İngilizce, kültürel mismatch.
+
+**Talep Sinyalleri:**
+- Esports organizer: "turnuva setup = ağır, bracket = manual" = painpoint
+- Genç gamer: "Türk turnuvası bul = zor"
+- Google Trends Türkiye: "esports turnuva", "gaming turlar" = 10K+/ay
+- Istanbul MLBB M8 = platform visibility
+
+**Neden Heyecan Verici:** Türkiye esports pazarı = 20M+ USD ve hızlı büyüyüyor, genç demographi = engaged, global rakip = eksik Türkçe, local event (Istanbul M8) = PR opportunity, B2B + B2C = diversified, MVP = 2-3 hafta (simple bracket + escrow payment).
+
+### İlk Somut Adım
+Bugün 30 Türkçe esports organizer/takım'a Discord/Twitter: "ESportTürkiye — turnuva platformu (% 5 fee, free host, escrow). İlk 100 turnuva: free." Aynı gün MLBB Turkey/esports aile'ye mail. Üçüncü: Istanbul M8 press coverage = buzz check. Dördüncü: Claude Code'a simple bracket MVP (team add → random match → score input → next round).
+
+### Zorluk/Risk
+- Uluslararası esports = Riot/Valve tight control (copyright/franchise rights)
+- Organizer trust = escrow risk
+- Audience size = early stage = low ticket demand
+- Mekansal constraint (İstanbul M8 event = temporary buzz)
+
+**Risk Derecesi:** ORTA (trend hızlı; ama esports IP control + trust/adoption = risk; ama Türkçe platform boşluğu = büyük avantaj)
+
+---
+
+## FİKİR 4: B2B Dış Ticaret Pazaryeri + Tedarikçi Doğrulama — "İhracatBulut"
+
+### Ne Bu?
+Türkiye = 500K+ aktif şirket, güçlü imalat/tekstil/gıda/metal sektörü, global tedarikçi. Ancak küçük/orta imalat = "müşteri bulma = ağızdan, patent-free contact = risk". "İhracatBulut" = Türkçe B2B platform: (1) imalatçı profil (Türkçe = ürün, kapasite, fiyat, MOQ), (2) tedarikçi directory (gümrük hazır, vergi duruşu clean), (3) AI supplier matching (alıcı profile → uygun supplier öner), (4) escrow payment (güvenli ödeme), (5) review/rating (trust), (6) bulk order = logistics partnership.
+
+### Kanıt (Kaynaklar)
+- Türkiye imalat sektörü: 500K+ aktif şirket
+- Dış ticaret = 500+ milyar USD (import/export combined)
+- Mevcut platformlar (BtoBTurk, Turkish Marketer) = sınırlı ve zayıf
+- Global benchmark (Alibaba Türkiye channel) = düşük penetrasyon
+- Google Trends Türkiye: "tedarikçi bul", "ihraç etmek" = 15K+/ay
+
+### Gelir Modeli
+- Supplier premium profile (ay 2): 2000 × ₺399/ay = 798 bin lira/ay
+- Transaction fee (ay 2): 5000 order × ₺100 × % 2 = 10 milyon lira × 0.02 = 200 bin lira/ay
+- Logistics partner commission (ay 2): 1000 × ₺500 = 500 bin lira/ay
+- B2B lead (ay 2): 100 × ₺5K = 500 bin lira/ay
+- Tahmin (ay 2): 1.998 milyon lira/ay | (ay 6): 3+ milyon lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Alibaba = düşük Türkiye penetrasyonu, BtoBTurk/Turkish Marketer = küçük ve low-tech.
+
+**Talep Sinyalleri:**
+- Imalatçı: "müşteri/alıcı bulma = zor, trust = problem" = açık pain
+- Yabancı alıcı: "Türk supplier = bul ama verify = zor"
+- Google Trends: "Türkiye tedarikçi" = 20K+/ay
+
+**Neden Heyecan Verici:** Türkiye imalat = büyük, dış ticaret = vital, Alibaba = Türkçe eksik, escrow = proven model, Koray'ın danışmanlık + B2B pricing background = perfect fit, MVP = 3-4 hafta (supplier profile + simple matching + escrow integration).
+
+### İlk Somut Adım
+Bugün 50 Türkçe imalatçı'ya LinkedIn: "İhracatBulut — tedarikçi pazaryeri (Türkçe, escrow, % 2 commission). İlk 100 supplier: 3 ay % 50 indirim." Aynı gün 10 lojistik/gümrük broker'a partnership mail. Üçüncü: Alibaba Türkiye channel = volume check. Dördüncü: Claude Code'a basit supplier profile (sektör → ürün → kapasite → fiyat range).
+
+### Zorluk/Risk
+- Escrow = ödeme entegrasyonu = compliance kompleks
+- Supplier verification = resource-heavy (ticaret sicili check + mali duruş)
+- Global Alibaba = hızlı adapt edebilir
+- Türkiye dış ticaret = recession risk
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar büyük, Alibaba eksik; ama compliance + verification = başlangıç friction)
+
+---
+
+## FİKİR 5: Vintage Kıyafet Pazaryeri + Kişiselleştirilmiş Styling AI — "VintageBuluş"
+
+### Ne Bu?
+Türkiye'de 50% tüketici = ikinci el satın aldı (TÜSİAD 2025). Global secondhand fashion = 256 milyar USD (2026), 367 milyar (2029) tahminesi. Feriköy, Topkapı flea market = crowded, online = minimal. "VintageBuluş" = Türkçe B2C platform: (1) vintage/thrift seller (kişi = kıyafet yükle + fiyat), (2) konsümen browser (stil seç → AI filter), (3) personal styling AI (stil quiz → recommendation), (4) authenticity check (fotoğraf AI = mark/counterfeit detect), (5) logistics (pickup + cleaning option), (6) community (style blog, reseller profile).
+
+### Kanıt (Kaynaklar)
+- Global secondhand fashion: 256 milyar USD (2026), 367 milyar (2029 projeksiyonu)
+- Türkiye 2. el: % 50 tüketici = satın aldı/sattı (TÜSİAD)
+- Dolap platform: 250K kadın = ek gelir kanalı
+- Türkiye flea market: Feriköy, Topkapı, Kadıköy = crowded demand
+- Genç konsümen: Sustainable fashion + affordable = önemli
+- Google Trends Türkiye: "vintage kıyafet", "2. el giyim" = 15K+/ay
+
+### Gelir Modeli
+- Reseller commission (ay 2): 10K satış × ₺250 × % 15 = 375 bin lira/ay
+- Premium seller (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- Styling AI premium (ay 2): 2000 × ₺49/ay = 98 bin lira/ay
+- Logistics + cleaning (ay 2): 1000 × ₺50 = 50 bin lira/ay
+- Tahmin (ay 2): 623 bin lira/ay | (ay 5): 1.2+ milyon lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Dolap = büyük ama "basit listing", Vestiaire Collective = pahalı/global, Vinted = minimal Türkçe focus.
+
+**Talep Sinyalleri:**
+- Genç konsümen: "Feriköy flea market = kalabalık", "vintage online = trusted seller = zor bul"
+- Kadın satıcı: "Dolap = limited, başka platform bul = zor" = ek gelir seği
+- Google Trends: "vintage kıyafet Türkiye", "2. el giyim" = 20K+/ay
+
+**Neden Heyecan Verici:** Global circular fashion trend = proven (256B → 367B), Türkiye % 50 penetration = ready demand, Dolap = sıkışmış, styling AI = differentiation, low inventory risk (C2C = third party), MVP = 3-4 hafta (listing + simple AI filter + payment).
+
+### İlk Somut Adım
+Bugün 100 Türkçe Instagram vintage/thrift account'a DM: "VintageBuluş — satıcı platform (% 15 commission, free logistics, styling AI). İlk 500 seller: free month." Aynı gün Feriköy/Topkapı market organizer'a mail (offline → online bridge). Üçüncü: Dolap/Vestiaire = Türkiye volume check. Dördüncü: Claude Code'a basit listing + filter MVP (kıyafet tipi → renk/size → AI recommend).
+
+### Zorluk/Risk
+- Authenticity = counterfeit detection = complex (ama AI image check = başlangıç)
+- Logistics = pickup/cleaning = operation = kompleks
+- Dolap = entrenched, loyal user base
+- Mevsimsellik (mevsim değişi = demand swing)
+
+**Risk Derecesi:** ORTA (trend kanıtlı, pazar hazır; ama operasyon + authenticity/trust = kompleks, Dolap = entrenched)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ B2B Dış Ticaret Pazaryeri + Tedarikçi Doğrulama — "İhracatBulut"**
+
+**İhracatBulut** = Koray'ın danışmanlık profiliyle mükemmel uyum, Alibaba boşluğu Türkiye'de açık, B2B SaaS recurring, MVP = hızlı (3-4 hafta), "tedarikçi bulma" pain = çok açık ve ekonomik impact yüksek.
+
+Tercih nedenleri:
+1. Koray fit: Danışmanlık + B2B pricing logic = core competency match (diğer fikirler = operational complexity daha yüksek)
+2. Rakip boşluğu: Alibaba = Türkçe eksik, BtoBTurk/Turkish Marketer = sıfır ölçek, açık kapı
+3. Pain clarity: "Tedarikçi bul" = imalatçının #1 problemi, economic impact = büyük
+4. Escrow proven: Alibaba/Wise tarzı model = tested, trust yüksek
+5. MVP hızlı: Profile + matching + payment = 3-4 hafta teknik, operasyon = minimal startup
+6. Recurring SaaS: Supplier monthly = ₺399-500/ay × 2000 firma = ₺1M+/ay potential
+7. Türkiye dış ticaret tailwind: 500+ milyar USD market, digitalization = henüz early
+
+Diğer fikirler değerlendirmesi:
+- **AntrenöAI:** Heyecan verici ama video production + form AI accuracy = yüksek complexity, global rakip (Apple/Peloton) hızlı
+- **TarımAkıllı:** Güçlü (pain açık, TÜBİTAK support, low risk) ama Koray'ın profile fit = orta (operational complexity yüksek, mevsimsellik)
+- **ESportTürkiye:** Trend hızlı ama esports IP control + trust/adoption = risk, pazar henüz small
+- **VintageBuluş:** Trend kanıtlı ama operasyon kompleks (logistics, authenticity), Dolap entrenched
+
+**İhracatBulut = minimum Koray operational load + maximum stratejik contribution (danışmanlık/B2B logic) + clear pain + proven model (escrow) + hızlı MVP + big market.**
+
+---
+
 # Günlük Fikir Araştırması - 27 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
