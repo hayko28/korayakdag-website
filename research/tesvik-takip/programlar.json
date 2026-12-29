@@ -725,8 +725,8 @@
       "kaynakUrl": "https://www.yatirimadestek.gov.tr/gelismis-arama?status=1",
       "ilkTespitTarihi": "2026-08-26",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": null,
+      "ucGunKalaBildirildi": true,
+      "sonBildirilenTarih": "2026-12-29",
       "not": "T.C. Cumhurbaşkanlığı Yatırım Ofisi'nin resmi \"Devlet Destekleri ve Teşvikler\" portalında (yatirimadestek.gov.tr) aktif olarak listelenen bir standart destek/teşvik uygulamasıdır."
     },
     {
