@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "finansman-gider-kisitlamasinda-grup-ici-borc-riski",
+    title:
+      "Finansman Gider Kısıtlamasında Yıl Sonu Sürprizi: Sorun Çoğu Zaman Banka Kredisinde Değil",
+    excerpt:
+      "Ortağından aldığı borç özkaynağının 3 katını geçmeyen bir şirket, örtülü sermaye testini rahatlıkla geçebilir. Ama bu, finansman gider kısıtlamasından muaf olduğu anlamına gelmiyor; o sınır banka kredisini, tedarikçi vadesini, kur farkını ve grup içi borcu topluca özkaynağın sadece 1 katıyla karşılaştırıyor. 31 Aralık bilançosunda ortaya çıkan matrah farkının çoğu zaman kaynağı burada.",
+    tag: "Hukuk ve Vergi",
+    date: "29 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "konkordato-tasdik-orani",
     title:
       "Konkordato İlan Eden Her 100 Şirketten Sadece 3,6'sı Projesini Tasdik Ettirebiliyor",
