@@ -3860,6 +3860,46 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Bu işlemde dikkat çeken nokta, Rekabet Kurulu onayının SPK sürecinden bağımsız ayrı bir aşama olarak ilerlemesi. Hisse devri veya birleşme yoluyla bir şirketi devralmayı planlayan işletmelere, işlem büyüklüğüne göre hangi kurumlardan hangi sırayla onay alınması gerektiğini süreç başında netleştirmelerini öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "10 Aralık 2026 (1 Ocak 2027'de yürürlüğe girecek)",
+    eklendiTarihi: "2026-12-29",
+    baslik:
+      "Türk Ticaret Kanunu kapsamında 2027'de uygulanacak idari para cezaları belirlendi",
+    ozet:
+      "10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımlanan tebliğle, 6102 sayılı Türk Ticaret Kanunu'nun tescil, bildirim ve ticari defter yükümlülüklerine ilişkin idari para cezaları, 2026 yılı için belirlenen yüzde 27,83'lük yeniden değerleme oranı esas alınarak 1 Ocak-31 Aralık 2027 dönemi için yeniden belirlendi. Tescil başvurusunu süresinde yapmayanlara uygulanan ceza 28.370 TL'ye, ticari defterlerin tutulması ve saklanmasına ilişkin ihlallerde uygulanan ceza 113.764 TL'ye yükselirken, hamiline yazılı pay senetlerine ilişkin Merkezi Kayıt Kuruluşu'na bildirim yükümlülüğünün yerine getirilmemesi halinde uygulanacak en yüksek ceza 222.169 TL'ye çıktı.",
+    kaynakUrl: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Bu cezaların çoğu, şirketlerin çoğu zaman rutin saydığı tescil ve defter işlemleriyle ilgili; yani önlemesi görece kolay bir risk. Yeni yıla girmeden önce ticaret sicili bildirimlerini ve ticari defter düzenini gözden geçirmelerini öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "16 Aralık 2026 (1 Ocak 2027'de yürürlüğe girecek)",
+    eklendiTarihi: "2026-12-29",
+    baslik:
+      "E-ticarette 2027'de uygulanacak idari para cezaları Resmî Gazete'de yayımlandı",
+    ozet:
+      "16 Aralık 2026 tarihli ve 33462 sayılı Resmî Gazete'de yayımlanan tebliğle, 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun'un 12. maddesi kapsamındaki idari para cezaları 2027 yılı için yeniden belirlendi. Satıcıyı kampanyalı satışa veya tek taraflı fiyat değişikliğine zorlayan aracı hizmet sağlayıcılara en fazla 1.829.291.386 TL'ye kadar ceza uygulanabilecek; lisans alma veya yenileme yükümlülüğünü yerine getirmeyenler için ceza kademeli olarak 36.585.825 TL'den başlayıp aykırılık sürerse 146.343.309 TL'ye kadar çıkabilecek ve bu süreler sonunda erişim engeli kararı alınabilecek.",
+    kaynakUrl: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.htm",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Pazar yeri üzerinden satış yapan ya da kendi platformunu işleten işletmelere, özellikle kampanya ve indirim duyurularını yeni yıl öncesinde bu tebliğdeki yükümlülüklere göre bir kez daha gözden geçirmelerini öneririm; cezaların büyüklüğü tek seferlik bir ihmali bile maliyetli hale getirebiliyor.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "30 Kasım-4 Aralık 2026 (sonuç 10 Aralık 2026'da duyuruldu)",
+    eklendiTarihi: "2026-12-29",
+    baslik:
+      "Türkiye-Kanada Serbest Ticaret Anlaşması müzakerelerinin ilk turu tamamlandı",
+    ozet:
+      "Ticaret Bakanlığı'nın 10 Aralık 2026'da duyurduğu bilgiye göre, Türkiye ile Kanada arasındaki Serbest Ticaret Anlaşması müzakerelerinin ilk turu 30 Kasım-4 Aralık 2026 tarihleri arasında Ankara'da gerçekleştirildi. Görüşmelerde mal ticaretinde karşılıklı pazara erişim, sağlık ve bitki sağlığı önlemleri, finansal hizmetler, iş insanlarının dolaşımı ile ticari uyuşmazlıkların çözümü başlıkları ele alındı; iki ülke arasındaki ticaret hacmi 2025'te 2,8 milyar dolar olarak kaydedildi ve taraflar müzakerelere 2027'de devam edecek.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/12/11/turkiye-kanada-serbest-ticaret-gorusmelerinde-ilk-tur-tamamlandi/",
+    konu: "Yurt Dışı Şirket Kuruluşu ve Uluslararası İş Geliştirme",
+    expertNote:
+      "Koray'ın notu: Anlaşma henüz imzalanmadı, müzakere süreci yeni başlıyor; bu nedenle Kanada pazarına yönelik planları şimdiden bu anlaşmaya dayandırmak erken olur. Yine de Kanada'ya ihracat veya yatırım düşünen işletmelerin süreci yakından takip etmelerini ve mevcut durumdaki gümrük/pazara giriş koşullarını bu arada netleştirmelerini öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
