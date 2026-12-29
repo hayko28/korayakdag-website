@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "kosgeb-yesil-sanayi-destek-programi-sanayide-temiz-dongusel-ekonomi-cagrisi-2026",
+    title: "Ön Başvurunuz Kabul Edildiyse Şimdi Ne Yapmalısınız? KOSGEB Yeşil Sanayi Destek Programında Proje Başvurusu Rehberi",
+    excerpt: "KOSGEB, Dünya Bankası destekli Türkiye Yeşil Sanayi Projesi kapsamında imalat KOBİ'lerine yönelik Sanayide Temiz ve Döngüsel Ekonomi Teklif Çağrısı'nı (2026-01) açtı. Ön başvurusu kabul edilen işletmeler 31 Ocak 2027'ye kadar proje başvurusu yapabiliyor. Proje başına 7 milyon TL'ye kadar, %70 oranında geri ödemeli destek, kapsam, şartlar, başvuru takvimi ve TÜBİTAK 1832 çağrısıyla karıştırılmaması gereken noktalarla resmî kaynaklara dayanan güncel rehber.",
+    category: "KOSGEB • YEŞİL SANAYİ DESTEK PROGRAMI • 2026/2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1786913507799-0ddbb3e7dbb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "ttk-376-kur-farki-zarari-sermaye-kaybi-kolayligi-2028",
     title: "Döviz Borcunuz Şirketinizi Sermaye Kaybına mı Soktu? TTK 376 Kur Farkı Kolaylığı 1 Ocak 2028'e Uzatıldı",
     excerpt: "10 Ekim 2026 tarihli ve 33396 sayılı Resmî Gazete'de yayımlanan tebliğle, Türk Ticaret Kanunu'nun 376. maddesi kapsamındaki sermaye kaybı ve borca batıklık hesaplamasında yabancı para kur farkı zararlarını hariç tutma kolaylığı bir yıl daha uzatılarak 1 Ocak 2028'e taşındı. Kapsam, şartlar, 2026 yıl sonu bilançosunda yapılması gerekenler ve sık karıştırılan noktalarla güncel rehber.",
