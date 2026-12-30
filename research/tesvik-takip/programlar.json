@@ -1,5 +1,5 @@
 {
-  "sonGuncelleme": "2026-12-29",
+  "sonGuncelleme": "2026-12-30",
   "programlar": [
     {
       "id": "tkdk-ipard-iii-m7-302-13-cagri",
@@ -400,8 +400,8 @@
       "kaynakUrl": "https://www.yatirimadestek.gov.tr/gelismis-arama?status=1",
       "ilkTespitTarihi": "2026-08-26",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": null,
+      "ucGunKalaBildirildi": true,
+      "sonBildirilenTarih": "2026-12-30",
       "not": "T.C. Cumhurbaşkanlığı Yatırım Ofisi'nin resmi \"Devlet Destekleri ve Teşvikler\" portalında (yatirimadestek.gov.tr) aktif olarak listelenen bir standart destek/teşvik uygulamasıdır. Seracılık/örtüaltı yatırımları dahil tarımsal yatırım ve işletme sermayesi ihtiyaçları için düşük faizli kredi imkanı sağlıyor."
     },
     {
@@ -439,8 +439,8 @@
       "kaynakUrl": "https://www.yatirimadestek.gov.tr/gelismis-arama?status=1",
       "ilkTespitTarihi": "2026-08-26",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": null,
+      "ucGunKalaBildirildi": true,
+      "sonBildirilenTarih": "2026-12-30",
       "not": "T.C. Cumhurbaşkanlığı Yatırım Ofisi'nin resmi \"Devlet Destekleri ve Teşvikler\" portalında (yatirimadestek.gov.tr) aktif olarak listelenen bir standart destek/teşvik uygulamasıdır."
     },
     {
@@ -2129,8 +2129,8 @@
       "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9414/yapay-zek-kredi-programi",
       "ilkTespitTarihi": "2026-08-28",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": null,
+      "ucGunKalaBildirildi": true,
+      "sonBildirilenTarih": "2026-12-30",
       "not": "DÜZELTME (2026-09-17): kurum yanlışlıkla TÜBİTAK olarak kaydedilmişti, doğrusu KOSGEB'dir. Teknogirişim Rozeti sahibi teknoloji girişimlerine GO Dijital Cüzdan üzerinden yapay zeka altyapı/araç hizmetleri (GPU/CPU/RAM, veri depolama, AI platformları) için 500 bin - 5 milyon TL arası faizsiz/komisyonsuz kredi; 12 ay ödemesiz dönem sonrası 12 eşit taksit. Başvurular 9 Temmuz - 31 Aralık 2026 arası kosgeb.gov.tr SGB üzerinden alınıyor. Not: TÜBİTAK'ın ayrı bir programı olan 1711 Yapay Zeka Ekosistem Çağrısı ayrı kayıt olarak eklendi (tubitak-1711-yapay-zeka-ekosistem-2026)."
     },
     {
@@ -2272,8 +2272,8 @@
       "kaynakUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi",
       "ilkTespitTarihi": "2026-11-30",
       "yeniIlanBildirildi": true,
-      "ucGunKalaBildirildi": false,
-      "sonBildirilenTarih": "2026-12-31",
+      "ucGunKalaBildirildi": true,
+      "sonBildirilenTarih": "2026-12-30",
       "not": "RESMÎ DOĞRULAMA (2026-11-30, kosgeb.gov.tr/detay/9505): başvurular 7 Aralık 2026'da başladı (sayfa güncellemesi 1 Aralık 2026), son tarih 31 Aralık 2026. Mikro 500 bin TL, küçük 1 milyon TL işletme sermayesi kredisi; vade 24 ay, 6 ay ödemesiz; faiz/kâr payını KOSGEB karşılar; harcama belgesi aranmaz. Sözleşmeli bankalar: DenizBank, Yapı Kredi, Ziraat, Halkbank, Ziraat Katılım. Resmî makamların hasar tespitine göre değerlendirilir; belgeleri KOSGEB bankalara iletir. Ayrı uygulama esasları dokümanı sayfada yok."
     },
     {
