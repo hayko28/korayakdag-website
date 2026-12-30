@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "iklim-kanunu-idari-para-cezalari-2027-emisyon-raporu",
+    title: "Emisyon Raporunuzu Zamanında Vermezseniz Ne Olur? İklim Kanunu'nda 2027 İdari Para Cezaları Açıklandı",
+    excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, 7552 sayılı İklim Kanunu'nun 14. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Doğrulanmış emisyon raporunu süresinde sunmamanın cezası 802.069 TL'ye, emisyon izni olmadan faaliyet gösterenler için ceza 16 milyon TL'ye kadar yükseldi. Emisyon Ticaret Sistemi'ne (ETS) kimlerin dahil olduğu, pilot dönem indirimleri ve 2027 takvimiyle resmî kaynaklara dayanan güncel rehber.",
+    category: "SÜRDÜRÜLEBİLİRLİK • İKLİM KANUNU İDARİ PARA CEZALARI • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1757266706012-9dcf5e1626c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "kosgeb-yesil-sanayi-destek-programi-sanayide-temiz-dongusel-ekonomi-cagrisi-2026",
     title: "Ön Başvurunuz Kabul Edildiyse Şimdi Ne Yapmalısınız? KOSGEB Yeşil Sanayi Destek Programında Proje Başvurusu Rehberi",
     excerpt: "KOSGEB, Dünya Bankası destekli Türkiye Yeşil Sanayi Projesi kapsamında imalat KOBİ'lerine yönelik Sanayide Temiz ve Döngüsel Ekonomi Teklif Çağrısı'nı (2026-01) açtı. Ön başvurusu kabul edilen işletmeler 31 Ocak 2027'ye kadar proje başvurusu yapabiliyor. Proje başına 7 milyon TL'ye kadar, %70 oranında geri ödemeli destek, kapsam, şartlar, başvuru takvimi ve TÜBİTAK 1832 çağrısıyla karıştırılmaması gereken noktalarla resmî kaynaklara dayanan güncel rehber.",
