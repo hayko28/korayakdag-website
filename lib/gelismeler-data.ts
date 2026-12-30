@@ -3900,6 +3900,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Anlaşma henüz imzalanmadı, müzakere süreci yeni başlıyor; bu nedenle Kanada pazarına yönelik planları şimdiden bu anlaşmaya dayandırmak erken olur. Yine de Kanada'ya ihracat veya yatırım düşünen işletmelerin süreci yakından takip etmelerini ve mevcut durumdaki gümrük/pazara giriş koşullarını bu arada netleştirmelerini öneririm.",
   },
+  {
+    kurum: "TÜBİTAK",
+    tarih: "21 Aralık 2026",
+    eklendiTarihi: "2026-12-30",
+    baslik:
+      "TÜBİTAK, KOBİ'ler için uluslararası Ar-Ge iş birliği çağrısı IRA-SME'nin 39. dönemini açtı",
+    ozet:
+      "TÜBİTAK'ın 21 Aralık 2026'da duyurduğu bilgiye göre, KOBİ'lerin yurt dışındaki KOBİ'lerle birlikte yürüteceği uluslararası Ar-Ge ve yenilik projelerini destekleyen IRA-SME ağının 39. çağrısı başvuruya açıldı; bu dönemde Almanya, Belçika (Flaman ve Valon bölgeleri), Brezilya ve Lüksemburg'daki KOBİ'lerle ortaklık kurulabiliyor. Türk KOBİ'ler kabul edilen bütçe üzerinden yüzde 75 oranında, proje başına 325 bin avro karşılığı TL'ye kadar hibe desteği alabiliyor; uluslararası başvuru 31 Mart 2027'ye, ulusal başvuru ise 7 Nisan 2027'ye kadar açık.",
+    kaynakUrl:
+      "https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Bu çağrının farkı, projenin yalnızca yurt içi değil en az iki ülkeden KOBİ ortaklığı gerektirmesi; yani hem Ar-Ge desteği hem de yurt dışı iş geliştirme fırsatı aynı başvuruda birleşiyor. Almanya, Belçika, Brezilya veya Lüksemburg'da potansiyel iş ortağı olan üretici veya teknoloji KOBİ'lerine, başvuru takvimi uzun görünse de ortaklık görüşmelerini şimdiden başlatmalarını öneririm.",
+  },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "12 Kasım 2026",
+    eklendiTarihi: "2026-12-30",
+    baslik:
+      "Reklam Kurulu 375. toplantısında 119 dosyaya durdurma cezası verdi, indirimli satış reklamları öne çıktı",
+    ozet:
+      "Ticaret Bakanlığı Reklam Kurulu'nun 12 Kasım 2026'daki 375. toplantısında görüşülen 141 dosyadan 119'unda reklamın durdurulmasına ve toplam 35,9 milyon TL idari para cezasına karar verildi; 22 dosyada ise mevzuata aykırılık bulunmadı. Toplantıda öne çıkan ihlal türlerinden biri indirimli satış duyuruları oldu; bir firmaya bu kapsamda 5 milyon TL ceza uygulanıp reklamları durduruldu.",
+    kaynakUrl:
+      "https://www.dha.com.tr/gundem/reklam-kurulundan-mevzuata-aykiri-reklamlara-35-9-milyon-lira-ceza-2983180",
+    konu: "Pazarlama ve Satış Geliştirme",
+    expertNote:
+      "Koray'ın notu: Dosyaların büyük kısmının indirim ve kampanya duyurularından çıkması, referans fiyat ve indirim oranı gösterimindeki küçük ayrıntıların kurul nezdinde hâlâ en sık ceza konusu olduğunu gösteriyor. Kampanya dönemlerinde reklam metnini yayınlamadan önce bu yönetmelik kapsamındaki şartlarla bir kez daha karşılaştırmalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
