@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "supheli-alacak-karsiliginda-zamanlama-hatasi",
+    title:
+      "Şüpheli Alacak Karşılığında Zamanlama Hatası: Dava Yıl Bitmeden Açılmalı",
+    excerpt:
+      "Vergi Usul Kanunu'na göre şüpheli alacak karşılığı ayırabilmek için alacağın, karşılığın ayrılacağı yılın sonuna kadar dava ya da icra safhasına geçmiş olması gerekiyor. Telefonla hatırlatma, ihtarname ya da sözlü söz bu şartı karşılamıyor; 31 Aralık'ı bekleyip ocak ayında icra takibi başlatan bir şirket, aynı alacağın karşılığını ancak bir sonraki yılın kazancından düşebiliyor.",
+    tag: "Hukuk ve Vergi",
+    date: "30 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "finansman-gider-kisitlamasinda-grup-ici-borc-riski",
     title:
       "Finansman Gider Kısıtlamasında Yıl Sonu Sürprizi: Sorun Çoğu Zaman Banka Kredisinde Değil",
