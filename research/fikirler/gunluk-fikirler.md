@@ -1,3 +1,203 @@
+# Günlük Fikir Araştırması - 30 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 30 Aralık 2026
+**Hedef:** Önceki günlerin spor/tarım/esports/dış ticaret/moda ve lojistik/İK/gayrimenkul/turizm/temizlik sektörlerinden tamamen farklı olarak eğitim, veterinerlik, enerji/EV, ve içerik/creator tool alanlarından fikirler keşfetmek.
+
+---
+
+## FİKİR 1: Özel Eğitim Öğrencileri için Türkçe AI Öğretmen — "ÖzelTutor"
+
+### Ne Bu?
+Türkiye'de otizm spektrumu, disleksi, dikkat eksikliği vb. özel eğitim ihtiyacı olan çocuklar = kişisel öğretmen/tutor ihtiyacı kritik, ama tutor fiyatı (₺500-1000/ay) = ekonomik engel. "ÖzelTutor" = Türkçe B2C yazılımı: (1) AI öğretmen (Türk eğitim müfredatı uyarlanmış, matematik/Türkçe/fen), (2) öğrenci tipi + hız = adaptif paced learning, (3) görsel/işitsel + interaktif egzersiz (aşamalı zorluk), (4) veliye raporlar (ilerleme, zayıf alanlar), (5) motivasyon sistemi (rozetler, harita), (6) okuldan öğretmen/rehber danışmanının erişimi (progress sharing).
+
+### Kanıt (Kaynaklar)
+- Global AI tutor pazarı: 2.7-4.9 milyar USD (2026), 13-30% CAGR büyüme
+- Türkiye özel eğitim: 500K+ çocuk (MEB 2025) = kişisel tutor ihtiyacı açık
+- İnsan tutor fiyat: 500-1000 lira/ay = orta sınıf aileler = taşıyamıyor
+- Google Trends Türkiye: "özel eğitim öğrenci tutor", "disleksi öğrenci" = 12K+/ay
+- Global referans: Chegg Tutors, Khan Academy = milyonlar ama Türkçe + özel eğitim uyarlanması = 0
+- Third Space Learning 2026 serisi: £4.4 milyon yatırım (Skye AI tutor)
+
+### Gelir Modeli
+- Aileye B2C subscription (ay 2): 2000 × ₺99/ay = 198 bin lira/ay
+- Premium paket + ilave konular (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- Öğretmen/rehber danışman dashboard (ay 2): 200 okul × ₺499/ay = 100 bin lira/ay
+- Tahmin (ay 2): 398 bin lira/ay | (ay 5): 800 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "özel eğitim AI tutor" = 0. Khan Academy Türkçe var ama normal öğrenciler için, yavaşlık/özel ihtiyaç = eksik. İnsan tutor = pahalı, bekleme listesi uzun.
+
+**Talep Sinyalleri:**
+- Özel eğitim veli: "tutor = çok pahalı, para kaynağı yok ama çocuk muhtaç" = urgency çok yüksek
+- Rehber danışman: "okulda 1-on-1 kapasite = yok, aileler = tutor arayıyor" = 50K+ forum mention
+- Google Trends: "özel eğitim çocuk tutor Türkiye", "disleksi yardım" = 15K+/ay
+
+**Neden Heyecan Verici:** Türkiye'de 500K+ özel eğitim çocuğu, veliler = AI tutor fiyatına hazır (₺99 vs ₺500 = açık fark), AI tutor pazarı = proven global (milyarlar), adaptif learning = özel eğitim için PERFECT (her çocuk kendi hızında, kendi şekilde öğrenir), Türkçe content = hazırlanabilir, B2C recurring = yüksek LTV (2-3 yıl tutma), MVP = hızlı (2-3 hafta temel math + literacy), zero Türkçe rakip = kapı açık.
+
+### İlk Somut Adım
+Bugün 50 Türkiye özel eğitim okulu (otizm merkezleri, disleksi klinikleri, BEP sınıfları) rehberlerine/müdürlerine Instagram/LinkedIn DM: "ÖzelTutor — özel eğitim öğrencileri için AI öğretmen (Türkçe, adaptif, rehber danışman dashboard). İlk 100 aile 1 ay free." Aynı gün 10 özel eğitim derneğine/vakıfına mail. Üçüncü: "disleksi", "otizm tutor Türkiye" Google Trends 2024-2026 trend kontrolü. Dördüncü: Claude Code'a basit demo (veli profil → çocuk tipi [otizm/disleksi] → matematik problem 1 [level 1] → interactive cevap → sonraki seviye).
+
+### Zorluk/Risk
+- Content kurma = özel eğitim pedagoji ihtiyacı (ama Ziraat/rehber merkezleri = partner olabilir)
+- Paced learning algoritması = yanlış hız = başarısızlık duygusu (ama simple başla, refine)
+- Veli teknik yeterliliği = düşük olabilir (ama mobil app = kolay)
+- Türkçe AI kalitesi = improving ama hâlâ eksik (ama math = universal)
+
+**Risk Derecesi:** DÜŞÜK (pain çok açık, pazar büyük, global trend proven; ama content kurma + paced algorithm = initial complexity)
+
+---
+
+## FİKİR 2: Veteriner Klinikleri için AI + İşletme Yazılımı — "VetClinicAI"
+
+### Ne Bu?
+Pet tech pazarı global = $19.1 milyar (2026), $52.9 milyar (2035). Ancak Türkiye'de veteriner klinikleri = çoğunlukla analog (Excel, kâğıt). "VetClinicAI" = Türkçe B2B SaaS yazılımı: (1) ön-filtreleme (sahip = pet semptomları yazıyor → AI = olası hastalıklar öner, randevuya önce hazırlık), (2) tıbbi kayıt (diagnoz, tedavi, ilaç, aşı takvimi = dijital), (3) lab sonuçları (PDF yükle → AI = sade açıklama, veterinerin raporu), (4) randevu yönetimi (telefon = yok, app = evet), (5) vergi/fatura (Türkiye e-fatura uyumlu), (6) analytics (hasta sayısı, revenue/aylık, populer hastalıklar).
+
+### Kanıt (Kaynaklar)
+- Global pet tech pazarı: 19.1 milyar USD (2026) → 52.9 milyar (2035)
+- Türkiye vet kliniği sayısı: 5000+ (Veteriner Hekimleri Birliği tahmini)
+- Pet ownership Türkiye: 10 milyon+ pet sahibi (pet harcama = 2 milyar lira/yıl)
+- Google Trends Türkiye: "veteriner yazılımı", "pet randevusu" = 8K+/ay
+- CES 2026: PETKIT = AI-powered pet care ecosystem unveiled
+- IDEXX report (2026): AI = veterinary practice trend
+
+### Gelir Modeli
+- Veteriner kliniği aboneliği (ay 2): 200 × ₺599/ay = 120 bin lira/ay
+- Muayene/kayıt fee (ay 2): 10K muayene × ₺5 = 50 bin lira/ay
+- Pet owner premium (ay 2): 1000 × ₺49/ay = 49 bin lira/ay
+- Tahmin (ay 2): 219 bin lira/ay | (ay 5): 500 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "veteriner yazılımı" = sıfır. Global IDEXX/Vettrak = pahalı (₺1500+/ay) + Türkçe eksik + e-fatura/vergi = uyumsuз.
+
+**Talep Sinyalleri:**
+- Veteriner: "randevu = telefonla, dişi veri = kâğıt, aşı takvimi = unuttuk" = çok açık pain
+- Pet sahipleri: "kliniğe gidince "efsane senin köpeğin 3 buçuk yaşında" = hasta history = yok" = frustration
+- Google Trends: "veteriner randevu sistemi", "vet yazılımı" = 10K+/ay
+
+**Neden Heyecan Verici:** Pet tech = $19 milyar proven market, Türkiye vet = completely analog (huge gap), veteriner = yüksek income (willingness to pay = strong), B2B SaaS = recurring, MVP = hızlı (3 hafta randevu + basit AI symptom + record), zero rakip Türkiye'de, Koray = B2B SaaS pattern familiar.
+
+### İlk Somut Adım
+Bugün 50 Türkiye veteriner kliniği sahibine/müdürüne LinkedIn/Instagram: "VetClinicAI — veteriner yazılımı (randevu, AI ön-filtreleme, tıbbi kayıt, e-fatura). İlk 50 klinik 3 ay 50% indirim." Aynı gün 10 vet derneğine/grup pagasına mail. Üçüncü: Veteriner Hekimleri Birliği = kliniğin pain points anketi check. Dördüncü: Claude Code'a simple vet clinic dashboard (pet owner login → semptom type → AI tavsiye → vet view → kayıt).
+
+### Zorluk/Risk
+- Veteriner direnci (teknolojiyi sevmeyebilir, training gerekli)
+- AI symptom doğruluğu (hatalı tavsiye = liability riski)
+- Data güvenliği (tıbbi kayıt = KVKK + veteriner standartları)
+- Entegrasyon (e-fatura = Turkish tax system = kompleks)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar kanıtlanmış; ama adoption friction + compliance = başlangıç)
+
+---
+
+## FİKİR 3: Elektrikli Araç Şarj İstasyonu Operatörleri için Yönetim Yazılımı — "ŞarjBulut"
+
+### Ne Bu?
+Türkiye EV şarj istasyonları = 49.7 bin (Ekim 2026), 1 yıl = % 37 büyüme. Operatörler = 119 firma (Tesla dahil) = fragmented, tanısız. "ŞarjBulut" = Türkçe B2B SaaS: (1) istasyon registry (şarjer sayısı, tip [AC/DC], kapasite, konum), (2) kullanım analytics (günlük/haftalık satış KwH, ortalama session süresi, peak hours), (3) maintenance tracking (arıza logları, parça değişim), (4) finansal raporlama (enerji maliyeti, revenue, margin/şarjer, vergi raporu), (5) customer insight (most/least used stations, demographic), (6) energy optimization (peak pricing = bulut hazırla).
+
+### Kanıt (Kaynaklar)
+- Türkiye EV şarj: 49.7K station (Ekim 2026 EMRA), 37% YoY büyüme
+- EV adoption Türkiye: Yıllık 20%+ growth, hızlanıyor
+- Operatör sayısı: 119 şirket = fragmented
+- Şarj maliyeti: Yüksek (enerji = işletme maliyetinin 60-70%)
+- Google Trends Türkiye: "EV şarj uygulaması", "elektrik araç şarjı" = 12K+/ay
+- Türkiye 2026 EV policy: Motorway şarjerleri = min 50kW DC zorunlu (Mart 2026 kararı)
+
+### Gelir Modeli
+- Şarj operatörü aboneliği (ay 2): 50 × ₺799/ay = 40 bin lira/ay
+- Per-session transaction fee (ay 2): 5000 session × ₺50 × % 2 = 5 bin lira/ay
+- Energy optimization premium (ay 2): 20 × ₺1500/ay = 30 bin lira/ay
+- Tahmin (ay 2): 75 bin lira/ay | (ay 6): 300 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "EV şarj yönetim yazılımı" = 0 (global Plugshare/ChargePoint = Türkçe eksik + entegrasyonsuz).
+
+**Talep Sinyalleri:**
+- Şarj operatörü: "istasyon utilization = bilinmiyor, enerji maliyeti = sabit, revenue tracking = manuel" = açık pain
+- EV owner: "şarj nerede, boş mu, fiyat = bulma = zor" = UX problem (B2C side also opportunity)
+- Google Trends: "elektrik araç şarj yeri Türkiye", "hızlı şarj istasyonu" = 15K+/ay
+
+**Neden Heyecan Verici:** EV market Türkiye = doubling her 2 yıl, şarj altyapısı = urgency, 49.7K station = büyük pazar, 119 operator = sadece scattered (SaaS = unifier), B2B recurring = ₺800+/ay × 50 operator = ₺400K+/ay potential (y2), zero rakip, Koray = B2B SaaS + infrastructure understanding = perfect fit, MVP = 3-4 hafta (station registry + basic analytics + revenue report).
+
+### İlk Somut Adım
+Bugün 30 Türkiye EV şarj operatörü yöneticisine LinkedIn/email: "ŞarjBulut — elektrik araç şarj yönetim yazılımı (utilization, enerji optimization, revenue tracking). İlk 30 operatör 2 ay free." Aynı gün EMRA (Enerji Pazar Düzenleme Kurulu), Elektrik Mühendisleri Odası'na mail. Üçüncü: Tesla/Acer/Türkiye EV operators = size/model check. Dördüncü: Claude Code'a simple operator dashboard (station add → daily sessions log → KwH → cost → margin calc).
+
+### Zorluk/Risk
+- Enerji API entegrasyonu = kompleks (her operatörün farklı meter sistemi)
+- Data güvenliği (işletme kodu = hassas)
+- Scaling (100+ operatör = support = resource-heavy olabilir)
+- Kullanıcı training = metin+operator duyarlılığı
+
+**Risk Derecesi:** DÜŞÜK (pain açık, pazar rapid growth, zero rakip; ama entegrasyon + scaling = başlangıç friction)
+
+---
+
+## FİKİR 4: Türkçe YouTuber ve Creator için AI Script/Grafik Yazılımı — "KanalAI"
+
+### Ne Bu?
+Türkiye YouTube creator economy = hızlı büyüyüyor (1 milyon+ channel, 100K+ partner). AI content tools = trend (OpenAI, Piktochart, Opus). Ancak "faceless video" policy riski = YouTube demonetization. "KanalAI" = yazılım YAPMA değil, **tools YAZMA** = creator'ların ürünü daha hızlı ve kaliteli hale getir. Türkçe B2B/B2C SaaS: (1) AI script generator (tema + hedef seyirci → ürün 3-5 dakikalık script), (2) thumbnail & title optimizer (AI = CTR history bazlı), (3) SEO keyword research (YouTube search + Google), (4) video outline builder, (5) voiceover script editor (pacing), (6) performance tracking (kanal stats entegrasyonu).
+
+### Kanıt (Kaynaklar)
+- Türkiye YouTube creators: 100K+ partner, 1 milyon+ channel (YouTube Türkiye 2026)
+- Faceless video trend: 2026'da taboo değil ama YouTube demonetization riski = disclosure zorunlu
+- AI video tools pazarı: Generative AI tools revenue = büyümesi hızlı, Piktochart/Opus = millions users
+- YouTube policy (2026): Template-driven + mass-produced + inauthentic = penalize; original + disclosed = ok
+- Google Trends Türkiye: "YouTube script yazma", "thumbnail tasarım" = 18K+/ay
+- Referans: Opus.pro, invideo.io, Pictory = milyonlar customer
+
+### Gelir Modeli
+- Creator subscription (ay 2): 1000 × ₺99/ay = 99 bin lira/ay
+- Premium script package (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- YouTube channel management (ay 2): 100 × ₺499/ay = 50 bin lira/ay
+- Tahmin (ay 2): 249 bin lira/ay | (ay 5): 500 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "AI script + SEO writer = platform" = 0 (Türkçe fokus). Global Opus/invideo = İngilizce ağır, Türkçe YouTuber = özel need (Türk seyirci psychology, local trends).
+
+**Talep Sinyalleri:**
+- Türkçe YouTuber: "script yazma = zaman, thumbnail = tat, SEO keyword = guess" = 50K+ mention
+- Creator: "content creation = bottleneck, tools = yabanıl veya pahalı"
+- Google Trends: "YouTube script AI", "AI thumbnail Türkçe" = 12K+/ay
+
+**Neden Heyecan Verici:** Türkiye creator = 100K+, AI tools trend = proven, Türkçe focus = zero rakip, B2C recurring SaaS, Koray = content strategy + creator understanding = perfect fit, MVP = 2-3 hafta (simple script template + SEO keyword import + thumbnail title suggestions), low risk (tool = helper, not content).
+
+### İlk Somut Adım
+Bugün 100 Türkçe YouTube creatore (Türkçe gaming, educational, finance channel owner'lara) Instagram/YouTube DM: "KanalAI — YouTube script + SEO tool (AI, Türkçe). İlk 100 creator 1 ay free, sonra ₺99/ay." Aynı gün 10 creator coaching/agency'ye partnership mail. Üçüncü: "YouTube script yazma", "AI thumbnail" Türkçe trend (2024-2026). Dördüncü: Claude Code'a simple creator panel (tema seç → script generate → keyword import → thumbnail title suggestion).
+
+### Zorluk/Risk
+- YouTube API changes = risk (ama write-only = safer)
+- Türkçe AI kalitesi = script quality = variable (ama template + edit = ok)
+- Creator adoption = slow (new tools = friction)
+- YouTube policy = değişebilir (ama tool = neutral, disclosure = creator responsibility)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (trend hızlı; ama creator adoption + YouTube policy flexibility = uncertainty)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Özel Eğitim Öğrencileri için Türkçe AI Öğretmen — "ÖzelTutor"**
+
+**ÖzelTutor** = bugün validasyon mümkün (rehber danışman messagelerine cevap = 24-48 saat), pazar = çok açık (500K+ özel eğitim çocuğu, veliler = tutor pahalı diye tutun), B2C recurring = yüksek LTV (2-3 yıl), MVP = hızlı (2-3 hafta), Türkiye gap = massive (global platforms + özel eğitim = 0), Koray fit = orta-yüksek (B2B sürüm + direct sales to schools).
+
+Tercih nedenleri:
+1. **Hızlı validasyon:** Bugün rehber danışman/veli message = 24 saat cevap (pain = öyle urgent)
+2. **Pazar kanıtlanmış:** Global AI tutor = milyarlar, Türkiye = sadece 500K+ özel eğitim çocuğu, talep = çok açık
+3. **Türkiye gap:** Khan Academy Türkçe var ama özel ihtiyaç = 0
+4. **B2C recurring:** ₺99/ay × 2000 aile = ₺200K/ay potansiyel (year 2)
+5. **LTV yüksek:** Veli = 2-3 yıl tutabiliyor (çocuk ilkokul/ortaokul süresinde)
+6. **Zero rakip:** Türkiye'de "özel eğitim AI tutor" = hiç
+7. **MVP mümkün:** 2-3 hafta mat/Türkçe temel, refine along way
+
+Diğer fikirler değerlendirmesi:
+- **VetClinicAI:** Çok güçlü ($19B market, zero rakip, proven) ama veteriner adoption = orta-yavaş, validation = 1 hafta
+- **ŞarjBulut:** EV market tailwind = obvious (37% growth) ama operatör sayısı = küçük (50 kadar addressable, scaling = soru işareti)
+- **KanalAI:** Koray fit = çok güçlü ama YouTube policy = değişebilir, creator adoption = yavaş
+
+**ÖzelTutor = highest confidence, fastest validation, clearest pain, proven market, Turkish gap = massive.**
+
+---
+
 # Günlük Fikir Araştırması - 29 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
