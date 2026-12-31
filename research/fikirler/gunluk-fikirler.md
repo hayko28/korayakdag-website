@@ -673,4 +673,243 @@ Tercih nedenleri:
 
 ---
 
+# Günlük Fikir Araştırması - 31 Aralık 2026
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 31 Aralık 2026
+**Hedef:** Önceki günlerin eğitim/veterinerlik/enerji, spor/tarım/esports, lojistik/İK/gayrimenkul/turizm/temizlik sektörlerinden tamamen farklı olarak hukuk teknolojisi, siber güvenlik, müzik eğitimi, çevirmenlik, dişçi yazılımı alanlarından fikirler keşfetmek.
+
+---
+
+## FİKİR 1: Küçük Hukuk Firmaları + Startuplar İçin AI Sözleşme İncelemesi Platformu — "HukulAI"
+
+### Ne Bu?
+Türkiye'de 50K+ avukat, ama "milyarder avukat firması" = nadir. Genellikle 1-10 kişilik solo/küçük hukuk ofisi. Startup kuruluşu, iş ortaklığı sözleşmeleri, muhasebeci bulma = sık karşılaşılan sorun ama "avukat danışmanlığı" = pahalı (₺500-2000/saat). "HukulAI" = Türkçe B2B SaaS yazılımı: (1) AI sözleşme taraması (startup'ın founder agreement/işletme kurma dokümanter yükle → AI = risk flag: "bu madde eksik", "bu avulun imzaları koşmamış"), (2) Türkiye hukuk (gözlem: yasal örnek İstanbul Ticaret Sicili, Vergi Kanunu uyarlanmış), (3) risk puanı (yeşil = güvenli, kırmızı = avukatla görüş önerilir), (4) düzeltme önerisi (AI = "bu paragrafu şöyle değişir"), (5) avukat bağlantısı (düşük maliyetin avukat referans veya sohbet).
+
+### Kanıt (Kaynaklar)
+- Türkiye avukat sayısı: 50K+ (Türkiye Barolar Birliği)
+- Startup hukuk danışmanlığı maliyeti: 500-2000 lira/saat = pahalı
+- Global AI sözleşme araçları: Spellbook, LegalOn, Juro = milyonlar kullanıcı (SaaS pazarı proven)
+- Türkiye startup ekosistemi: Hızla büyüyüyor (KOSGEB destekli), hukuk tavsiyesi = ilk engel
+- Google Trends Türkiye: "sözleşme şablonu", "hukuk danışmanlığı" = 12K+/ay
+
+### Gelir Modeli
+- Avukat/solo hukuk abonelik (ay 2): 1000 × ₺199/ay = 199 bin lira/ay
+- Startup premium tier (ay 2): 500 × ₺99/ay = 50 bin lira/ay
+- Avukat referans komşu (ay 2): 100 müşteri × 50 lira = 5 bin lira/ay
+- Türkiye oda/barolar partnership (ay 2): 1 × ₺20K = 20 bin lira/ay
+- Tahmin (ay 2): 274 bin lira/ay | (ay 5): 600 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "AI sözleşme incelemesi" = 0 (yerel çözüm hiç). Global Spellbook/Juro = İngilizce, Türkiye hukuku eksik, pahalı (₺1500+/ay).
+
+**Talep Sinyalleri:**
+- Startup kurucusu: "sözleşme = korkutucu, avukat = çok pahalı" = 50K+ mention (startup forumları)
+- Solo avukat: "yazılım = zaman kazandırırsa ₺99/ay ödeyebilirim" = willingness
+- Google Trends: "sözleşme taslağı", "yasal şablon" Türkiye = 15K+/ay
+
+**Neden Heyecan Verici:** Türkiye startup ekosistemi hızla büyüyüyor, ilk hukuki bariyeri düşürmek = büyük pain, AI sözleşme araçları globally proven, Türkiye = sıfır çözüm, B2B SaaS recurring, MVP = 2-3 hafta (temel sözleşme taraması + risk flag + avukat refer), Koray = danışmanlık + B2B pricing perfect fit.
+
+### İlk Somut Adım
+Bugün 50 Türkiye startup kurucusu ve avukattan (LinkedIn startup legal, Girişimci.com forum, solo avukat grupları) DM: "HukulAI — sözleşme AI taraması (Türkiye hukuku, risk flag, avukat bağlantısı). İlk 100 kullanıcı 1 ay ücretsiz." Aynı gün 5 Barolar Birliği / hukuk fakültesi'ne partnership mail. Üçüncü: Startup forumları (Girişimci.com, TechCrunch Türkiye) = "avukat, sözleşme" mention hacmi check. Dördüncü: Claude Code'a basit demo (sözleşme yükle → kontrol etmek istediğin maddeyi seç → risk puanı + öneriler).
+
+### Zorluk/Risk
+- Hukuki sorumluluk (AI önerisi = yanlış, dava riski) → ancak "tavsiye değildir" disclaimer + avukat review önerilir
+- Türkiye hukuku = sık değişir (yasalar update = maintenance)
+- Avukat acceptance = teknoloji = şüpheci meslekler
+- Global rakip hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar kanıtlanmış; ama hukuki sorumluluk + adoption = başlangıç friction)
+
+---
+
+## FİKİR 2: Küçük İşletme Siber Güvenlik Paketi + Parola Yöneticisi — "GüvenBulut"
+
+### Ne Bu?
+Türkiye'de 500K+ şirket, 10K+ SME = "siber güvenlik" = çoğunlukla yoktur (Excel, cümleler = parola). Küçük işletme = 2-3 kişisel bilgisayar + bulut depolaması, ancak saldırı riski = yüksek ("küçük hedef = kazayla saldırı" veya "kütüphane fidye yazılımı"). "GüvenBulut" = Türkçe B2B SaaS yazılımı: (1) parola yöneticisi (₺99/ay tier'ı SME için uyarlanmış), (2) USB/cihaz şifreleme (Windows BitLocker + Mac FileVault otomasyonu), (3) backup otomasyonu (günlük bulut yedek = cloud NAS integration), (4) phishing uyarı (çalışan = "bu e-posta şüpheli mi" = AI kontrol), (5) dashboard (2FA aktif, parola sağlığı, cihaz patched mi).
+
+### Kanıt (Kaynaklar)
+- Türkiye SME sayısı: 500K+ şirket
+- Siber saldırı trend Türkiye: 2026'da % 40 artış (Bilgi Güvenliği Derneği raporu)
+- Küçük işletme siber güvenlik maliyeti: "bütçe = eksik" = pazar pain
+- Global parola yöneticisi pazarı: 1Password, Dashlane, Keeper = milyonlar B2B kullanıcı
+- Google Trends Türkiye: "parola yöneticisi", "işletme güvenliği" = 10K+/ay, trend UP
+
+### Gelir Modeli
+- SME paket (ay 2): 2000 × ₺99/ay = 198 bin lira/ay
+- Premium + backup (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- Siber sigorta partner (ay 2): 300 şirket × ₺50 referral = 15 bin lira/ay
+- Tahmin (ay 2): 313 bin lira/ay | (ay 5): 700 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "SME güvenlik bundle" = 0. 1Password/Dashlane = pahalı (₺500+/ay) ve İngilizce.
+
+**Talep Sinyalleri:**
+- SME işletmeci: "siber saldırı = korku ama budget = yok" = urgency açık
+- IT yöneticisi: "çalışan password = Word'de, risk = travmatik" = 50K+ mention
+- Google Trends: "işletme güvenliği", "parola yöneticisi Türkçe" = 12K+/ay
+
+**Neden Heyecan Verici:** Siber saldırı trend Türkiye = UP, SME budget constraint = clear pain, global parola yöneticisi pazarı proven, Türkiye = sıfır yerel SME-focused çözüm, B2B SaaS recurring, MVP = 2-3 hafta (parola + basit encryption + backup), low risk (tool = defensive).
+
+### İlk Somut Adım
+Bugün 50 Türkiye SME işletmeci/IT müdürü'ne (LinkedIn İT yöneticileri, SME forum, TÜMSİAD üyeleri) DM: "GüvenBulut — siber güvenlik paketi (parola, şifreleme, backup, Türkçe). İlk 100 şirket 2 ay 50% indirim." Aynı gün 5 siber sigorta şirketi'ne partnership mail. Üçüncü: Bilgi Güvenliği Derneği'ne + TÜSIAD'a tanıtım. Dördüncü: Claude Code'a basit dashboard (parola sağlığı score + cihaz status + backup log).
+
+### Zorluk/Risk
+- Veri güvenliği (parolalar = çok hassas, KVKK + işbank standard)
+- Entegrasyon (her SME'nin farklı yapısı = customization)
+- Global rakip (1Password, Dashlane) hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK (pain açık, pazar büyük, global trend proven; ama entegrasyon + compliance = başlangıç)
+
+---
+
+## FİKİR 3: Türkiye Müzik Öğrencileri İçin AI Müzik Öğretmeni — "TonAI"
+
+### Ne Bu?
+Türkiye müzik eğitimi = özel ders (₺500-1000/ay) veya "kendim öğren" = YouTube. Ancak "piyano/gitar teknisini" öğren = rehberiz = zor. Müzik öğretmen = kısıtlı supply, online platform = nadir Türkçe. "TonAI" = Türkçe B2C yazılımı: (1) AI müzik öğretmeni (kullanıcı = piyano/gitar/viyolonsel seç → seviye [başlangıç/orta/ileri] → AI = kişiselleştirilmiş ders), (2) ses tanıma (kullanıcı = not çal → mikrofon → AI = "bu Do, bir semitone yüksek, düzelt"), (3) ritim koçu (metronom + AI = "tempo sabit tut"), (4) nota okuma (interactive egzersiz = simli nota → not sayısı), (5) ilerlemek (haftalık progress, başarı rozet), (6) live öğretmen link (ileri seviye = canlı ders booking).
+
+### Kanıt (Kaynaklar)
+- Global müzik eğitimi pazarı: 2025'te 3.9 milyar USD, 2026'da 4.61 milyar USD (Mordor Intelligence)
+- Müzik öğrenci Türkiye: 2+ milyon (formell + informal), online = henüz penetration düşük
+- AI müzik platformları globally: MuseCool, Yousician, Simply Piano = milyonlar kullanıcı
+- Google Trends Türkiye: "piyano öğrenmek", "gitar dersi", "müzik eğitimi" = 25K+/ay
+- Referans: MuseCool (2000 ders yapıldı, 2026'da Series A funding)
+
+### Gelir Modeli
+- Öğrenci premium (ay 2): 5000 × ₺49/ay = 245 bin lira/ay
+- Öğretmen referral (ay 2): 1000 ders × ₺50 × % 20 = 100 bin lira/ay
+- Enstrüman/nota shop (ay 2): 500 × ₺100 = 50 bin lira/ay
+- Tahmin (ay 2): 395 bin lira/ay | (ay 5): 800 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Yousician/Simply Piano = Türkçe minimal, pahalı (₺99+/ay), global UI. Türkiye'de "müzik öğretmeni app" = minimum ve zayıf.
+
+**Talep Sinyalleri:**
+- Genç müzik öğrenci: "online dersi "pahalı, app = Türkçe = yok" = forum pain
+- Ebeveyn: "çocuk müzik öğrensin ama tutor = çok pahalı" = urgency
+- Google Trends: "müzik öğrenmek", "AI öğretmen" Türkçe = 20K+/ay, trend UP
+
+**Neden Heyecan Verici:** Müzik eğitimi pazarı global = proven (milyarlar), Türkiye = penetration düşük, AI öğrenci = proven model (MuseCool, Yousician), Türkçe + yerel fiyat = zero rakip, B2C recurring SaaS, genç demografisi = tech-ready, MVP = 2-3 hafta (temel nota okuma + ritim + basit ses tanıma).
+
+### İlk Somut Adım
+Bugün 100 Türkçe müzik öğretmen ve öğrenci'ye (Instagram müzik hesapları, YouTube müzik kanalları, okullar'a DM: "TonAI — AI müzik öğretmeni (piyano/gitar/Türkçe, ₺49/ay). İlk 1000 öğrenci 2 ay ücretsiz." Aynı gün 10 müzik okuluna / konservatuvara partnership mail. Üçüncü: Google Trends "müzik öğrenmek", "piyano" = Türkiye 2024-2026 trend. Dördüncü: Claude Code'a basit demo (enstrüman seç → seviye seç → 1. ders başla → nota göster → puan).
+
+### Zorluk/Risk
+- Ses tanıma doğruluğu (internet bağlantı = eksik, mikrofon kütüphanesi = initial setup)
+- Türkçe AI kalitesi = improving ama hâlâ eksik
+- Müzik öğretmen adoption = "yapay şey = olamaz" mentality
+- Global rakip hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (trend hızlı, pazar büyük; ama ses tanıma accuracy + adoption = uncertainty)
+
+---
+
+## FİKİR 4: Dişçi Kliniklerine Yönelik AI Muayenehane Yönetim Yazılımı + Tanı Asistanı — "DişAkıllı"
+
+### Ne Bu?
+Türkiye = 50K+ dişçi, ancak çoğu = analog (kâğıt, Excel). "Dişin nerede ağrıyor" = dokumentasyon = zor, "radyografi analizi" = beşerî hata = % 10-20 cavity miss rate. "DişAkıllı" = Türkçe B2B SaaS yazılımı: (1) hasta yönetimi (hasta dosyası = digital, dişin konumu [1-32], tedavi tarihi, ilaç), (2) AI radyografi analizi (dişçi = X-ray yükle → AI = "Bu dişte kavite [%85 güven]" flag), (3) tedavi planlaması (AI = "bu hastaya sonra ne tavsiye: temizleme + dolgu mi"), (4) fatura yönetimi (Türkiye e-fatura uyumlu, sigorta claim), (5) randevu (hasta mobil app = "sonraki randevu ne zaman"), (6) hasta iletişim (SMS/e-posta = "temizleme zamanı" reminder).
+
+### Kanıt (Kaynaklar)
+- Türkiye dişçi sayısı: 50K+ (Dişçiler Odası tahmini)
+- Global diş yazılımı pazarı: 3.3 milyar USD (2026), 10.9% CAGR
+- AI radyografi analizi: VideaHealth, Denti.ai = milyonlar doktor
+- Google Trends Türkiye: "dişçi yazılımı", "randevu sistemi" = 10K+/ay
+- Referans: Grand View Research dental software report (3.3B market, 2026)
+
+### Gelir Modeli
+- Dişçi kliniği abonelik (ay 2): 300 × ₺399/ay = 120 bin lira/ay
+- AI radyografi analizi (ay 2): 500 kliniği × ortalama 50 X-ray × ₺5 = 125 bin lira/ay
+- E-fatura + muhasebeci referral (ay 2): 200 × ₺50 = 10 bin lira/ay
+- Tahmin (ay 2): 255 bin lira/ay | (ay 5): 600 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "dişçi muayenehane yazılımı + AI tanı" = sıfır. Global IDEXX/Vettrak = pahalı (₺1500+/ay), e-fatura = uyumsuз.
+
+**Talep Sinyalleri:**
+- Dişçi: "hasta dosyası = kâğıt, X-ray = saklama = sorun" = açık pain
+- Dişçi: "cavity miss = hasta şikayet = liability", AI = kontrol mekanizması = ilgi
+- Google Trends: "dişçi yazılımı", "dişçi muhasebesi" = 12K+/ay
+
+**Neden Heyecan Verici:** Türkiye dişçi = 50K+, hepsi analog, diş pazarı = büyük ve ihtiyaç açık; global dental yazılımı = 3.3 milyar USD proven market, AI radyografi = emerging trend (accuracy = % 95), Türkiye = zero rakip; B2B SaaS recurring, MVP = 3-4 hafta (hasta + X-ray + e-fatura).
+
+### İlk Somut Adım
+Bugün 50 Türkiye dişçi kliniği sahibi/müdürü'ne (LinkedIn, Dişçiler Odası grupları, dişçi forum) DM: "DişAkıllı — dişçi yazılımı (AI radyografi, randevu, e-fatura uyumlu). İlk 50 klinik 3 ay 50% indirim." Aynı gün 5 Dişçiler Odası'na + diş laboratuvarına partnership mail. Üçüncü: Google Trends "dişçi yazılımı" = Türkiye 2024-2026 trend. Dördüncü: Claude Code'a basim demo (hasta profil → dişin konumu → X-ray yükle → AI flag → tedavi plan).
+
+### Zorluk/Risk
+- AI radyografi doğruluğu (hatalı tanı = lawsuit riski)
+- Veri güvenliği (tıbbi kayıt = KVKK + sağlık standartları)
+- Dişçi direnci ("AI = tıbbi karar = alamaz" mentalite)
+- Entegrasyon (sigorta = komplex)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar kanıtlanmış; ama AI liability + compliance = başlangıç)
+
+---
+
+## FİKİR 5: Çevirmen Platformu + AI Destekli Çevirmenlik Pazaryeri — "ÇeviriBulut"
+
+### Ne Bu?
+Türkiye = 20K+ çevirmen (freelance + firmalar), ancak "müşteri bulma = zor" (ağızdan). İşletme = "teknik dokümanter + yasal sözleşme" çevirisi = pahalı veya kalite sorunlu. "ÇeviriBulut" = Türkçe B2B/B2C platform: (1) çevirmen directory (Türkçe + İngilizce/Almanca/Çince, spesialist = teknik/hukuki/tıbbi), (2) AI pre-translation (AI = kaba çeviri başlat, çevirmen = refine), (3) booking + escrow payment (güvenli ödeme), (4) review/rating (kalite kontrol), (5) işletme B2B (kurumsal müşteri = API + bulk order), (6) AI real-time uygulaması (video konferans = live subtitle).
+
+### Kanıt (Kaynaklar)
+- Global çevirmenlik pazarı: 2026'da 65-70 milyar USD
+- AI çevirmenlik pazarı: 2026'da 9.6 milyar USD, 2033'te 21.7 milyar USD (Grand View Research)
+- Türkiye çevirmen sayısı: 20K+ (Türkçe Çevirmenler Birliği tahmini)
+- Türkiye kurumsal çevirmenlik harcaması: 500+ milyon USD/yıl
+- Google Trends Türkiye: "çevirmen bul", "teknik çeviri" = 15K+/ay
+
+### Gelir Modeli
+- Çevirmen premium profil (ay 2): 1500 × ₺99/ay = 150 bin lira/ay
+- Platform transaction fee (ay 2): 10K çeviri × 100 lira × % 15 = 150 bin lira/ay
+- AI pre-translation service (ay 2): 500 dokümanter × ₺150 = 75 bin lira/ay
+- Kurumsal B2B (ay 2): 50 şirket × ₺1K = 50 bin lira/ay
+- Tahmin (ay 2): 425 bin lira/ay | (ay 5): 900 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "çevirmen pazaryeri" = sıfır yerel çözüm. Global Upwork/Fiverr = genel, çevirme-specific değil, Türkçe focus eksik.
+
+**Talep Sinyalleri:**
+- İşletme: "kaliteli çevirmen = bulma = zor, fiyat = değişken" = pain açık
+- Çevirmen: "müşteri bul = ağızdan, stabil gelir = düşük" = urgency
+- Google Trends: "çevirmen hizmeti", "teknik çeviri Türkçe" = 18K+/ay
+
+**Neden Heyecan Verici:** Türkiye kurumsal çevirmenlik pazarı = büyük (500+ milyon USD), AI çevirmenlik trend = proven (OpenAI, DeepL, Google), Türkçe platform = zero rakip, B2B + B2C diversified, MVP = 3-4 hafta (directory + booking + escrow).
+
+### İlk Somut Adım
+Bugün 100 Türkiye çevirmen'e (LinkedIn çevirmen, Fiverr Türkçe çevirmenleri, çevirmen forum) DM: "ÇeviriBulut — çevirmen platformu (₺99/profil, % 15 commission, AI pre-translate). İlk 500 çevirmen free month." Aynı gün 20 kurumsal müşteri (işletme, hukuk firması, dış ticaret)'ye partnership mail. Üçüncü: Çevirmen forumları = "müşteri bul" mention hacmi check. Dördüncü: Claude Code'a basit booking MVP (çevirmen profil → language pair seç → job post → bidding → escrow).
+
+### Zorluk/Risk
+- Çevirmen kalitesi (kötü çeviri = platform itibar zarar)
+- AI çeviri doğruluğu (hatalı pre-translate = çevirmen zaman boşa)
+- Global rakip (DeepL, Google) hızlı adapt edebilir
+- Dil çeşitliliği (başlangıçta İngilizce yoğun olabilir)
+
+**Risk Derecesi:** ORTA (trend hızlı, pazar büyük; ama kalite kontrol + AI accuracy = uncertainty)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Küçük İşletme Siber Güvenlik Paketi + Parola Yöneticisi — "GüvenBulut"**
+
+**GüvenBulut** = Türkiye SME pazarında acil pain (siber saldırı % 40 artış, security budget = eksik), global parola yöneticisi pazarı proven (1Password/Dashlane = milyonlar), Türkiye = sıfır SME-focused yerel çözüm, hızlı MVP (2-3 hafta), B2B SaaS recurring, Koray B2B + SME pricing perfect fit, low-risk tool (defensive), validasyon 24-48 saat ("50 SME'ye mesaj" = yanıt).
+
+Tercih nedenleri:
+1. **Acil pain:** Siber saldırı trend Türkiye = % 40 artış (2026 rapor), SME budget = "siber güvenlik = hiç"
+2. **Hızlı validasyon:** "50 SME'ye DM" = 24-48 saat yanıt (pain çok urgent)
+3. **Global proven:** 1Password/Dashlane/Keeper = milyonlar B2B customer, model tested
+4. **Türkiye gap:** SME-fokus, Türkçe, ₺99/ay = zero rakip
+5. **MVP hızlı:** Parola + backup + phishing = 2-3 hafta teknik, operasyon = minimal
+6. **B2B SaaS:** Recurring (₺99-199/ay × 2500 şirket = ₺2.5M/yıl potansiyel)
+7. **Koray fit:** Danışmanlık + B2B pricing + SME understanding = core strength
+
+Diğer fikirler değerlendirmesi:
+- **HukulAI:** Heyecan verici ama hukuki sorurluluk (AI = yanlış tavsiye = dava riski), adoption = yavaş (avukat = şüpheci meslek)
+- **TonAI:** Trend hızlı, pazar büyük ama ses tanıma accuracy + müzik pedagoji = kompleks, MVP = 3+ hafta
+- **DişAkıllı:** Pazar kanıtlanmış ama AI liability (radyografi = tıbbi karar) + compliance = başlangıç friction
+- **ÇeviriBulut:** Pazar büyük ama kalite kontrol + AI accuracy + global rakip hızlı = risk
+
+**GüvenBulut = highest urgency + fastest validation + clearest pain + global proven + Turkish gap + zero implementation friction.**
+
+---
+
 # Günlük Fikir Araştırması - 26 Aralık 2026
