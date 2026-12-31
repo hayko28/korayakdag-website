@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "ekonomik-guven-endeksinde-gorunmeyen-ayrisma",
+    title:
+      "Ekonomik Güven Endeksi 95,9'a Geriledi: Rakamın İçinde Saklı Ayrışma",
+    excerpt:
+      "TÜİK'in 28 Aralık'ta açıkladığı ekonomik güven endeksi aralıkta yüzde 2,6 gerileyerek Eylül 2024'ten bu yana en düşük seviyesi olan 95,9'a indi. Ama alt endeksler aynı yöne gitmiyor: perakende ve imalat güveni sert düşerken hizmet ve inşaat hafif yükseldi. 2027 bütçesini tek bir manşet rakamla kuran yöneticiler için bu ayrışma gözden kaçmamalı.",
+    tag: "Görüş",
+    date: "31 Aralık 2026",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "supheli-alacak-karsiliginda-zamanlama-hatasi",
     title:
       "Şüpheli Alacak Karşılığında Zamanlama Hatası: Dava Yıl Bitmeden Açılmalı",
