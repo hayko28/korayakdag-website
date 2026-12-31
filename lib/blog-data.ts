@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "tkdk-ipard-iii-13-cagri-ciftlik-isletme-gelistirme-destegi-2027",
+    title: "Kırsalda Ürün İşleme veya Yenilenebilir Enerji Yatırımı Planlıyorsanız: TKDK IPARD III 13. Çağrısı Nasıl Başvurulur?",
+    excerpt: "TKDK'nın 18 Aralık 2026 tarihinde yayımladığı IPARD III Programı 13. Başvuru Çağrı İlanı, M7 (302) Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme tedbiri kapsamında 81 ilden gerçek ve tüzel kişilere 52 milyon avro bütçeyle yüzde 60-70 oranında geri ödemesiz destek sağlıyor. Kimler başvurabilir, ürün işlemeden yenilenebilir enerjiye hangi yatırımlar kapsamda, 500.000 avroluk üst sınır ve 12 Ocak-19 Şubat 2027 başvuru takvimiyle güncel rehber.",
+    category: "TKDK • IPARD III DESTEĞİ • 2027",
+    date: "Aralık 2026",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1745964276896-96f8e8eb0e4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "iklim-kanunu-idari-para-cezalari-2027-emisyon-raporu",
     title: "Emisyon Raporunuzu Zamanında Vermezseniz Ne Olur? İklim Kanunu'nda 2027 İdari Para Cezaları Açıklandı",
     excerpt: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımladığı 2027/1 sayılı tebliğle, 7552 sayılı İklim Kanunu'nun 14. maddesindeki idari para cezaları 2027 için yüzde 27,83 artırıldı. Doğrulanmış emisyon raporunu süresinde sunmamanın cezası 802.069 TL'ye, emisyon izni olmadan faaliyet gösterenler için ceza 16 milyon TL'ye kadar yükseldi. Emisyon Ticaret Sistemi'ne (ETS) kimlerin dahil olduğu, pilot dönem indirimleri ve 2027 takvimiyle resmî kaynaklara dayanan güncel rehber.",
