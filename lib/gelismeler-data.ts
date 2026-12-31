@@ -3928,6 +3928,35 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Dosyaların büyük kısmının indirim ve kampanya duyurularından çıkması, referans fiyat ve indirim oranı gösterimindeki küçük ayrıntıların kurul nezdinde hâlâ en sık ceza konusu olduğunu gösteriyor. Kampanya dönemlerinde reklam metnini yayınlamadan önce bu yönetmelik kapsamındaki şartlarla bir kez daha karşılaştırmalarını öneririm.",
   },
+  {
+    kurum: "Ticaret Bakanlığı",
+    tarih: "16 Aralık 2026",
+    eklendiTarihi: "2026-12-31",
+    baslik:
+      "İhracat potansiyeli olan imalatçılara 2 milyar avroya kadar finansman için Dünya Bankası onayı",
+    ozet:
+      "Ticaret Bakanı Ömer Bolat'ın 16 Aralık 2026'da Ankara'dan yaptığı açıklamaya göre, Ticaret Bakanlığı, Hazine ve Maliye Bakanlığı, Dünya Bankası ve VakıfBank iş birliğiyle yürütülen İmalat ve İstihdam İçin Özel Sermaye Projesi'ne Dünya Bankası İcra Kurulu onay verdi. Proje, henüz ihracat yapmayan ama ihracat potansiyeli taşıyan imalat sanayi firmalarına VakıfBank aracılığıyla 10 yıl ve üzeri vadeyle, Türk lirası cinsinden toplam 2 milyar avroya kadar finansman sağlayacak; Hazine karşı garanti verecek, Dünya Bankası ise 1 milyar avroya kadar kısmi garanti sunacak. Finansmana erişen firmalar ayrıca Bakanlığın İhracat Akademisi eğitimleri, hedef pazar tespiti ve ticaret müşavirliği hizmetleri gibi ihracat destekleriyle buluşturulacak.",
+    kaynakUrl:
+      "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolatin-potansiyel-ihracatcilarimiz-icin-2-milyar-avroluk-finansman-imkani-olusturulmasina-iliskin-degerlendirmesi-16-12-2026-ankara",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Sayfada ayrı bir başvuru süreci veya son tarih belirtilmiyor, VakıfBank'ın potansiyel ihracatçılara aktif olarak ulaşıp finansman ihtiyacını değerlendireceği belirtiliyor. Henüz ihracat yapmayan ama üretim kapasitesi uygun imalatçı firmalara, banka kriterlerini netleştirmek için VakıfBank ile şimdiden temasa geçmelerini öneririm.",
+  },
+  {
+    kurum: "KVKK",
+    tarih:
+      "25 Aralık 2026 (13. Bülten; 2026/921 ve 2026/2035 sayılı ilke kararlarına dayanıyor)",
+    eklendiTarihi: "2026-12-31",
+    baslik:
+      "KVKK'nın 13. Bülteni: Parmak izi ile mesai takibi ölçülülük ilkesine aykırı, işyerinde yapay zeka kullanımına yazılı politika şartı",
+    ozet:
+      "Kişisel Verileri Koruma Kurumu'nun 25 Aralık 2026'da yayımladığı Çalışma Hayatı Bülteni'nin 13. sayısı, Kurulun 2026/921 ve 2026/2035 sayılı ilke kararlarına dayanarak üç başlığı ele aldı. Mesai takibinde parmak izi ve yüz tanıma gibi biyometrik verilerin işlenmesi, geçerli bir açık rıza alınsa bile ölçülülük ilkesini karşılamıyor; bülten PIN, kart veya imzalı çizelge gibi alternatifleri öneriyor. Kurumsal e-posta ve iletişim kanallarının denetimi önceden ayrıntılı bilgilendirme yapılarak yalnızca işle ilgili amaçlarla ve somut şüpheyle sınırlı tutulmalı. Üretken yapay zeka araçlarının işyerinde kullanımında ise hangi aracın hangi amaçla kullanılabileceğini belirleyen yazılı bir politika hazırlanması, çıktıların doğruluğunun insan gözetiminde kontrol edilmesi gerektiği vurgulandı.",
+    kaynakUrl:
+      "https://www.alomaliye.com/2026/12/25/calisma-hayatinda-kisisel-verilerin-korunmasi/",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Mesai takibini hâlâ parmak izi veya yüz tanımayla yapan işverenler için bu bülten, yöntemin açık rıza alınsa bile tek başına yeterli bir hukuki dayanak oluşturmadığını gösteriyor. PIN, kart veya imzalı çizelge gibi alternatiflere geçmeyi değerlendirmelerini, çalışanların yapay zeka araçlarını hangi amaçla kullanabileceğini belirleyen kısa bir yazılı politikayı da şimdiden hazırlamalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
