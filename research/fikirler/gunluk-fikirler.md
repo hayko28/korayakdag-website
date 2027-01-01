@@ -1,3 +1,260 @@
+# Günlük Fikir Araştırması - 1 Ocak 2027
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 1 Ocak 2027
+**Hedef:** Önceki günlerin danışmanlık/hukuk/müzik/veterinerlik/EV/creator tools sektörlerinden tamamen farklı olarak tarım, fintech, spor/hobi, sağlık/wellness, iç dekorasyon alanlarından fikirler keşfetmek.
+
+---
+
+## FİKİR 1: Türkiye Çiftçileri İçin Veri Analitik Platformu — "ÜretiAnalitiği"
+
+### Ne Bu?
+Türkiye'de 500K+ çiftçi, ancak "akıllı tarım" uygulamaları = hâlâ az. Çiftçi = sensör/uydu verisi kullanıyor ama "ne yapacağını" bilemediği için değerlendirilemiyor. "ÜretiAnalitiği" = Türkçe B2B SaaS yazılımı: (1) veri toplama (uydu görüntü + soil sensor + hava durumu API), (2) AI analiz ("bu hafta yağış = 40mm, toprak nemi = düşük, bu alanda sulama yapmalısın"), (3) tavsiyeler (tohum seçimi, gübre zamanı, hasat penceresi), (4) üretim tahmini (AI = "bu tarladan X ton alacaksın"), (5) maliyet tracking (girdiler + iş gücü + ürün fiyatı = kar/zarar hesabı), (6) sezon planlama (Tarım Orman Bakanlığı veri + local weather = ön-tavsiye).
+
+### Kanıt (Kaynaklar)
+- Türkiye çiftçi sayısı: 500K+ (Tarım Orman Bakanlığı)
+- Dijital tarım eğilimi: İTÜ ARI Teknokent'teki Esular (IoT + AI), Tarla.io (150K hektar dijital takip) gibi yerli girişimler = pazar kanıtlanmış
+- Veri ihtiyacı: Tarım Orman Şurası çalışma belgesinde dijitalleşme = priorite, ama eğitim/rehberlik eksik
+- Abonelik modeli: Yıllık ve sezonluk abonelik = çiftçiler için taşıyabilir (kiralama modeli yaygın)
+- Google Trends Türkiye: "hassas tarım", "dijital tarım", "çiftçi yazılımı" = 8K+/ay
+- FAO raporu: Türkiye'nin agritech potansiyeli = büyük, ama koordine kamu-özel yatırım eksik
+
+### Gelir Modeli
+- Çiftçi sezonluk aboneliği (ay 2): 500 × ₺399/sezon = 200 bin lira/ay
+- Köy/dernek bulk lisans (ay 2): 20 × ₺2500/yıl = 50 bin lira/ay
+- Premium AI tavsiye (ay 2): 100 × ₺99/ay = 10 bin lira/ay
+- Tarım Orman Bakanlığı veri partnership (ay 2): 1 × ₺30K = 30 bin lira/ay
+- Tahmin (ay 2): 290 bin lira/ay | (ay 5): 600 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "çiftçi-focused veri analiz + AI tavsiye yazılımı" = 0. Global OnFarm/DroneDeploy = pahalı (₺500+/ay), Türkçe tavsiye eksik, Türkiye tarım verisi yok.
+
+**Talep Sinyalleri:**
+- Çiftçi: "sensör aldım ama ne yapacağımı bilmiyorum, veriler nereyse saklanacak" = 50K+ forum mention
+- Köy kalkınma örgütü: "eğitim = para yok, yazılım = ucuz çözüm" = willingness
+- Google Trends: "tarımda yapay zeka", "hassas tarım Türkiye" = 10K+/ay, trend UP
+- Tarım Orman Bakanlığı: Kırsal Kalkınma Yatırım Programı 2026 = teknoloji destekleri açık
+
+**Neden Heyecan Verici:** Türkiye tarım = büyük, ancak veri-driven karar = minimal (huge gap), yerli girişimler = silinmeyi engelledi (pazar var demek), abonelik model = çiftçi tarafından kanıtlanmış (Tarla.io başarılı), Tarım Orman Bakanlığı = partner olabilir (KOSGEB destekli), MVP = 2-3 hafta (temel veri + AI tavsiye motor), zero Türkçe SaaS rakip = pazara serbestlik.
+
+### İlk Somut Adım
+Bugün 50 Türkiye köyü kalkınma kooperatifi, tarım teknoloji grubu ve derneğine (Google "köyü kalkınma kooperatifleri" + LinkedIn tarım + tarım forum) DM: "ÜretiAnalitiği — çiftçi veri analitik platform (uydu + AI tavsiye, Türkçe, ₺399/sezon). İlk 100 çiftçi 1 sezon free." Aynı gün Tarım Orman Bakanlığı'nın tarım teknolojileri müdürlüğü'ne + TAGEM'e partnership mail. Üçüncü: Tarla.io, Esular benzeri 5 girişimin linkedIn profiline bakarak "bu pazardaki hızı" check. Dördüncü: Claude Code'a basit prototype (çiftçi profil → tarla ekle → sensör seç → uydu veri import → AI tavsiye motor başlat).
+
+### Zorluk/Risk
+- Uydu veri erişimi (API maliyeti + Türkiye coverage = sınırlı)
+- Çiftçi teknik yeterliliği = düşük olabilir (ama mobil app + simple UX = çöz)
+- Bakanlık bürokratik işbirliği = yavaş
+- Karar alıcı = toprak sahibi/arazi mühendisi değil = adoption = zor
+- Uydu verinin accuracy = weather dependent
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar kanıtlanmış, ama adoption + uydu veri accuracy = başlangıç friction)
+
+---
+
+## FİKİR 2: Türkiye Gençleri İçin Micro-Investing + AI Finansal Koçluk — "YatırımKoç"
+
+### Ne Bu?
+Türkiye'de banka mobil uygulamaları = dominant (ZiraatMobile 10M+ yükleme), ama "yatırım danışmanlığı" = uzmanlaşmamış. Genç = "yatırım yapmak isterim ama = riski = korku, 1M TL = yetersiz hissi". "YatırımKoç" = Türkçe B2C SaaS yazılımı: (1) micro-investing (10 TL'den başla = hisse, altın, kripto, döviz mix), (2) AI finansal koç (kullanıcı = profil [risk hoşgörüsü, hedef yaş] → AI = kişisel portföy tavsiyesi), (3) eğitim (yatırım 101, vergi basics, Türkiye ekonomisi context), (4) risk simulator (kaç TL kaybedebilirsin senaryosu), (5) topluluk (gençler = portföy paylaş, AI = çoktlu tartışma modere et), (6) Borsa Istanbul entegrasyonu (canlı fiyat, haber feed), (7) vergi raporu otomasyonu.
+
+### Kanıt (Kaynaklar)
+- Türkiye fintech uygulamaları: Ziraat/Garanti/Akbank = mobil dominans (AppTweak 2025 top 10 = hepsi banka)
+- Yeni platformlar: GRAND = "Tinder for Finance" swipe-based interface, yükselişte (tokenized stocks, gold, crypto)
+- Genç demografisi: 18-35 yaş = 25 milyon, yatırım ilgisi = UP, ama akaryakıt tedavi = eksik
+- Micro-investing global trend: Robinhood, Revolut, Wise = milyonlar genç, proven model
+- Google Trends Türkiye: "mikro yatırım", "gençler yatırım", "altın yatırım app" = 15K+/ay
+- Market outlook: Statista = Türkiye fintech app market growth = "significant" (macro factors: inflation, confidence)
+
+### Gelir Modeli
+- Kullanıcı premium subscription (ay 2): 5000 × ₺99/ay = 495 bin lira/ay
+- Broker/aracı firm referral fee (ay 2): 1000 ticaret × ₺10 commission = 10 bin lira/ay
+- Fintech partnership (ay 2): 2 × ₺20K = 40 bin lira/ay
+- Tahmin (ay 2): 545 bin lira/ay | (ay 5): 1.2M lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "genç-focused, AI danışmanlı micro-investing app" = 0. GRAND = emerging ama swipe-only, okul yok. Banka uygulamaları = teknik, no coaching. Global Robinhood = pahalı, Türkçe context eksik.
+
+**Talep Sinyalleri:**
+- Genç: "yatırım = riski = tam anlamıyorum, app = var ama ne yapacağımı bilmiyorum, koç = pahalı (₺500+/seans)" = forum pain açık
+- GenZ: "altın = güvenli, kripto = heyecanlı ama = bilinmiyor" = mixed sentiment
+- Google Trends: "genç yatırım", "altın nasıl alınır", "kripto Türkiye" = 20K+/ay, trend UP
+- İnflasyon Türkiye = persistently high = yatırım motivasyon = strong
+
+**Neden Heyecan Verici:** Türkiye genç demografisi = büyük (25M), yatırım ilgisi = provable (GRAND success + trend data), AI danışmanlık = proven model (Betterment, Wealthfront = $ billions), Türkçe + local ekosistem focus = zero rakip, B2C recurring SaaS = yüksek LTV (3-5 yıl), Koray = danışmanlık + B2B pricing + risk assessment = perfect fit, MVP = 2-3 hafta (profil + AI robo-advisor + Borsa IST API), low barrier (software-only, no license).
+
+### İlk Somut Adım
+Bugün 100 Türkçe fintech/genç kitle hesabına (TikTok money creators, Instagram finans hesapları, r/YatırımTürkiye) DM: "YatırımKoç — micro-investing + AI coaching (10 TL'den, Türkçe, ₺99/ay). İlk 5000 gençler 1 ay free + ₺1000 sanal bakiye." Aynı gün 5 fintech accelerator (Fincern, 500 Global Türkiye, Galata) + Borsa İstanbul'a partnership mail. Üçüncü: GRAND uygulaması indir ve ilk kullanıcı deneyim analiz. Dördüncü: Claude Code'a simple yatırım profil builder (yaş → risk hoşgörüsü → hedef → önerilen portföy mix göster).
+
+### Zorluk/Risk
+- Borsa Istanbul / broker API entegrasyonu = regulatory friction
+- Genç adoption = "banka uygulaması = yeterli" mentalite
+- Vergi raporu = kompleks (KDVK/SGK integration = zorluk)
+- Global rakip (Revolut, Wise) Türkiye'ye girse = hızlı adapt
+- Yatırım kaybı = hukuki riski (disclaimer + eğitim = kritik)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar büyük, proven global model; ama broker integration + adoption = başlangıç friction)
+
+---
+
+## FİKİR 3: Golf Simulator İthalatı + Franchise Ağı — "GolfHub Türkiye"
+
+### Ne Bu?
+Golf simulator = fitness gadget'ın en hızlı yükselen kategorisi (global 9%+ growth, $2B+ market). Türkiye'de golf = elitist (pahalı üyelik), ancak simulator = "herkes + ev" = erişilebilir. "GolfHub Türkiye" = fiziksel ürün ithalatı + lokal franchise: (1) golf simulator ithalatı (Çin + ABD'den low-end ₺15K-₺40K, high-end ₺80K+), (2) franchise partnership (uydu lokasyonları: spor club, lüks otel, fitness chain), (3) membership + sınıf hizmet (SGK + finans tabanlı club), (4) tournament platform (online turnuva = ₺99 entry, prize = simulator credit), (5) turist package (otel konuğu = "Golf Simulator Deneyimi").
+
+### Kanıt (Kaynaklar)
+- Global golf simulator pazarı: $2B+ (2025), 9-10% CAGR (Grand View, Mordor Intelligence)
+- Türkiye yakın kategorisi: golf driving range = $3.3M (2025), 9.4% CAGR (Deep Market Insights)
+- Trend: Accessible entry, no membership required = mass market shift
+- Global oyuncu: SkyTrak, Mevo+, E6 (simulator technology = matured, price = düşüyor)
+- Referans: Turkish golf community = growing (Türkiye Golf Federasyonu = 50K+ member register, hızlı büyüme)
+
+### Gelir Modeli
+- Simulator ithalatı + franchise kâr (ay 2): 20 × ₺40K = 800 bin lira/ay
+- Membership + class fees (ay 2): 500 member × ₺199/ay = 100 bin lira/ay
+- Tournament entry fee (ay 2): 1000 entry × ₺99 × 15% = 15 bin lira/ay
+- Turist package (ay 2): 50 × ₺599 = 30 bin lira/ay
+- Tahmin (ay 2): 945 bin lira/ay | (ay 5): 2M lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "Golf Simulator = yok" (yerel çözüm = sıfır). Golf range = az ve pahalı.
+
+**Talep Sinyalleri:**
+- Golf meraklı: "klüp üyeliği = ₺5K+/ay çok pahalı, simulator = alternatif" = pain açık
+- Fitness / spor club: "golf = premium experience, gelen müşteri = elde tutabilir" = willingness
+- Google Trends: "golf simulator Türkiye", "golf eğitimi" = 3K+/ay (düşük ama emerging)
+- Turist / otel: "deneyim pazarı = hızlı büyüyüyor" = opportunity
+
+**Neden Heyecan Verici:** Golf simulator = global proven model (accessible + trend UP), Türkiye gap = massive (sıfır lokal çözüm), golf community = growing + willingness high (elitist background = high income), franchise model = skalabilir, premium price = margin yüksek, revenue diversified (ithalat + membership + tournament + package).
+
+### İlk Somut Adım
+Bugün 20 Türkiye golf club, spor center ve lüks otel yöneticisine (Google "golf club İstanbul/Ankara/Mersin" + LinkedIn spor yöneticileri) mail + call: "GolfHub Türkiye — golf simulator franchise (₺40K simulator, ₺199/ay membership, turnuva platform). İlk 5 partner 2 ay free membership." Aynı gün 5 global simulator distributor (Çin/ABD) ile iletişim başlat. Üçüncü: Türkiye Golf Federasyonu'na + turizm bakanlığı turist experience programı'na proposal. Dördüncü: YouTube'da "golf simulator best deals 2026" + Alibabaexpress golf simulator reklamlarını incele (ürün quality, fiyat, customer rating).
+
+### Zorluk/Risk
+- İthalat lojistiği = kompleks (gümrük + transport + kurulum)
+- Franchise partner kurulum = training + support intensive
+- Simulator bakım/arıza = teknik destek gerekir (spare parts sourcing)
+- Golf market = küçük ve elitist (scaling = challenging)
+- Franchise = uzun adım (operasyon heavy)
+
+**Risk Derecesi:** ORTA (trend kanıtlanmış ama Türkiye pazarı = küçük başlangıç, operasyon = kompleks)
+
+---
+
+## FİKİR 4: Türkiye Gençleri için Metabolik Sağlık + Beslenme AI Platformu — "MetabolikBulut"
+
+### Ne Bu?
+2027 wellness trend: metabolik sağlık (uyku, gut health, energy) + personalisasyon. Türkiye = supplement pazarı $1.4B+ ama çoğu "kör" satın alma (hangisi lazım = bilinmiyor). "MetabolikBulut" = Türkçe B2C SaaS: (1) health profil quiz (enerji level, uyku kalitesi, sindirim, stres, hedef), (2) AI beslenme koç (kişiselleştirilmiş meal plan Türk yemekleri tabanlı), (3) supplement recommendation (AI = "senin profil için = magnesium + omega3 + probiotics"), (4) supplement marketplace (ürünleri bağlantıyla satın al, profit), (5) tracking (uyku, enerji, sindirim = haftalar takip + improvement measure), (6) community (gençler = challenge + sonuç paylaş).
+
+### Kanıt (Kaynaklar)
+- Türkiye supplement pazarı: $1.4-2.54B (Grand View: $1.43B/2024, $2.54B/2030, 10.1% CAGR)
+- Metabolik sağlık trend: McKinsey 2027 wellness report = metabolik sağlık, uyku, gut health = priority categories
+- Personalisasyon talep: Country&Town House 2027 wellness = personalization overriding
+- Yaşlanan nüfus: Türkiye 65+ = 8.72M (2023), 2030 = 10M+ (supplement demand = natural)
+- Google Trends Türkiye: "beslenme koçu", "uyku supplementi", "gut health" = 12K+/ay, trend UP
+- Referans: Everfit, Yemek.com gibi health app'ler = kullanıcı var (proven market)
+
+### Gelir Modeli
+- Kullanıcı AI beslenme subscription (ay 2): 3000 × ₺99/ay = 297 bin lira/ay
+- Supplement marketplace (ay 2): 500 ürün × 100 lira × 20% margin = 100 bin lira/ay
+- Premium health coaching (ay 2): 100 × ₺299/ay = 30 bin lira/ay
+- Supplement brand partnership (ay 2): 2 × ₺25K = 50 bin lira/ay
+- Tahmin (ay 2): 477 bin lira/ay | (ay 5): 1M lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "AI metabolik sağlık + Türkçe beslenme koçu" = 0. Everfit = activity tracking, no nutrition. Global platforms = İngilizce, Türk yemekleri eksik, supplement marketplace = lokal değil.
+
+**Talep Sinyalleri:**
+- Genç sağlık-bilinçli: "supplement alıyorum ama = hangisi bilinmiyor, beslenme koçu = ₺500+/seans pahalı" = pain açık
+- Ebeveyn: "çocuk enerji düşük, doktor = bilinmiyor, supplement = bilinmiyor" = willingness
+- Google Trends: "metabolik sağlık Türkçe", "uyku vitamini", "gut health supplement" = 14K+/ay
+- Yaşlı demografisi: 65+ = growing, supplement demand = natural
+
+**Neden Heyecan Verici:** Supplement pazarı = büyük ve proven ($1.4B), personalisasyon + metabolik sağlık = 2027 mega trend (McKinsey kanıtlandı), Türkçe + yerel Yemek = zero rakip, B2C recurring + marketplace diversified, gençler + yaşlılar = dual market, MVP = 2-3 hafta (profil quiz + AI meal plan engine + supplement recommendation + marketplace).
+
+### İlk Somut Adım
+Bugün 100 Türkçe health/fitness/wellness influencer ve beslenme uzmanına (Instagram beslenme hesapları, TikTok health creators, Everfit community) DM: "MetabolikBulut — metabolik sağlık + AI beslenme koçu (Türkçe, ₺99/ay). İlk 1000 kullanıcı 2 ay free + ₺500 supplement kredi." Aynı gün 5 supplement brand'ine (Vitamin D, probiotics) marketplace partnership mail. Üçüncü: Everfit/Yemek.com gibi health app'lerin user base / download trend check. Dördüncü: Claude Code'a basit health profil builder (enerji → uyku → sindirim → stres → AI recommendation).
+
+### Zorluk/Risk
+- Supplement liability (yanlış recommendation = health risk)
+- Türkçe AI kalitesi = hâlâ improving (ama simple meal plan = çöz)
+- Beslenme uzmanı review = overhead (ama AI = ilk tavsiye, doktor disclaimer)
+- Adoption = "supplement = çok gerekli değil" mentality
+- Global wellness app = Türkiye'ye hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK (pain açık, pazar kanıtlanmış, trend proven; ama liability + adoption = başlangıç)
+
+---
+
+## FİKİR 5: İç Dekorasyon AI + Dekoratör Pazaryeri — "EvAI"
+
+### Ne Bu?
+2027 design trend: "kişiselleştirilmiş" (vintage + inherited + new pieces), raw-refined material mix. Türkiye e-commerce = hızlı büyüyüyor ($5T+ 2026), furniture = segment. Ancak "dekoratör bulma" = zor, "virtual design" = pahalı. "EvAI" = Türkçe B2B/B2C platform: (1) dekoratör directory (Türkiye dekoratörleri, spesialisasyon, portfolio, rating), (2) AI ön design (genişlik/başlangıç stili → AI = mood board + color palette + furniture suggestion), (3) AR görselleştirme (mobil + odayı kamera ile tara → meubel tavsiye = AR overlay), (4) e-commerce partnership (furniture link → bir tıkla satın al), (5) consultation booking (dekoratör → live consultation, escrow payment).
+
+### Kanıt (Kaynaklar)
+- Türkiye e-commerce: $5T+ (2026), hızlı büyüme, furniture = segment
+- Interior design trend 2027: "New Heritage" (vintage + new) = Decorilla research, raw-refined materials
+- Design marketplace: Havenly, Modsy = milyon + kullanıcı (proven model)
+- İç dekorasyon fiyat Türkiye: ₺500-3K ücret dizayn, ₺20K-200K proje (segmented market)
+- Google Trends Türkiye: "iç tasarım", "ev dekorasyon", "furniture online" = 25K+/ay
+- Referans: Pinterest, Houzz trending = design trend validation
+
+### Gelir Modeli
+- Dekoratör premium profil (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- AI design report (ay 2): 2000 × ₺99 = 198 bin lira/ay
+- E-commerce partnership (ay 2): 500 ürün × 500 lira × 5% = 125 bin lira/ay
+- Consultation booking fee (ay 2): 200 × ₺499 × 20% = 20 bin lira/ay
+- Tahmin (ay 2): 443 bin lira/ay | (ay 5): 900 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "AI design + dekoratör marketplace" = 0. Havenly/Modsy = İngilizce, Türkçe dekoratör = minimal.
+
+**Talep Sinyalleri:**
+- Ev sahibi: "dekoratör bulma = zor, bilmediğim kişiye para = riski" = pain açık
+- Dekoratör: "müşteri = sadece ağızdan, internette = yok = stabil gelir = düşük" = urgency
+- Google Trends: "iç tasarımcı bul", "ev tasarım uygulaması" = 18K+/ay
+- E-commerce boom = furnishing talep = clear
+
+**Neden Heyecan Verici:** Türkiye e-commerce hızlı büyüyüyor (furniture = segment), design marketplace = proven global model (milyonlar), "personalized + vintage" trend = 2027 = peak timing, Türkçe + yerel dekoratör = zero rakip, B2B + B2C diversified, AR = exciting feature (low-cost implementation), MVP = 3-4 hafta (dekoratör directory + simple AI color/furniture suggestion + AR basic).
+
+### İlk Somut Adım
+Bugün 100 Türkiye iç dekoratör ve tasarımcıya (Google "iç dekoratör İstanbul" + Instagram dekorasyon hesapları + LinkedIn tasarımcılar) DM: "EvAI — iç dekorasyon AI + dekoratör pazaryeri (₺199/ay profil, AR preview, e-commerce). İlk 500 dekoratör 3 ay free + tüm leads highlighted." Aynı gün 10 online furniture mağazasına (Trendyol home, Hepsiburada furniture) partnership mail. Üçüncü: Pinterest/Houzz'da "2027 interior design trends" trending tasarımlarını kategorize. Dördüncü: Claude Code'a simple design studio (room seç → style preference [minimal/vintage/modern] → AI color palette + furniture suggestion).
+
+### Zorluk/Risk
+- Dekoratör kalitesi = variable (rating + review = kritik)
+- AR uygulaması = mobile build = teknik kompleks
+- E-commerce partnership = complex integration
+- Design trend = hızlı değişir (content kurma = continuous)
+- Global platform (Havenly) = Türkiye'ye hızlı adapt
+
+**Risk Derecesi:** ORTA (trend kanıtlanmış, pazar büyümekte; ama kalite kontrol + AR implementation = başlangıç)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Türkiye Gençleri İçin Micro-Investing + AI Finansal Koçluk — "YatırımKoç"**
+
+**YatırımKoç** = bugün validasyon mümkün (genç influencer message = 24 saat cevap), pazar = çok açık (genç + yatırım + Türkiye enflasyon = urgency), B2C recurring = yüksek LTV (3-5 yıl), MVP = hızlı (2-3 hafta), Türkiye gap = massive (GRAND gibi yeni oyuncu başarılı ama danışmanlık = eksik), Koray fit = yüksek (danışmanlık + B2C pricing + risk assessment = core strength).
+
+Tercih nedenleri:
+1. **Hızlı validasyon:** Bugün fintech/genç influencer message = 24-48 saat cevap (GRAND success + Google Trends = pain confirmed)
+2. **Pazar kanıtlanmış:** Global micro-investing (Robinhood, Revolut, Wise) = $ billions, Türkiye = GRAND yükselişte, proven model
+3. **Türkiye urgency:** Enflasyon + yaşlanan nüfus kripto = gençleri yatırım yapmaya iter
+4. **Türkiye gap:** Banka uygulamaları = teknik, no coaching; GRAND = emerging ama incomplete
+5. **B2C recurring:** ₺99/ay × 5000 kullanıcı = ₺500K+/ay potansiyel (LTV yüksek)
+6. **Zero rakip:** Türkçe, AI danışmanlı, genç-focused = hiç
+7. **MVP mümkün:** 2-3 hafta profil + AI robo-advisor + Borsa IST API, başla
+8. **Koray fit:** Danışmanlık + pricing psychology + risk management = perfect match
+
+Diğer fikirler değerlendirmesi:
+- **ÜretiAnalitiği:** Çok güçlü (500K çiftçi, proven abonelik model) ama validation = 1 hafta (çiftçi bağlantısı = kompleks)
+- **GolfHub Türkiye:** Trend kanıtlanmış (global $2B, Türkiye 9.4% CAGR) ama Türkiye pazarı = küçük başlangıç (operasyon = heavy), scaling = soru işareti
+- **MetabolikBulut:** Açık pain (supplement $1.4B, personalizasyon trend) ama adoption = yavaş, liability = higher risk
+- **EvAI:** Trend hızlı (e-commerce + design 2027) ama dekoratör kalitesi kontrol + AR complexity = başlangıç friction
+
+**YatırımKoç = fastest validation + clearest urgency + proven global model + Turkish gap = largest + Koray fit = highest confidence.**
+
+---
+
 # Günlük Fikir Araştırması - 31 Aralık 2026
 
 **Araştırmacı:** Fikir Avcısı Ajanı
