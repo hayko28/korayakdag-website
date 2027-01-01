@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "asgari-ucret-destegi-2270-tl-sigortali-sayisi-sarti",
+    title:
+      "2027'de Asgari Ücret Desteği 2.270 TL'ye Çıktı: Asıl Şart Rakamın İçinde Değil",
+    excerpt:
+      "Çalışma ve Sosyal Güvenlik Bakanlığı'nın 22 Aralık 2026'da açıkladığı 2027 asgari ücret desteği aylık 2.270 TL'ye yükseldi, bir önceki yıla göre yaklaşık yüzde 79 artış. Ama SGK'nın önceki yıllarda uyguladığı mantık aynen sürüyor: işveren, bir önceki yılın aynı ayındaki uzun vadeli sigortalı sayısının altına düşerse destek o ay için tamamen kesiliyor. Personel sayısını küçültürken bu kıyaslamayı gözden kaçıran işletme, indirimi değil desteğin tamamını kaybedebiliyor.",
+    tag: "Devlet Destekleri",
+    date: "1 Ocak 2027",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "ekonomik-guven-endeksinde-gorunmeyen-ayrisma",
     title:
       "Ekonomik Güven Endeksi 95,9'a Geriledi: Rakamın İçinde Saklı Ayrışma",
