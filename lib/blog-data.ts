@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "bilgi-fisi-uygulamasi-kalkti-e-belge-duzeni-2027",
+    title: "Bilgi Fişi Uygulaması 1 Ocak 2027'de Kalktı: e-Belge Düzeninde Ne Değişti?",
+    excerpt: "24 Kasım 2026 tarihli ve 33440 sayılı Resmî Gazete'de yayımlanan 598 Sıra No'lu Vergi Usul Kanunu Genel Tebliği, ÖKC'den düzenlenen bilgi fişinin fatura, bilet veya makbuz yerine geçtiği karma uygulamayı 1 Ocak 2027 itibarıyla mevzuattan kaldırdı. Perakende, e-ticaret, taksi, sinema işletmeleri ve serbest meslek hekimlerini nasıl etkilediği, e-Arşiv Fatura'ya dahil olmayan mükellefler için açılan üç yeni yol ve dikkat edilmesi gerekenlerle resmî kaynaklara dayanan güncel rehber.",
+    category: "VERGİ DANIŞMANLIĞI • E-BELGE DÜZENİ (598 SIRA NO'LU TEBLİĞ) • 2027",
+    date: "Ocak 2027",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1647427017067-8f33ccbae493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "tkdk-ipard-iii-13-cagri-ciftlik-isletme-gelistirme-destegi-2027",
     title: "Kırsalda Ürün İşleme veya Yenilenebilir Enerji Yatırımı Planlıyorsanız: TKDK IPARD III 13. Çağrısı Nasıl Başvurulur?",
     excerpt: "TKDK'nın 18 Aralık 2026 tarihinde yayımladığı IPARD III Programı 13. Başvuru Çağrı İlanı, M7 (302) Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme tedbiri kapsamında 81 ilden gerçek ve tüzel kişilere 52 milyon avro bütçeyle yüzde 60-70 oranında geri ödemesiz destek sağlıyor. Kimler başvurabilir, ürün işlemeden yenilenebilir enerjiye hangi yatırımlar kapsamda, 500.000 avroluk üst sınır ve 12 Ocak-19 Şubat 2027 başvuru takvimiyle güncel rehber.",
