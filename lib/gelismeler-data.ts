@@ -3957,6 +3957,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Mesai takibini hâlâ parmak izi veya yüz tanımayla yapan işverenler için bu bülten, yöntemin açık rıza alınsa bile tek başına yeterli bir hukuki dayanak oluşturmadığını gösteriyor. PIN, kart veya imzalı çizelge gibi alternatiflere geçmeyi değerlendirmelerini, çalışanların yapay zeka araçlarını hangi amaçla kullanabileceğini belirleyen kısa bir yazılı politikayı da şimdiden hazırlamalarını öneririm.",
   },
+  {
+    kurum: "Rekabet Kurumu",
+    tarih: "28 Aralık 2026",
+    eklendiTarihi: "2027-01-01",
+    baslik:
+      "Rekabet Kurumu Başkanı Küle: Yapay zeka pazarlarında rekabeti olgunlaşmayı beklemeden koruyacağız",
+    ozet:
+      "Rekabet Kurumu Başkanı Birol Küle'nin 28 Aralık 2026'da Anadolu Ajansı'na verdiği demece göre Kurum, yapay zeka pazarları olgunlaşmadan önce erken müdahale ederek rekabeti korumayı ve denetim kapasitesini yapay zeka destekli araçlarla güçlendirmeyi hedefliyor. Küle, Google'ın yapay zeka destekli arama hizmetlerine ilişkin soruşturmada haber yayıncılarının içeriğine ayrımcı olmayan koşullar öngören geçici tedbirin ve Meta'nın WhatsApp'a entegre yapay zeka hizmetiyle rakip sağlayıcıları engellediği iddiasına ilişkin ayrı bir soruşturmadaki geçici tedbirin sürdüğünü belirtti; fiyat ve piyasa anomalilerini erken tespit etmek için makine öğrenmesi projeleri yürütüldüğünü de ekledi.",
+    kaynakUrl:
+      "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html",
+    konu: "Yazılım ve Yapay Zekâ Çözümleri",
+    expertNote:
+      "Koray'ın notu: Yapay zeka araçlarını ürün, fiyatlama veya müşteri hizmetleri süreçlerine entegre eden şirketlerin, özellikle platform bağımlılığı yaratan entegrasyonlarda (bir büyük sağlayıcının ekosistemine kilitlenme gibi) Rekabet Kurumu'nun bu erken müdahale yaklaşımını göz önünde bulundurmalarını, sözleşme ve entegrasyon kararlarını buna göre değerlendirmelerini öneririm.",
+  },
+  {
+    kurum: "Sanayi ve Teknoloji Bakanlığı",
+    tarih: "29 Aralık 2026 (1 Ocak 2027'de yürürlüğe girecek)",
+    eklendiTarihi: "2027-01-01",
+    baslik:
+      "Yatırım teşvik belgesi faturalarında 2027'den itibaren manuel E-TUYS girişi kalkıyor, senaryo uyumu zorunlu oluyor",
+    ozet:
+      "Sanayi ve Teknoloji Bakanlığı'nın 29 Aralık 2026'da duyurduğu düzenlemeye göre, 2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar kapsamındaki yatırım teşvik belgesi faturalarının e-Fatura'da 'YATIRIMTESVIK', e-Arşiv'de ise 'YTB SATIŞ/İADE/İSTİSNA' senaryolarına uygun düzenlenmesi zorunlu hale geliyor; bu senaryolara uymayan faturalar E-TUYS sistemine kaydedilemeyecek ve teşvik kapsamında değerlendirilemeyecek. 1 Ocak 2027'den itibaren düzenlenen uygun faturalar Bakanlık aracılığıyla Hazine ve Maliye Bakanlığı sistemlerinden otomatik çekilip ilgili teşvik belgesine işlenecek; yatırımcılar bu tarihten sonraki faturaları artık elle sisteme giremeyecek.",
+    kaynakUrl:
+      "https://kpmgvergi.com/yayinlar/mali-bultenler/duyurular/yatirim-tesvik-belgelerinde-e-fatura-uygulamasina-iliskin-yeni-duzenleme/4549",
+    konu: "Devlet Destekleri ve Teşvikler",
+    expertNote:
+      "Koray'ın notu: Yatırım teşvik belgesi sahibi işletmelerin, muhasebe departmanlarının veya mali müşavirlerinin faturaları hangi e-Fatura/e-Arşiv senaryosuyla kestiğini yıl başından itibaren kontrol etmelerini öneririm; senaryo uyumsuzluğu fark edilmeden geçen bir fatura artık teşvik kapsamına hiç giremiyor ve geriye dönük manuel düzeltme imkanı da kalkıyor.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
