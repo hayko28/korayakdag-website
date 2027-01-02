@@ -10,6 +10,15 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "dijital-hizmet-vergisi-2027-orani-internet-reklam-stopaji-farki",
+    title: "Dijital Hizmet Vergisi 2027'de Yüzde 2,5'e Düştü: Google'a Reklam Ödeyen Şirketler Hâlâ Stopaj Kesmeli mi?",
+    excerpt: "24 Aralık 2025 tarihli ve 10767 sayılı Cumhurbaşkanı Kararı, 7194 sayılı Kanun'un 5. maddesindeki dijital hizmet vergisi oranını 1 Ocak 2026'dan itibaren %5'e, 1 Ocak 2027'den itibaren %2,5'e indirdi. Ama bu haber, Google veya Meta'ya reklam ödemesi yapan binlerce Türk şirketini ilgilendiren ayrı bir yükümlülüğü, 476 sayılı Karar kapsamındaki %15'lik internet reklam stopajını, ortadan kaldırmıyor. Mükellef, 20 milyon TL/750 milyon avroluk muafiyet eşikleri ve iki vergi rejiminin farkıyla resmî kaynaklara dayanan güncel rehber.",
+    category: "VERGİ DANIŞMANLIĞI • DİJİTAL HİZMET VERGİSİ VE REKLAM STOPAJI • 2027",
+    date: "Ocak 2027",
+    readTime: "12 Dakika",
+    image: "https://images.unsplash.com/photo-1793517801776-0180e20e7467?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+  },
+  {
     slug: "bilgi-fisi-uygulamasi-kalkti-e-belge-duzeni-2027",
     title: "Bilgi Fişi Uygulaması 1 Ocak 2027'de Kalktı: e-Belge Düzeninde Ne Değişti?",
     excerpt: "24 Kasım 2026 tarihli ve 33440 sayılı Resmî Gazete'de yayımlanan 598 Sıra No'lu Vergi Usul Kanunu Genel Tebliği, ÖKC'den düzenlenen bilgi fişinin fatura, bilet veya makbuz yerine geçtiği karma uygulamayı 1 Ocak 2027 itibarıyla mevzuattan kaldırdı. Perakende, e-ticaret, taksi, sinema işletmeleri ve serbest meslek hekimlerini nasıl etkilediği, e-Arşiv Fatura'ya dahil olmayan mükellefler için açılan üç yeni yol ve dikkat edilmesi gerekenlerle resmî kaynaklara dayanan güncel rehber.",
