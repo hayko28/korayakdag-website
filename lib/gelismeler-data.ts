@@ -3985,6 +3985,34 @@ export const GELISMELER: GelismeItem[] = [
     expertNote:
       "Koray'ın notu: Yatırım teşvik belgesi sahibi işletmelerin, muhasebe departmanlarının veya mali müşavirlerinin faturaları hangi e-Fatura/e-Arşiv senaryosuyla kestiğini yıl başından itibaren kontrol etmelerini öneririm; senaryo uyumsuzluğu fark edilmeden geçen bir fatura artık teşvik kapsamına hiç giremiyor ve geriye dönük manuel düzeltme imkanı da kalkıyor.",
   },
+  {
+    kurum: "TCMB",
+    tarih: "18 Aralık 2026",
+    eklendiTarihi: "2027-01-02",
+    baslik:
+      "TCMB banka ücretlerinin belirlenme yöntemini değiştirdi: azami ücretler artık geçmiş enflasyona değil, TCMB kararına bağlı",
+    ozet:
+      "Türkiye Cumhuriyet Merkez Bankası'nın 18 Aralık 2026'da Resmi Gazete'de yayımladığı 2026/14, 2026/15 ve 2026/16 sayılı tebliğlerle, bankaların bireysel ve ticari müşterilerden alabileceği azami ücretlerin ve EFT/FAST gibi işlemlerdeki parasal sınırların belirlenme yöntemi değişti. Bu sınırlar artık geçmiş yılın enflasyon oranına otomatik olarak bağlı artmayacak, her yıl aralık ayında TCMB tarafından bir sonraki yıla ilişkin enflasyon hedefi de dikkate alınarak yeniden belirlenecek; 1 Ocak 2027'den itibaren geçerli yeni tutarlar TCMB'nin internet sitesinde ayrıca yayımlanacak.",
+    kaynakUrl:
+      "https://www.tcmb.gov.tr/wps/wcm/connect/989f1997-5a78-4aa3-99f7-ae816978999d/2026-15+say%C4%B1l%C4%B1+FT+Tebli%C4%9Fi-18+Aral%C4%B1k+2026.pdf?MOD=AJPERES",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Bankalarca ticari müşterilerden alınabilecek ücretlere ilişkin tebliğin de aynı gün değiştirilmesi, işletmelerin kullandığı hesap işletim, EFT/FAST ve kredi kartı gibi kalemlerdeki azami ücretlerin 2027'den itibaren farklı bir mantıkla belirleneceği anlamına geliyor. Finans ekiplerinin, TCMB'nin yayımlayacağı 2027 tutarlarını görür görmez banka sözleşmelerindeki ücret kalemleriyle karşılaştırmalarını öneririm.",
+  },
+  {
+    kurum: "Hazine ve Maliye Bakanlığı",
+    tarih: "15 Aralık 2026",
+    eklendiTarihi: "2027-01-02",
+    baslik:
+      "Merkezi yönetim bütçesi kasımda 143,7 milyar TL fazla verdi, on bir aylık açık 2,18 trilyon TL'ye ulaştı",
+    ozet:
+      "Hazine ve Maliye Bakanlığı'nın 15 Aralık 2026'da yayımladığı Kasım 2026 Aylık Bütçe Gerçekleşme Raporu'na göre kasım ayında bütçe gelirleri 1 trilyon 768,2 milyar TL, giderleri 1 trilyon 624,5 milyar TL olarak gerçekleşti ve merkezi yönetim bütçesi 143,7 milyar TL fazla verdi; bu fazla geçen yılın aynı ayındaki 169,5 milyar TL'nin altında kaldı. Ocak-Kasım döneminde toplam bütçe açığı 2 trilyon 177,7 milyar TL'ye ulaşırken faiz dışı fazla 507 milyar TL, faiz giderleri ise 2 trilyon 684,7 milyar TL olarak kaydedildi; yıl için öngörülen ödeneğin yüzde 91,4'ü on bir ayda kullanılmış oldu.",
+    kaynakUrl:
+      "https://ms.hmb.gov.tr/uploads/sites/23/2026/12/Kasim-2026-Aylik-Butce-Gerceklesme-Raporu-6547637f5742552d.pdf",
+    konu: "Hukuk, Vergi ve Mali Danışmanlık",
+    expertNote:
+      "Koray'ın notu: Faiz dışı fazlanın geçen yılın aynı dönemine göre belirgin biçimde daralması, kamunun 2027'de borçlanma ve faiz maliyetleri üzerindeki baskıyı sürdürebileceğine işaret ediyor. Kredi veya yatırım kararlarını 'faiz kısa sürede düşer' varsayımıyla kuran şirketlerin bu tabloyu bütçe planlamalarında dikkate almalarını öneririm.",
+  },
 ];
 
 // Güncel Gelişmeler sayfasında (hem ana feed hem üstteki sayaçlarda) sadece
