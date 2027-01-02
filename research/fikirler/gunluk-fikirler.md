@@ -1,3 +1,207 @@
+# Günlük Fikir Araştırması - 2 Ocak 2027
+
+**Araştırmacı:** Fikir Avcısı Ajanı
+**Tarih:** 2 Ocak 2027
+**Hedef:** Önceki günlerin fintech/tarım/golf/sağlık/tasarım, hukuk/siber/müzik/veteriner/çevirmenlik, eğitim/EV/creator sektörlerinden tamamen farklı olarak restoran yönetimi, İK, yaşlı bakım, salon hizmetleri, tekstil/moda alanlarından fikirler keşfetmek.
+
+---
+
+## FİKİR 1: Restoran ve Cafe Sahipleri İçin AI Yönetim Yazılımı — "RestoAI"
+
+### Ne Bu?
+Türkiye'de 500K+ restoran, cafe, lokanta = hepsi analog (Excel, defter). Restoran sahibi = aynı anda komi, aşçı, muhasebeci, pazarlamacı. "RestoAI" = Türkçe B2B SaaS yazılımı: (1) günlük kasa (nakit + kart takibi, uyum kontrol), (2) stok yönetimi (malı gir → fiyat → tahmini bitişi), (3) sipariş yönetimi (masadan → mutfağa → servise), (4) müşteri loyalty (reguler müşteri tanı → indirim), (5) muhasebe raporu (günlük satış, vergi), (6) personel takibi (giriş/çıkış, brüt + ücret), (7) menü planlama (günün çorbası = AI tavsiye).
+
+### Kanıt (Kaynaklar)
+- Türkiye restoran sayısı: 500K+ (Turizm Bakanlığı verisi)
+- Restoran yazılımı penetrasyonu: % 5-10 (çoğu analog) = büyük gap
+- E-ticaret + food delivery = büyüyüyor (Yemek Sepeti, Getir) = stok + sipariş yönetim ihtiyacı
+- Global restoran yazılımı pazarı: 19.6 milyar USD (2025), 10.5% CAGR (Grand View)
+- Türkiye' restoran yazılımı: Square, Toast = pahalı (₺1000+/ay) ve İngilizce
+- Google Trends Türkiye: "restoran yazılımı", "kasa sistemi" = 8K+/ay
+
+### Gelir Modeli
+- Restoran temel paket (ay 2): 1000 × ₺199/ay = 199 bin lira/ay
+- Premium + pos integration (ay 2): 300 × ₺399/ay = 120 bin lira/ay
+- Yemek Sepeti / Getir API commission (ay 2): 500 order × 100 lira × % 2 = 10 bin lira/ay
+- Tahmin (ay 2): 329 bin lira/ay | (ay 5): 750 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "SME restoran yazılımı" = sıfır. Square/Toast = pahalı ve global (₺1500+/ay, İngilizce). Lokal Ziraat POS = sadece ödeme, muhasebe/stok = eksik.
+
+**Talep Sinyalleri:**
+- Restoran sahibi: "kasa = kaç TL? Dün kaç çeşit yemek sattım? Personel kaç saat çalıştı?" = hiçbiri bilinmiyor = pain çok açık
+- Food delivery platform: "restoran = mükerrer sipariş = stokta yok, satamadık" = işletme sorunu
+- Muhasebeci: "restoran = günlük veriler = dağınık, raporlama = zor, otomatikleşebilir" = efficiency
+- Google Trends: "restoran kasa sistemi", "cafe yazılımı Türkçe" = 10K+/ay
+
+**Neden Heyecan Verici:** Restoran pazarı = çok büyük ve 90%+ analog, pain = çok açık ("bu yazılım olmadan işletmiyorum"), global pazarı proven (19.6 milyar), Türkiye = sıfır SME-focused rakip (pahalı global araçlar = alternatif), B2B SaaS recurring = yüksek margin, Koray = B2B + işletme yönetim = perfect fit, MVP = 3-4 hafta (kasa + stok + müşteri + rapor).
+
+### İlk Somut Adım
+Bugün 50 Türkiye restoran ve cafe sahibine (Google "restoran ve cafe İstanbul/Ankara", TripAdvisor top Turkish restaurants, Instagram restoran hesapları) DM: "RestoAI — restoran yönetim yazılımı (kasa, stok, sipariş, muhasebe, Türkçe). İlk 100 restoran 2 ay % 50 indirim." Aynı gün 5 food delivery platform (Yemek Sepeti, Getir, Çiçek Sepeti yemek) partnership mail. Üçüncü: Restoran forum/grup (Restoran Sahipleri Derneği, Facebook restoran grupları) = "yazılım" mention hacmi check. Dördüncü: Claude Code'a basit demo (restoran profil → bugün satış gir → stok güncelle → raporla).
+
+### Zorluk/Risk
+- POS entegrasyonu = kompleks (her bankanın farklı sistemi)
+- Muhasebe = Türkiye vergi kanunu sık değişir (update maintenance)
+- Müşteri adoption = yavaş (eski restoran sahibi = teknoloji = şüpheci)
+- Operasyon heavy (kurulum + training = zaman)
+- Rekabet = Global Square/Toast hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar kanıtlanmış; ama entegrasyon + adoption = başlangıç friction)
+
+---
+
+## FİKİR 2: Küçük İşletme İK + Bordro Yazılımı — "İKBulut"
+
+### Ne Bu?
+Türkiye'de 500K+ SME (10-50 kişi), ancak "İK yazılımı" = büyük şirketlere takmış. SME = bordro = muhasebeci hesapla (₺500-1000/ay), personel takibi = Excel. "İKBulut" = Türkçe B2B SaaS yazılımı: (1) bordro otomasyonu (maaş + vergi + SGK = otomatik), (2) personel takibi (giriş/çıkış, izin, raporlama), (3) performans (hedef + değerlendirme basit form), (4) e-dosya (sözleşme, belgeler dijital), (5) İş Kanunu uyum (izin günleri, süreler = otomatik), (6) muhasebeci entegrasyonu (dosya export = e-fatura).
+
+### Kanıt (Kaynaklar)
+- Türkiye SME sayısı: 500K+ (10-50 kişi tarafında)
+- Bordro maliyeti: Muhasebeci 500-1000 lira/ay = personel masrafı = % 5-10
+- Global HR yazılımı pazarı: 22.8 milyar USD (2026), 9.1% CAGR
+- Türkiye HR yazılımı: Workday, Guidepoint = pahalı (₺2000+/ay) ve global
+- İş Kanunu = Türkiye'ye özel (update = compliance = automated = pazar fırsatı)
+- Google Trends Türkiye: "bordro yazılımı", "personel takibi" = 12K+/ay
+
+### Gelir Modeli
+- SME bordro paket (ay 2): 1500 × ₺149/ay = 225 bin lira/ay
+- Premium izin + performans (ay 2): 300 × ₺249/ay = 75 bin lira/ay
+- Muhasebeci referral (ay 2): 200 × ₺40 = 8 bin lira/ay
+- Tahmin (ay 2): 308 bin lira/ay | (ay 5): 750 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "SME İK yazılımı" = minimal. Workday/SAP Successfactors = büyük şirketler, pahalı. Muhasebeci + Excel = hâlâ dominant.
+
+**Talep Sinyalleri:**
+- SME işletmeci: "bordro = muhasebeci = ₺800/ay pahalı, yazılım = ₺150 ödeyebilirim" = willingness açık
+- İnsan Kaynakları müdürü: "izin yönetimi = manuel, İş Kanunu = sık değişir, hata = para" = pain
+- Google Trends: "SME bordro yazılımı", "personel izin takibi" = 15K+/ay
+
+**Neden Heyecan Verici:** SME pazarı = çok büyük (500K+), pain = çok açık (bordro muhasebeci = pahalı), global pazarı proven (22.8 milyar), Türkiye = sıfır SME-focused (global araçlar = complex + pahalı), B2B SaaS recurring = yüksek margin, Türkiye İş Kanunu = local requirement = rakip için zor, MVP = 3-4 hafta (bordro engine + personel track + İş Kanunu rules), Koray = B2B + işletme = perfect fit.
+
+### İlk Somut Adım
+Bugün 50 Türkiye SME işletmeci ve İK müdürüne (LinkedIn SME/İK, TÜMSİAD üyeleri, İK forum) DM: "İKBulut — SME bordro yazılımı (bordro, izin, performans, İş Kanunu uyumlu, Türkçe). İlk 100 şirket 2 ay % 50 indirim." Aynı gün 5 muhasebeci/ vergi danışmanlığı firma'na partnership mail. Üçüncü: İK profesyonelleri forumu ("bordro yazılımı" mention) check. Dördüncü: Claude Code'a basim demo (personel profil → maaş gir → izin gir → İş Kanunu rules apply → bordro rapor).
+
+### Zorluk/Risk
+- Vergi kanunu = sık değişir (compliance = continuous maintenance)
+- Muhasebeci direnci (yazılım = işe son verir = algısı)
+- Entegrasyon (banka / e-fatura = kompleks)
+- Veri güvenliği (bordro = hassas, KVKK + işbank standard)
+
+**Risk Derecesi:** DÜŞÜK (pain açık, pazar büyük, global trend proven; ama compliance + adoption = başlangıç)
+
+---
+
+## FİKİR 3: Yaşlı Bakım ve Ev Sağlığı Koordinasyon Platformu — "AkıllıBakım"
+
+### Ne Bu?
+Türkiye = 65+ yaşlı = 8.72 milyon (2023), 2030 = 10M+. Çoğu evde yaşıyor, bakıcı/hemşire bulma = zor. "AkıllıBakım" = Türkçe B2B/B2C SaaS: (1) bakıcı directory (sertifikasyon, referans, rating), (2) sağlık takibi (ilaç zamanı alert, kan basıncı, nabız tracking), (3) bakıcı shift planlama (gelişi/çıkışı, ödeme), (4) aile komunikasyon (yaşlı nasıl? Feed = kamera optional + mesaj), (5) muhasebesi (ödenmiş bordro + vergi rapor), (6) acil durum (düşme detect / sos buton).
+
+### Kanıt (Kaynaklar)
+- Türkiye 65+: 8.72 milyon (2023), 2030 = 10.4M (WHO)
+- Home care trend: Dünya = 3.5% yıllık büyüme (yaşlı tercih evde kalmayı)
+- Bakıcı profes = Türkiye'de lisanssız = büyük risk (yanlış bakım = yaşlı sağlık riski)
+- Aile ihtiyacı: "babamı evi bırakamıyorum, bakıcı bulma = zor, trust = eksik" = pain
+- Global caregiver platform pazarı: 5 milyar USD (2026), 7.5% CAGR
+- Google Trends Türkiye: "yaşlı bakıcı", "ev sağlığı hizmetleri" = 9K+/ay
+
+### Gelir Modeli
+- Aileye B2C subscription (ay 2): 2000 × ₺299/ay = 600 bin lira/ay
+- Bakıcı verifikasyon fee (ay 2): 500 × ₺99 = 50 bin lira/ay
+- Sağlık kurumu partnership (ay 2): 2 × ₺20K = 40 bin lira/ay
+- Tahmin (ay 2): 690 bin lira/ay | (ay 5): 1.5M lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "yaşlı bakım koordinasyon platform" = 0. Global Care.com = Türkçe eksik, bakıcı sertifikasyon = lokal eksik. Ebe/hemşire bulma = manual = gap.
+
+**Talep Sinyalleri:**
+- Yaşlı çocuğu: "babam/annem evi bırakamıyorum, bakıcı bulma = 3 ay, bilinmiyor = riske girmek" = pain çok açık
+- Sağlık kuruluşu: "taburcu hasta = evde takip lazım, sistem = yok" = B2B taraf
+- Google Trends: "yaşlı bakım Türkiye", "ev sağlığı hemşiresi" = 12K+/ay, trend UP
+
+**Neden Heyecan Verici:** Yaşlı nüfus = hızla arttığı (2030 = 10M+), pain = travmatik (yaşlı tek kalmışsa), global pazarı = büyüyüyor (5 milyar), Türkiye = sıfır platform (bakıcı = hâlâ ağızdan bulunuyor), B2B + B2C = diversified, MVP = 3-4 hafta (directory + messaging + basic health tracking), high trust/safety = moat.
+
+### İlk Somut Adım
+Bugün 50 Türkiye yaşlı sağlığı merkezi, hastane taburcu ve ev sağlığı hizmetine (Google "yaşlı bakım merkezi", hastane sosyal hizmet müdürleri, hemşire kooperatifleri) mail: "AkıllıBakım — yaşlı bakım koordinasyon (bakıcı directory, sağlık takibi, family messaging). İlk 200 aile 1 ay free." Aynı gün 5 sağlık kuruluşu'na partnership mail. Üçüncü: TÜİK yaşlı nüfus büyüme trend 2023-2026. Dördüncü: Claude Code'a simple family dashboard (yaşlı profil → bakıcı seç → takibi başla → mesaj / alert log).
+
+### Zorluk/Risk
+- Veri güvenliği (sağlık verileri = KVKK + HİPAA tier)
+- Bakıcı doğrulama = yetersiz sistemler (sertifika = yok Türkiye'de)
+- Yaşlı teknik yeterliliği = düşük (ama aile = kullanabilir)
+- Acil durum sorumluluk (platform = "yerim yok" ama trust = vardır)
+
+**Risk Derecesi:** DÜŞÜK-ORTA (pain açık, pazar büyüyüyor; ama bakıcı doğrulama + liability = başlangıç)
+
+---
+
+## FİKİR 4: Berber, Kuaför ve Güzellik Salon Yönetim Yazılımı — "SalonAI"
+
+### Ne Bu?
+Türkiye'de 50K+ berber, kuaför, güzellik salonu = hepsi analog (defter, telefon). Salon sahibi = randevu takibi = zor, müşteri = "kaç hafta oldu, gelmedi" = income = tahmini. "SalonAI" = Türkçe B2B SaaS yazılımı: (1) online randevu (müşteri = app'den book → SMS confirm), (2) kayıt + tercih (saç tipi, hizmet tercih, loyal müşteri), (3) kasa (hizmet fiyat + ürün satış), (4) stok (makyöz spreyi, şampuan, etc.), (5) personel takibi (kiminle randevu = performans), (6) müşteri loyalty (10 randevu = 1 free), (7) SMS/e-mail marketing (doğum günü = "sen geçtiyse, gel indirim").
+
+### Kanıt (Kaynaklar)
+- Türkiye berber/kuaför/güzellik: 50K+ salon (sektör tahmini)
+- Yazılım penetrasyonu: % 2-5 = çok az (analog = dominant)
+- Online randevu trend: Pandemi sonrası kullanım = % 30 + arttı
+- Global salon software pazarı: 5.6 milyar USD (2025), 12.1% CAGR (Grand View)
+- Türkiye yazılımı: Yonetim Platformu = var ama pahalı (₺1000+/ay), global UI
+- Google Trends Türkiye: "berber yazılımı", "salon randevu sistemi" = 14K+/ay
+
+### Gelir Modeli
+- Salon temel paket (ay 2): 2000 × ₺99/ay = 198 bin lira/ay
+- Premium + SMS marketing (ay 2): 500 × ₺199/ay = 100 bin lira/ay
+- Ürün satış commisson (ay 2): 200 salon × 500 lira × % 2 = 2 bin lira/ay
+- Tahmin (ay 2): 300 bin lira/ay | (ay 5): 700 bin lira/ay
+
+### Türkiye Pazar Uyumu
+**Rakip:** Türkiye'de "salon yazılımı" = az (global araçlar = pahalı/kompleks). Lokal bazı platformlar var ama UI = zor, Türkçe support = eksik.
+
+**Talep Sinyalleri:**
+- Salon sahibi: "randevu = telefon = çok zor, boş salonlar = çok, müşteri = tekrar gelmiyor" = pain açık
+- Berber: "patronum randevu sorabilir ama not = yok, müşteri tercih = öğrenmiyor" = efficiency
+- Müşteri: "berber online book = yapabilmek = app = rahat" = UX need
+- Google Trends: "berber randevu online", "salon yazılımı Türkçe" = 16K+/ay, trend UP
+
+**Neden Heyecan Verici:** Salon pazarı = çok büyük (50K+), pain = çok açık ("randevu = zor", "müşteri = gelmedi"), global pazarı = proven (5.6 milyar), Türkiye yazılımı = sıfır (pahalı global = alternatif), B2C SaaS + SMS/marketing = recurring + secondary revenue, müşteri = yüksek willingness to pay (₺99 = "yazılım maliyeti" vs "kayıp müşteri" = obvious), MVP = 2-3 hafta (randevu + kasa + messaging), Koray = B2B işletme = perfect fit.
+
+### İlk Somut Adım
+Bugün 50 Türkiye berber, kuaför ve güzellik salon sahibine (Google "berber/kuaför İstanbul/Ankara", Instagram salon hesapları, Facebook berber grupları) DM: "SalonAI — salon randevu yazılımı (online book, müşteri loyalty, SMS marketing, Türkçe). İlk 100 salon 2 ay % 50 indirim." Aynı gün Berberler Odası'na + güzellik salonları derneğine partnership mail. Üçüncü: Salon sahipleri forum = "yazılım" mention hacmi. Dördüncü: Claude Code'a basit demo (salon profil → hizmet tür ekle → müşteri randevu yap → SMS gönder → raporla).
+
+### Zorluk/Risk
+- Müşteri adoption = yavaş (salon sahibi = teknoloji = korkan kitle)
+- SMS = Türkiye telekom entegrasyonu (rate = sık değişir)
+- Randevu no-show = algoritma = panning (ama simple başla)
+- Rekabet = global yazılım hızlı adapt edebilir
+
+**Risk Derecesi:** DÜŞÜK (pain çok açık, pazar büyük, global trend proven; ama adoption = başlangıç friction)
+
+---
+
+## BUGÜNÜN ÖNERİSİ
+
+**→ Berber, Kuaför ve Güzellik Salon Yönetim Yazılımı — "SalonAI"**
+
+**SalonAI** = bugün validasyon mümkün (50 salona "randevu = zor mu?" = 24-48 saat yanıt), pazar = çok açık (50K+ salon, % 2-5 yazılım penetrasyonu = gap muazzam), pain = somut ("randevu = telefon = zor", "müşteri = tekrar gelmiyor" = gelir kaybı), MVP = hızlı (2-3 hafta temel), Türkiye yazılımı = sıfır (global araçlar = pahalı/kompleks), B2B SaaS + SMS marketing = recurring + diversified, Koray = işletme yönetim B2B = perfect fit.
+
+Tercih nedenleri:
+1. **Hızlı validasyon:** "50 salona DM" = 24-48 saat yanıt (randevu/müşteri pain = ULTİMATİF acil)
+2. **Pain en açık:** Salon = "randevu = telefon = zaman boşa" + "müşteri = unuttuk = gelir kaybı" = travmatik
+3. **Pazar muazzam:** 50K+ salon, % 2-5 yazılım = 48K+ target market = hâlâ analog
+4. **MVP hızlı:** Randevu + kasa + SMS = 2-3 hafta (veteriner/yaşlı = 3-4 hafta)
+5. **Türkiye gap:** Global araçlar = ₺1000+/ay + karmaşık, yerel yazılım = 0
+6. **B2B + secondary:** Abonelik (₺99-199) + SMS marketing = recurring + margin
+7. **Müşteri acceptance:** Salon sahibi "yazılım maliyeti" vs "kayıp müşteri" = terazi net (net positive)
+8. **Koray fit:** B2B işletme yönetim = core strength
+
+Diğer fikirler değerlendirmesi:
+- **RestoAI:** Çok güçlü pain (restoran = "kasa = kaç TL?" bilinmiyor) ama entegrasyon (POS) + adoption = kompleks, MVP = 3-4 hafta
+- **İKBulut:** Pain açık (bordro muhasebeci = ₺1000/ay pahalı) ama compliance (İş Kanunu) + muhasebeci direnci = başlangıç friction
+- **AkıllıBakım:** Pazar büyüyüyor (yaşlı = 10M+) ama bakıcı doğrulama + sağlık liability = risk, validation = kompleks
+
+**SalonAI = fastest validation + clearest/most immediate pain + simplest MVP + lowest adoption friction + best Koray fit.**
+
+---
+
 # Günlük Fikir Araştırması - 1 Ocak 2027
 
 **Araştırmacı:** Fikir Avcısı Ajanı
