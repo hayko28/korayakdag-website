@@ -11,6 +11,16 @@ export interface MakaleMeta {
 // birinci ağızdan kısa deneyim/görüş metinleri.
 export const MAKALELER: MakaleMeta[] = [
   {
+    slug: "istirak-hissesi-satis-istisnasi-sifirlandi-cikis-plani",
+    title:
+      "İştirak Hissesi Satış İstisnası Yüzde 50'den Sıfıra İndi: Çıkış Planı Yapan Şirketler İçin Anlamı",
+    excerpt:
+      "31 Aralık 2026'da Resmi Gazete'de yayımlanan 12188 sayılı Cumhurbaşkanı Kararı, Kurumlar Vergisi Kanunu'nun 5/1-e maddesindeki iştirak hissesi satış kazancı istisnasını yüzde 50'den yüzde 0'a indirdi; karar yayımlandığı gün yürürlüğe girdi. Yıllardır elde tuttuğu bir iştiraki ya da ortaklık payını satarak çıkış planlayan şirketler için artık satış zamanlaması, fiyat müzakeresi kadar belirleyici bir değişken.",
+    tag: "Hukuk ve Vergi",
+    date: "2 Ocak 2027",
+    readTime: "2 Dakika",
+  },
+  {
     slug: "asgari-ucret-destegi-2270-tl-sigortali-sayisi-sarti",
     title:
       "2027'de Asgari Ücret Desteği 2.270 TL'ye Çıktı: Asıl Şart Rakamın İçinde Değil",
